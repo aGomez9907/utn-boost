@@ -20,15 +20,19 @@
 
 ## Estructura del examen
 
-- **Primer parcial — teoría** (según 19 instancias 2023–2025 indexadas en
-  `primer-parcial/examenes/INDICE.md`): **5 preguntas** `1T…5T`, algunas partidas en dos V/F
-  justificados (`A`/`B`). Orden estable en 2023–2024: **1 arquitectura** (interrupciones,
-  modos, syscalls) → **2 procesos e hilos** → **3 planificación** → **4 sincronización** →
-  **5 deadlock**; en 1C2025 el orden se mezcla pero entran los 5 bloques. **Desde 2C2025:
-  7–8 multiple choice + 3 preguntas a desarrollar** (planificación/arquitectura,
-  sincronización y deadlock).
-- **Primer parcial — práctica:** _(completar: la fuente indexada no trae los ejercicios
-  prácticos — planificación con diagrama, semáforos, banquero…)_
+- **Primer parcial** (39 exámenes 2017–2026 indexados en `primer-parcial/examenes/INDICE.md`):
+  - **2017 → 1C2025:** teoría de **5 preguntas** (varias V/F A/B, justificando) + **3
+    ejercicios** prácticos. Aprobación: 3 preguntas + 1,5 ejercicios.
+  - **2C2025:** 7–8 multiple choice + 3 preguntas a desarrollar + 5 ejercicios.
+  - **1C2026 (el formato vigente):** teoría parte 1 sin justificar (4 respuestas cortas + 4
+    multiple choice) y parte 2 con **3 preguntas a desarrollar**; práctica parte 1 sin
+    justificar (**2 ejercicios**) y parte 2 con **3 ejercicios a desarrollar**. Aprobación:
+    **3 puntos teóricos + 3 prácticos**.
+  - Orden temático de la teoría: arquitectura → procesos e hilos → planificación →
+    sincronización → deadlock. Práctica: **planificación** (GANTT con ULTs/KLTs y jacketing,
+    o deducir el algoritmo de un GANTT dado) + **sincronización con semáforos** (casi siempre
+    un productor/consumidor «de la vida real» o una secuencia de impresión) + **deadlock**
+    (banquero / detección con matrices / pseudocódigo que se traba).
 - **Segundo parcial:** _(completar cuando se indexen los exámenes de `segundo-parcial/examenes/`)_
 - **Final:** _(completar)_
 
@@ -50,9 +54,11 @@ Según el calendario público de la cátedra (clases 2026-08-12 → 2026-11-28):
   tratamiento de deadlock). Calendario público de la cátedra
   (<https://calendar.google.com/calendar/embed?src=b7418500d5b3cd7ac4cdbc0bfef484ac9de73c6c2d4e6086e7e1ef1b3a41d6db%40group.calendar.google.com>);
   _(completar: PDFs de cátedra, libros, fotos en `fuentes/`)_.
-- **Exámenes reales:** 1P — parte teórica de 19 instancias (2023–2025) desde el Notion público
-  <https://s4n7i29.notion.site/Primer-Parcial-e88b16453e25830a8ed2819db776305a>, en
-  `primer-parcial/examenes/INDICE.md`. Falta la parte práctica.
+- **Exámenes reales:** 1P — **39 PDFs** (2017-05-13 → 2026-07-04, teoría + práctica) en
+  `primer-parcial/examenes/` con sus resoluciones de cátedra en `primer-parcial/examenes/resueltos/`,
+  indexados en `primer-parcial/examenes/INDICE.md` (la teoría 2023–2025 también está en el Notion
+  <https://s4n7i29.notion.site/Primer-Parcial-e88b16453e25830a8ed2819db776305a>). 2P — 41 PDFs +
+  resoluciones en `segundo-parcial/examenes/`, **sin indexar todavía**.
 
 ## Leyenda de tags (para `examenes/INDICE.md`)
 
@@ -63,21 +69,28 @@ Según el calendario público de la cátedra (clases 2026-08-12 → 2026-11-28):
 `#ProcesosVsHilos` `#Jacketing`
 
 **Planificación:** `#Planificadores` `#AlgoritmosPlanificacion` `#Desalojo` `#Starvation`
-`#ColasMultinivel`
+`#ColasMultinivel` `#Estimacion` (SJF/SRT con α) `#Gantt` (armar el diagrama)
+`#GanttInverso` (deducir algoritmos / errores de un GANTT dado) `#Multiprocesador`
+`#Metricas`
 
 **Sincronización:** `#CondicionCarrera` `#SeccionCritica` `#Semaforos` `#EsperaActiva`
-`#InversionPrioridades`
+`#InversionPrioridades` `#SincronizarSemaforos` (sincronizar un pseudocódigo con semáforos)
+`#SecuenciaImpresion` (forzar un orden: «MACARENA», «ALABAR»…) `#ProductorConsumidor`
+`#ErroresSincronizacion` (encontrar errores / inicializar semáforos de una solución dada)
 
 **Deadlock:** `#Deadlock` `#CondicionesDeadlock` `#PrevencionDeadlock` `#EvasionDeadlock`
-`#DeteccionDeadlock` `#Livelock`
+`#Banquero` (matrices: estado seguro, peticiones) `#DeteccionDeadlock` `#GrafoAsignacion`
+`#Livelock`
 
-**Transversales (forma de la consigna):** `#VoF` `#MultipleChoice` `#Diseno`
-`#Pseudocodigo` `#CuadroComparativo`
+**Fuera de temario actual:** `#Filesystem` (sólo 2017)
+
+**Transversales (forma de la consigna):** `#VoF` `#MultipleChoice` `#RespuestaCorta`
+`#Diseno` (proponer algoritmo/arquitectura) `#Pseudocodigo` `#CuadroComparativo`
 
 ## Estado del material
 
 | Evaluación | Apuntes | INDICE | Estrategia | Poda | Plan | Registro | Flashcards | Machete | Simulacros |
 |---|---|---|---|---|---|---|---|---|---|
-| **Primer parcial (2026-10-03)** | — | ✅ 19 instancias (solo teoría) | — | — | — | ✅ (vacío) | — | — | — |
-| Segundo parcial | — | pendiente | — | — | — | ✅ (vacío) | — | — | — |
+| **Primer parcial (2026-10-03)** | — | ✅ 39 exámenes (2017–2026) | — | — | — | ✅ (vacío) | — | — | — |
+| Segundo parcial | — | pendiente (41 PDFs sin indexar) | — | — | — | ✅ (vacío) | — | — | — |
 | Final | — | pendiente | — | — | — | ✅ (vacío) | — | — | — |
