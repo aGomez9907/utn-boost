@@ -1,45 +1,42 @@
 {
   "version": "2.0",
-  "generado": "2026-08-12",
-  "plan": "K08 (Sistemas)",
+  "generado": "2026-09-30",
+  "plan": "K23 (Sistemas)",
   "carrera": "Ingeniería en Sistemas de Información",
   "validacion": {
     "ok": true,
     "errores": [],
-    "avisos": [
-      {
-        "nivel": "aviso",
-        "codigo": "CdD",
-        "mensaje": "figura como aprobada pero falta regularizar Sim; falta aprobar BD (equivalencia, excepción o dato viejo: revisá)"
-      },
-      {
-        "nivel": "aviso",
-        "codigo": "electivas",
-        "mensaje": "las horas de electivas mezclan escalas (40.0, 3.0): parecen totales vs. semanales. Unificá el criterio o el acumulado no significa nada"
-      }
-    ]
+    "avisos": []
   },
   "estadoActual": {
     "cursando": [
-      "AN",
-      "GG"
+      "Inglés2",
+      "SSOO",
+      "SySL"
     ],
     "regularizadas": [
       "AM2",
-      "AdC",
-      "BD",
+      "DdS",
       "F2",
-      "SSOO",
-      "SySL"
+      "PdP",
+      "SyPN"
     ],
-    "cursablesAhora": [],
+    "cursablesAhora": [
+      "AN",
+      "ELEC3_1",
+      "ELEC4_1",
+      "ELEC4_2",
+      "ELEC5_1",
+      "ELEC5_2",
+      "ELEC5_3",
+      "ELEC5_4"
+    ],
     "rendiblesAhora": [
       "AM2",
-      "AdC",
-      "BD",
+      "DdS",
       "F2",
-      "SSOO",
-      "SySL"
+      "PdP",
+      "SyPN"
     ]
   },
   "regularidades": [
@@ -51,21 +48,7 @@
       "supuesto": "la regularidad no vence (vigencia_regularidad.modo = no_vence)"
     },
     {
-      "codigo": "AN",
-      "situacion": "vigente",
-      "vence": null,
-      "diasRestantes": null,
-      "supuesto": "cursando: la regularidad arranca al cerrar la cursada"
-    },
-    {
-      "codigo": "AdC",
-      "situacion": "vigente",
-      "vence": null,
-      "diasRestantes": null,
-      "supuesto": "la regularidad no vence (vigencia_regularidad.modo = no_vence)"
-    },
-    {
-      "codigo": "BD",
+      "codigo": "DdS",
       "situacion": "vigente",
       "vence": null,
       "diasRestantes": null,
@@ -79,14 +62,28 @@
       "supuesto": "la regularidad no vence (vigencia_regularidad.modo = no_vence)"
     },
     {
-      "codigo": "GG",
+      "codigo": "Inglés2",
       "situacion": "vigente",
       "vence": null,
       "diasRestantes": null,
       "supuesto": "cursando: la regularidad arranca al cerrar la cursada"
     },
     {
+      "codigo": "PdP",
+      "situacion": "vigente",
+      "vence": null,
+      "diasRestantes": null,
+      "supuesto": "la regularidad no vence (vigencia_regularidad.modo = no_vence)"
+    },
+    {
       "codigo": "SSOO",
+      "situacion": "vigente",
+      "vence": null,
+      "diasRestantes": null,
+      "supuesto": "cursando: la regularidad arranca al cerrar la cursada"
+    },
+    {
+      "codigo": "SyPN",
       "situacion": "vigente",
       "vence": null,
       "diasRestantes": null,
@@ -97,12 +94,12 @@
       "situacion": "vigente",
       "vence": null,
       "diasRestantes": null,
-      "supuesto": "la regularidad no vence (vigencia_regularidad.modo = no_vence)"
+      "supuesto": "cursando: la regularidad arranca al cerrar la cursada"
     }
   ],
   "intentosFinal": [
     {
-      "codigo": "AdC",
+      "codigo": "SyPN",
       "usados": 0,
       "maximo": 4,
       "restantes": 4,
@@ -111,17 +108,9 @@
     },
     {
       "codigo": "AM2",
-      "usados": 0,
+      "usados": 1,
       "maximo": 4,
-      "restantes": 4,
-      "situacion": "ok",
-      "mensaje": "sin intentos usados (4 disponibles)"
-    },
-    {
-      "codigo": "SySL",
-      "usados": 0,
-      "maximo": 4,
-      "restantes": 4,
+      "restantes": 3,
       "situacion": "ok",
       "mensaje": "sin intentos usados (4 disponibles)"
     },
@@ -134,7 +123,7 @@
       "mensaje": "sin intentos usados (4 disponibles)"
     },
     {
-      "codigo": "SSOO",
+      "codigo": "PdP",
       "usados": 0,
       "maximo": 4,
       "restantes": 4,
@@ -142,7 +131,7 @@
       "mensaje": "sin intentos usados (4 disponibles)"
     },
     {
-      "codigo": "BD",
+      "codigo": "DdS",
       "usados": 0,
       "maximo": 4,
       "restantes": 4,
@@ -150,72 +139,46 @@
       "mensaje": "sin intentos usados (4 disponibles)"
     }
   ],
-  "promocionesAsumidas": [
-    "AN",
-    "GG"
-  ],
-  "planManual": {
-    "generado": "2026-08-12",
-    "cursadas": {
-      "Sim": "2C-2027",
-      "IA": "1C-2028",
-      "SG": "2C-2028"
-    },
-    "finales": {
-      "SySL": "feb-mar-2027",
-      "BD": "feb-mar-2027",
-      "IA": "dic-2028",
-      "SG": "dic-2028"
-    },
-    "promociones": [
-      "AN",
-      "GG"
-    ],
-    "intentosFinal": {},
-    "maxMateriasPorCuatrimestre": null
-  },
+  "promocionesAsumidas": [],
+  "planManual": null,
   "electivas": {
-    "aprobadas": [
-      "ELEC_QA",
-      "ELEC_UX",
-      "ELEC_TH"
-    ],
-    "horasAprobadas": 46.0,
+    "aprobadas": [],
+    "horasAprobadas": 0,
     "horasEnCurso": 0,
     "requisitos": [
       {
         "nivel": 3,
-        "requeridas": 6.0,
-        "acumuladas": 46.0,
-        "falta": 0.0,
-        "cumple": true
+        "requeridas": 3.0,
+        "acumuladas": 0,
+        "falta": 3.0,
+        "cumple": false
       },
       {
         "nivel": 4,
-        "requeridas": 12.0,
-        "acumuladas": 46.0,
-        "falta": 0.0,
-        "cumple": true
+        "requeridas": 9.0,
+        "acumuladas": 0,
+        "falta": 9.0,
+        "cumple": false
       },
       {
         "nivel": 5,
-        "requeridas": 24.0,
-        "acumuladas": 46.0,
-        "falta": 0.0,
-        "cumple": true
+        "requeridas": 21.0,
+        "acumuladas": 0,
+        "falta": 21.0,
+        "cumple": false
       }
     ],
-    "avisoUnidades": "las horas cargadas mezclan escalas (ELEC_QA=40, ELEC_UX=3, ELEC_TH=3): parecen horas totales vs. horas semanales. Unificá el criterio en estado.json antes de confiar en el acumulado"
+    "avisoUnidades": null
   },
   "planFinales": {
     "finales": [
       {
         "codigo": "AM2",
         "nombre": "Análisis Matemático II",
-        "ventana": "sep 2026",
-        "ventanaClave": "sep-2026",
+        "ventana": "dic 2026",
+        "ventanaClave": "dic-2026",
         "ventanaEstimada": false,
-        "fecha": "2026-09-22",
+        "fecha": "2026-12-01",
         "llamado": 1,
         "origen": "declarado",
         "preparacion": {
@@ -223,35 +186,35 @@
           "horas": 40.0,
           "diasUtiles": 14,
           "diasCalendario": 17,
-          "inicio": "2026-09-05",
-          "examen": "2026-09-22",
+          "inicio": "2026-11-14",
+          "examen": "2026-12-01",
           "origenHoras": "default por nivel 2 (config.json)"
         },
         "score": {
           "codigo": "AM2",
-          "total": 56.4,
-          "explicacion": "56.4/100 = urgencia 0 + impacto 29.2 + proximidad 22.2 + esfuerzo 5",
+          "total": 75.1,
+          "explicacion": "75.1/100 = urgencia 25 + impacto 24.3 + proximidad 20.8 + esfuerzo 5",
           "componentes": [
             {
               "nombre": "urgencia",
-              "crudo": "regularizada hace ~0 años (2026): contenido a refrescar",
-              "normalizado": 0.0,
+              "crudo": "regularizada hace ~7 años (2019): contenido a refrescar",
+              "normalizado": 1.0,
               "peso": 0.25,
-              "aporte": 0.0
+              "aporte": 25.0
             },
             {
               "nombre": "impacto",
-              "crudo": "1 inmediatas, 3 directas, 6 aguas abajo → Sim",
-              "normalizado": 0.833,
+              "crudo": "1 inmediatas, 3 directas, 7 aguas abajo → Sim",
+              "normalizado": 0.696,
               "peso": 0.35,
-              "aporte": 29.2
+              "aporte": 24.3
             },
             {
               "nombre": "proximidad",
-              "crudo": "final el 2026-09-22 (en 41 días)",
-              "normalizado": 0.888,
+              "crudo": "final el 2026-12-01 (en 62 días)",
+              "normalizado": 0.83,
               "peso": 0.25,
-              "aporte": 22.2
+              "aporte": 20.8
             },
             {
               "nombre": "esfuerzo",
@@ -271,9 +234,9 @@
         },
         "intentos": {
           "codigo": "AM2",
-          "usados": 0,
+          "usados": 1,
           "maximo": 4,
-          "restantes": 4,
+          "restantes": 3,
           "situacion": "ok",
           "mensaje": "sin intentos usados (4 disponibles)"
         },
@@ -282,46 +245,46 @@
       {
         "codigo": "F2",
         "nombre": "Física II",
-        "ventana": "oct 2026 (esp.)",
-        "ventanaClave": "oct-2026",
+        "ventana": "dic 2026",
+        "ventanaClave": "dic-2026",
         "ventanaEstimada": false,
-        "fecha": "2026-10-26",
-        "llamado": 1,
+        "fecha": "2026-12-11",
+        "llamado": 2,
         "origen": "declarado",
         "preparacion": {
           "codigo": "F2",
           "horas": 40.0,
           "diasUtiles": 14,
           "diasCalendario": 17,
-          "inicio": "2026-10-09",
-          "examen": "2026-10-26",
+          "inicio": "2026-11-24",
+          "examen": "2026-12-11",
           "origenHoras": "default por nivel 2 (config.json)"
         },
         "score": {
           "codigo": "F2",
-          "total": 35.3,
-          "explicacion": "35.3/100 = urgencia 4.2 + impacto 6.2 + proximidad 19.9 + esfuerzo 5",
+          "total": 54.7,
+          "explicacion": "54.7/100 = urgencia 25 + impacto 4.6 + proximidad 20.1 + esfuerzo 5",
           "componentes": [
             {
               "nombre": "urgencia",
-              "crudo": "regularizada hace ~1 años (2025): contenido a refrescar",
-              "normalizado": 0.167,
+              "crudo": "regularizada hace ~7 años (2019): contenido a refrescar",
+              "normalizado": 1.0,
               "peso": 0.25,
-              "aporte": 4.2
+              "aporte": 25.0
             },
             {
               "nombre": "impacto",
               "crudo": "0 inmediatas, 1 directas, 1 aguas abajo",
-              "normalizado": 0.176,
+              "normalizado": 0.13,
               "peso": 0.35,
-              "aporte": 6.2
+              "aporte": 4.6
             },
             {
               "nombre": "proximidad",
-              "crudo": "final el 2026-10-26 (en 75 días)",
-              "normalizado": 0.795,
+              "crudo": "final el 2026-12-11 (en 72 días)",
+              "normalizado": 0.803,
               "peso": 0.25,
-              "aporte": 19.9
+              "aporte": 20.1
             },
             {
               "nombre": "esfuerzo",
@@ -350,48 +313,48 @@
         "slug": "fisica-2"
       },
       {
-        "codigo": "AdC",
-        "nombre": "Arquitectura de Computadoras",
+        "codigo": "SyPN",
+        "nombre": "Sistemas y Procesos de Negocio",
         "ventana": "dic 2026",
         "ventanaClave": "dic-2026",
         "ventanaEstimada": false,
-        "fecha": "2026-12-01",
-        "llamado": 1,
-        "origen": "declarado",
+        "fecha": "2026-12-22",
+        "llamado": 3,
+        "origen": "sugerido",
         "preparacion": {
-          "codigo": "AdC",
+          "codigo": "SyPN",
           "horas": 45.0,
           "diasUtiles": 15,
           "diasCalendario": 18,
-          "inicio": "2026-11-13",
-          "examen": "2026-12-01",
+          "inicio": "2026-12-04",
+          "examen": "2026-12-22",
           "origenHoras": "default por nivel 1 (config.json)"
         },
         "score": {
-          "codigo": "AdC",
-          "total": 73.0,
-          "explicacion": "73/100 = urgencia 25 + impacto 26.8 + proximidad 17.4 + esfuerzo 3.8",
+          "codigo": "SyPN",
+          "total": 59.9,
+          "explicacion": "59.9/100 = urgencia 12.5 + impacto 24.3 + proximidad 19.3 + esfuerzo 3.8",
           "componentes": [
             {
               "nombre": "urgencia",
-              "crudo": "regularizada hace ~6 años (2020): contenido a refrescar",
-              "normalizado": 1.0,
+              "crudo": "regularizada hace ~3 años (2023): contenido a refrescar",
+              "normalizado": 0.5,
               "peso": 0.25,
-              "aporte": 25.0
+              "aporte": 12.5
             },
             {
               "nombre": "impacto",
-              "crudo": "1 inmediatas, 2 directas, 6 aguas abajo → CD",
-              "normalizado": 0.765,
+              "crudo": "1 inmediatas, 1 directas, 11 aguas abajo → DSI",
+              "normalizado": 0.696,
               "peso": 0.35,
-              "aporte": 26.8
+              "aporte": 24.3
             },
             {
               "nombre": "proximidad",
-              "crudo": "final el 2026-12-01 (en 111 días)",
-              "normalizado": 0.696,
+              "crudo": "final el 2026-12-22 (en 83 días)",
+              "normalizado": 0.773,
               "peso": 0.25,
-              "aporte": 17.4
+              "aporte": 19.3
             },
             {
               "nombre": "esfuerzo",
@@ -403,84 +366,14 @@
           ]
         },
         "regularidad": {
-          "codigo": "AdC",
+          "codigo": "SyPN",
           "situacion": "vigente",
           "vence": null,
           "diasRestantes": null,
           "supuesto": "la regularidad no vence (vigencia_regularidad.modo = no_vence)"
         },
         "intentos": {
-          "codigo": "AdC",
-          "usados": 0,
-          "maximo": 4,
-          "restantes": 4,
-          "situacion": "ok",
-          "mensaje": "sin intentos usados (4 disponibles)"
-        },
-        "slug": null
-      },
-      {
-        "codigo": "SSOO",
-        "nombre": "Sistemas Operativos",
-        "ventana": "dic 2026",
-        "ventanaClave": "dic-2026",
-        "ventanaEstimada": false,
-        "fecha": "2026-12-11",
-        "llamado": 2,
-        "origen": "sugerido",
-        "preparacion": {
-          "codigo": "SSOO",
-          "horas": 40.0,
-          "diasUtiles": 14,
-          "diasCalendario": 17,
-          "inicio": "2026-11-24",
-          "examen": "2026-12-11",
-          "origenHoras": "default por nivel 2 (config.json)"
-        },
-        "score": {
-          "codigo": "SSOO",
-          "total": 50.8,
-          "explicacion": "50.8/100 = urgencia 16.7 + impacto 12.4 + proximidad 16.7 + esfuerzo 5",
-          "componentes": [
-            {
-              "nombre": "urgencia",
-              "crudo": "regularizada hace ~4 años (2022): contenido a refrescar",
-              "normalizado": 0.667,
-              "peso": 0.25,
-              "aporte": 16.7
-            },
-            {
-              "nombre": "impacto",
-              "crudo": "0 inmediatas, 1 directas, 4 aguas abajo",
-              "normalizado": 0.353,
-              "peso": 0.35,
-              "aporte": 12.4
-            },
-            {
-              "nombre": "proximidad",
-              "crudo": "final el 2026-12-11 (en 121 días)",
-              "normalizado": 0.668,
-              "peso": 0.25,
-              "aporte": 16.7
-            },
-            {
-              "nombre": "esfuerzo",
-              "crudo": "40 h estimadas (default por nivel 2 (config.json))",
-              "normalizado": 0.333,
-              "peso": 0.15,
-              "aporte": 5.0
-            }
-          ]
-        },
-        "regularidad": {
-          "codigo": "SSOO",
-          "situacion": "vigente",
-          "vence": null,
-          "diasRestantes": null,
-          "supuesto": "la regularidad no vence (vigencia_regularidad.modo = no_vence)"
-        },
-        "intentos": {
-          "codigo": "SSOO",
+          "codigo": "SyPN",
           "usados": 0,
           "maximo": 4,
           "restantes": 4,
@@ -495,45 +388,68 @@
         "tipo": "preparacion-solapada",
         "severidad": "media",
         "involucra": [
-          "AdC",
+          "AM2",
+          "F2"
+        ],
+        "mensaje": "la preparación de AM2 y la de F2 se pisan 8 días: necesitarías ~6 h/día en ese tramo",
+        "sugerencia": "empezá AM2 antes o corré F2 de ventana"
+      },
+      {
+        "tipo": "preparacion-solapada",
+        "severidad": "media",
+        "involucra": [
+          "F2",
+          "SyPN"
+        ],
+        "mensaje": "la preparación de F2 y la de SyPN se pisan 8 días: necesitarías ~6 h/día en ese tramo",
+        "sugerencia": "empezá F2 antes o corré SyPN de ventana"
+      },
+      {
+        "tipo": "choque-con-parcial",
+        "severidad": "alta",
+        "involucra": [
+          "AM2",
+          "SySL"
+        ],
+        "mensaje": "preparar AM2 (desde 2026-11-14) cae encima del SySL P3 del 2026-11-16: 4 días compartidos",
+        "sugerencia": "adelantá el arranque de AM2 o rendilo en el llamado siguiente"
+      },
+      {
+        "tipo": "choque-con-parcial",
+        "severidad": "alta",
+        "involucra": [
+          "AM2",
           "SSOO"
         ],
-        "mensaje": "la preparación de AdC y la de SSOO se pisan 8 días: necesitarías ~6 h/día en ese tramo",
-        "sugerencia": "empezá AdC antes o corré SSOO de ventana"
+        "mensaje": "preparar AM2 (desde 2026-11-14) cae encima del SSOO P2 del 2026-11-21: 7 días compartidos",
+        "sugerencia": "adelantá el arranque de AM2 o rendilo en el llamado siguiente"
       },
       {
         "tipo": "choque-con-parcial",
         "severidad": "alta",
         "involucra": [
-          "AdC",
-          "GG"
+          "AM2",
+          "SySL"
         ],
-        "mensaje": "preparar AdC (desde 2026-11-13) cae encima del GG P2 del 2026-11-16: 5 días compartidos",
-        "sugerencia": "adelantá el arranque de AdC o rendilo en el llamado siguiente"
+        "mensaje": "preparar AM2 (desde 2026-11-14) cae encima del SySL P4 del 2026-11-30: 7 días compartidos",
+        "sugerencia": "adelantá el arranque de AM2 o rendilo en el llamado siguiente"
       },
       {
         "tipo": "choque-con-parcial",
         "severidad": "alta",
         "involucra": [
-          "AdC",
-          "AN"
+          "F2",
+          "SySL"
         ],
-        "mensaje": "preparar AdC (desde 2026-11-13) cae encima del AN P2 del 2026-11-24: 7 días compartidos",
-        "sugerencia": "adelantá el arranque de AdC o rendilo en el llamado siguiente"
-      },
-      {
-        "tipo": "choque-con-parcial",
-        "severidad": "alta",
-        "involucra": [
-          "SSOO",
-          "AN"
-        ],
-        "mensaje": "preparar SSOO (desde 2026-11-24) cae encima del AN P2 del 2026-11-24: 2 días compartidos",
-        "sugerencia": "adelantá el arranque de SSOO o rendilo en el llamado siguiente"
+        "mensaje": "preparar F2 (desde 2026-11-24) cae encima del SySL P4 del 2026-11-30: 7 días compartidos",
+        "sugerencia": "adelantá el arranque de F2 o rendilo en el llamado siguiente"
       }
     ],
     "sinVentana": [
-      "BD",
+      "DdS",
+      "Inglés2",
+      "PdP",
+      "SSOO",
       "SySL"
     ],
     "descartadas": [],
@@ -541,30 +457,65 @@
   },
   "ranking": [
     {
-      "codigo": "AdC",
-      "total": 71.5,
-      "explicacion": "71.5/100 = urgencia 25 + impacto 25.3 + proximidad 17.4 + esfuerzo 3.8",
+      "codigo": "AM2",
+      "total": 75.1,
+      "explicacion": "75.1/100 = urgencia 25 + impacto 24.3 + proximidad 20.8 + esfuerzo 5",
       "componentes": [
         {
           "nombre": "urgencia",
-          "crudo": "regularizada hace ~6 años (2020): contenido a refrescar",
+          "crudo": "regularizada hace ~7 años (2019): contenido a refrescar",
           "normalizado": 1.0,
           "peso": 0.25,
           "aporte": 25.0
         },
         {
           "nombre": "impacto",
-          "crudo": "1 inmediatas, 2 directas, 6 aguas abajo → CD",
-          "normalizado": 0.722,
+          "crudo": "1 inmediatas, 3 directas, 7 aguas abajo → Sim",
+          "normalizado": 0.696,
           "peso": 0.35,
-          "aporte": 25.3
+          "aporte": 24.3
         },
         {
           "nombre": "proximidad",
-          "crudo": "final el 2026-12-01 (en 111 días)",
-          "normalizado": 0.696,
+          "crudo": "final el 2026-12-01 (en 62 días)",
+          "normalizado": 0.83,
           "peso": 0.25,
-          "aporte": 17.4
+          "aporte": 20.8
+        },
+        {
+          "nombre": "esfuerzo",
+          "crudo": "40 h estimadas (default por nivel 2 (config.json))",
+          "normalizado": 0.333,
+          "peso": 0.15,
+          "aporte": 5.0
+        }
+      ]
+    },
+    {
+      "codigo": "SyPN",
+      "total": 59.9,
+      "explicacion": "59.9/100 = urgencia 12.5 + impacto 24.3 + proximidad 19.3 + esfuerzo 3.8",
+      "componentes": [
+        {
+          "nombre": "urgencia",
+          "crudo": "regularizada hace ~3 años (2023): contenido a refrescar",
+          "normalizado": 0.5,
+          "peso": 0.25,
+          "aporte": 12.5
+        },
+        {
+          "nombre": "impacto",
+          "crudo": "1 inmediatas, 1 directas, 11 aguas abajo → DSI",
+          "normalizado": 0.696,
+          "peso": 0.35,
+          "aporte": 24.3
+        },
+        {
+          "nombre": "proximidad",
+          "crudo": "final el 2026-12-22 (en 83 días)",
+          "normalizado": 0.773,
+          "peso": 0.25,
+          "aporte": 19.3
         },
         {
           "nombre": "esfuerzo",
@@ -576,23 +527,58 @@
       ]
     },
     {
-      "codigo": "SySL",
-      "total": 58.9,
-      "explicacion": "58.9/100 = urgencia 20.8 + impacto 33.1 + proximidad 0 + esfuerzo 5",
+      "codigo": "F2",
+      "total": 54.7,
+      "explicacion": "54.7/100 = urgencia 25 + impacto 4.6 + proximidad 20.1 + esfuerzo 5",
       "componentes": [
         {
           "nombre": "urgencia",
-          "crudo": "regularizada hace ~5 años (2021): contenido a refrescar",
-          "normalizado": 0.833,
+          "crudo": "regularizada hace ~7 años (2019): contenido a refrescar",
+          "normalizado": 1.0,
           "peso": 0.25,
-          "aporte": 20.8
+          "aporte": 25.0
         },
         {
           "nombre": "impacto",
-          "crudo": "2 inmediatas, 3 directas, 5 aguas abajo → IyCS, SI",
-          "normalizado": 0.944,
+          "crudo": "0 inmediatas, 1 directas, 1 aguas abajo",
+          "normalizado": 0.13,
           "peso": 0.35,
-          "aporte": 33.1
+          "aporte": 4.6
+        },
+        {
+          "nombre": "proximidad",
+          "crudo": "final el 2026-12-11 (en 72 días)",
+          "normalizado": 0.803,
+          "peso": 0.25,
+          "aporte": 20.1
+        },
+        {
+          "nombre": "esfuerzo",
+          "crudo": "40 h estimadas (default por nivel 2 (config.json))",
+          "normalizado": 0.333,
+          "peso": 0.15,
+          "aporte": 5.0
+        }
+      ]
+    },
+    {
+      "codigo": "PdP",
+      "total": 32.0,
+      "explicacion": "32/100 = urgencia 4.2 + impacto 22.8 + proximidad 0 + esfuerzo 5",
+      "componentes": [
+        {
+          "nombre": "urgencia",
+          "crudo": "regularizada hace ~1 años (2025): contenido a refrescar",
+          "normalizado": 0.167,
+          "peso": 0.25,
+          "aporte": 4.2
+        },
+        {
+          "nombre": "impacto",
+          "crudo": "0 inmediatas, 3 directas, 9 aguas abajo",
+          "normalizado": 0.652,
+          "peso": 0.35,
+          "aporte": 22.8
         },
         {
           "nombre": "proximidad",
@@ -611,9 +597,44 @@
       ]
     },
     {
-      "codigo": "AM2",
-      "total": 56.4,
-      "explicacion": "56.4/100 = urgencia 0 + impacto 29.2 + proximidad 22.2 + esfuerzo 5",
+      "codigo": "SySL",
+      "total": 28.3,
+      "explicacion": "28.3/100 = urgencia 5 + impacto 18.3 + proximidad 0 + esfuerzo 5",
+      "componentes": [
+        {
+          "nombre": "urgencia",
+          "crudo": "cursando: sin apuro propio todavía",
+          "normalizado": 0.2,
+          "peso": 0.25,
+          "aporte": 5.0
+        },
+        {
+          "nombre": "impacto",
+          "crudo": "1 inmediatas, 2 directas, 5 aguas abajo → BD",
+          "normalizado": 0.522,
+          "peso": 0.35,
+          "aporte": 18.3
+        },
+        {
+          "nombre": "proximidad",
+          "crudo": "sin ventana asignada",
+          "normalizado": 0.0,
+          "peso": 0.25,
+          "aporte": 0.0
+        },
+        {
+          "nombre": "esfuerzo",
+          "crudo": "40 h estimadas (default por nivel 2 (config.json))",
+          "normalizado": 0.333,
+          "peso": 0.15,
+          "aporte": 5.0
+        }
+      ]
+    },
+    {
+      "codigo": "DdS",
+      "total": 24.5,
+      "explicacion": "24.5/100 = urgencia 0 + impacto 18.3 + proximidad 0 + esfuerzo 6.2",
       "componentes": [
         {
           "nombre": "urgencia",
@@ -624,115 +645,10 @@
         },
         {
           "nombre": "impacto",
-          "crudo": "1 inmediatas, 3 directas, 6 aguas abajo → Sim",
-          "normalizado": 0.833,
+          "crudo": "0 inmediatas, 4 directas, 4 aguas abajo",
+          "normalizado": 0.522,
           "peso": 0.35,
-          "aporte": 29.2
-        },
-        {
-          "nombre": "proximidad",
-          "crudo": "final el 2026-09-22 (en 41 días)",
-          "normalizado": 0.888,
-          "peso": 0.25,
-          "aporte": 22.2
-        },
-        {
-          "nombre": "esfuerzo",
-          "crudo": "40 h estimadas (default por nivel 2 (config.json))",
-          "normalizado": 0.333,
-          "peso": 0.15,
-          "aporte": 5.0
-        }
-      ]
-    },
-    {
-      "codigo": "SSOO",
-      "total": 50.1,
-      "explicacion": "50.1/100 = urgencia 16.7 + impacto 11.7 + proximidad 16.7 + esfuerzo 5",
-      "componentes": [
-        {
-          "nombre": "urgencia",
-          "crudo": "regularizada hace ~4 años (2022): contenido a refrescar",
-          "normalizado": 0.667,
-          "peso": 0.25,
-          "aporte": 16.7
-        },
-        {
-          "nombre": "impacto",
-          "crudo": "0 inmediatas, 1 directas, 4 aguas abajo",
-          "normalizado": 0.333,
-          "peso": 0.35,
-          "aporte": 11.7
-        },
-        {
-          "nombre": "proximidad",
-          "crudo": "final el 2026-12-11 (en 121 días)",
-          "normalizado": 0.668,
-          "peso": 0.25,
-          "aporte": 16.7
-        },
-        {
-          "nombre": "esfuerzo",
-          "crudo": "40 h estimadas (default por nivel 2 (config.json))",
-          "normalizado": 0.333,
-          "peso": 0.15,
-          "aporte": 5.0
-        }
-      ]
-    },
-    {
-      "codigo": "F2",
-      "total": 34.9,
-      "explicacion": "34.9/100 = urgencia 4.2 + impacto 5.8 + proximidad 19.9 + esfuerzo 5",
-      "componentes": [
-        {
-          "nombre": "urgencia",
-          "crudo": "regularizada hace ~1 años (2025): contenido a refrescar",
-          "normalizado": 0.167,
-          "peso": 0.25,
-          "aporte": 4.2
-        },
-        {
-          "nombre": "impacto",
-          "crudo": "0 inmediatas, 1 directas, 1 aguas abajo",
-          "normalizado": 0.167,
-          "peso": 0.35,
-          "aporte": 5.8
-        },
-        {
-          "nombre": "proximidad",
-          "crudo": "final el 2026-10-26 (en 75 días)",
-          "normalizado": 0.795,
-          "peso": 0.25,
-          "aporte": 19.9
-        },
-        {
-          "nombre": "esfuerzo",
-          "crudo": "40 h estimadas (default por nivel 2 (config.json))",
-          "normalizado": 0.333,
-          "peso": 0.15,
-          "aporte": 5.0
-        }
-      ]
-    },
-    {
-      "codigo": "BD",
-      "total": 28.4,
-      "explicacion": "28.4/100 = urgencia 12.5 + impacto 9.7 + proximidad 0 + esfuerzo 6.2",
-      "componentes": [
-        {
-          "nombre": "urgencia",
-          "crudo": "regularizada hace ~3 años (2023): contenido a refrescar",
-          "normalizado": 0.5,
-          "peso": 0.25,
-          "aporte": 12.5
-        },
-        {
-          "nombre": "impacto",
-          "crudo": "0 inmediatas, 1 directas, 3 aguas abajo",
-          "normalizado": 0.278,
-          "peso": 0.35,
-          "aporte": 9.7
+          "aporte": 18.3
         },
         {
           "nombre": "proximidad",
@@ -749,17 +665,87 @@
           "aporte": 6.2
         }
       ]
+    },
+    {
+      "codigo": "SSOO",
+      "total": 23.7,
+      "explicacion": "23.7/100 = urgencia 5 + impacto 13.7 + proximidad 0 + esfuerzo 5",
+      "componentes": [
+        {
+          "nombre": "urgencia",
+          "crudo": "cursando: sin apuro propio todavía",
+          "normalizado": 0.2,
+          "peso": 0.25,
+          "aporte": 5.0
+        },
+        {
+          "nombre": "impacto",
+          "crudo": "1 inmediatas, 1 directas, 4 aguas abajo → RD",
+          "normalizado": 0.391,
+          "peso": 0.35,
+          "aporte": 13.7
+        },
+        {
+          "nombre": "proximidad",
+          "crudo": "sin ventana asignada",
+          "normalizado": 0.0,
+          "peso": 0.25,
+          "aporte": 0.0
+        },
+        {
+          "nombre": "esfuerzo",
+          "crudo": "40 h estimadas (default por nivel 2 (config.json))",
+          "normalizado": 0.333,
+          "peso": 0.15,
+          "aporte": 5.0
+        }
+      ]
+    },
+    {
+      "codigo": "Inglés2",
+      "total": 19.1,
+      "explicacion": "19.1/100 = urgencia 5 + impacto 9.1 + proximidad 0 + esfuerzo 5",
+      "componentes": [
+        {
+          "nombre": "urgencia",
+          "crudo": "cursando: sin apuro propio todavía",
+          "normalizado": 0.2,
+          "peso": 0.25,
+          "aporte": 5.0
+        },
+        {
+          "nombre": "impacto",
+          "crudo": "0 inmediatas, 2 directas, 2 aguas abajo",
+          "normalizado": 0.261,
+          "peso": 0.35,
+          "aporte": 9.1
+        },
+        {
+          "nombre": "proximidad",
+          "crudo": "sin ventana asignada",
+          "normalizado": 0.0,
+          "peso": 0.25,
+          "aporte": 0.0
+        },
+        {
+          "nombre": "esfuerzo",
+          "crudo": "40 h estimadas (default por nivel 2 (config.json))",
+          "normalizado": 0.333,
+          "peso": 0.15,
+          "aporte": 5.0
+        }
+      ]
     }
   ],
   "proyeccion": {
     "maxMateriasPorCuatrimestre": 5,
-    "graduacion": "2028-12-22",
-    "cuatrimestresRestantes": 5,
+    "graduacion": "2029-12-11",
+    "cuatrimestresRestantes": 7,
     "pisoTeoricoCuatrimestres": 3,
     "cadenaCritica": [
-      "CD",
-      "RD",
-      "PFinal"
+      "DSI",
+      "AdmSI",
+      "GG"
     ],
     "completa": true,
     "pendientes": [],
@@ -768,9 +754,7 @@
       "se aprueba la cursada de todo lo que se cursa",
       "se aprueba cada final en el primer intento",
       "no hay inscripción a materias nuevas en un cuatrimestre ya empezado",
-      "las anuales arrancan en 1C",
-      "promocionan por parciales (sin final): AN, GG",
-      "se respetan 3 cursada(s) y 4 final(es) fijados en el tablero"
+      "las anuales arrancan en 1C"
     ],
     "violaciones": [],
     "periodos": [
@@ -780,26 +764,28 @@
         "inicio": "2026-08-01",
         "fin": "2026-11-30",
         "cursa": [
-          "AN",
-          "GG"
+          "Inglés2",
+          "SSOO",
+          "SySL"
         ],
         "nuevas": [],
         "continua": [],
         "fijadas": [],
         "recursa": [],
-        "regulariza": [],
-        "promociona": [
-          "AN",
-          "GG"
+        "regulariza": [
+          "Inglés2",
+          "SSOO",
+          "SySL"
         ],
+        "promociona": [],
         "finales": [
           {
             "codigo": "AM2",
             "nombre": "Análisis Matemático II",
-            "ventana": "sep 2026",
-            "ventanaClave": "sep-2026",
+            "ventana": "dic 2026",
+            "ventanaClave": "dic-2026",
             "ventanaEstimada": false,
-            "fecha": "2026-09-22",
+            "fecha": "2026-12-01",
             "llamado": 1,
             "origen": "declarado",
             "preparacion": {
@@ -807,35 +793,35 @@
               "horas": 40.0,
               "diasUtiles": 14,
               "diasCalendario": 17,
-              "inicio": "2026-09-05",
-              "examen": "2026-09-22",
+              "inicio": "2026-11-14",
+              "examen": "2026-12-01",
               "origenHoras": "default por nivel 2 (config.json)"
             },
             "score": {
               "codigo": "AM2",
-              "total": 56.4,
-              "explicacion": "56.4/100 = urgencia 0 + impacto 29.2 + proximidad 22.2 + esfuerzo 5",
+              "total": 75.1,
+              "explicacion": "75.1/100 = urgencia 25 + impacto 24.3 + proximidad 20.8 + esfuerzo 5",
               "componentes": [
                 {
                   "nombre": "urgencia",
-                  "crudo": "regularizada hace ~0 años (2026): contenido a refrescar",
-                  "normalizado": 0.0,
+                  "crudo": "regularizada hace ~7 años (2019): contenido a refrescar",
+                  "normalizado": 1.0,
                   "peso": 0.25,
-                  "aporte": 0.0
+                  "aporte": 25.0
                 },
                 {
                   "nombre": "impacto",
-                  "crudo": "1 inmediatas, 3 directas, 6 aguas abajo → Sim",
-                  "normalizado": 0.833,
+                  "crudo": "1 inmediatas, 3 directas, 7 aguas abajo → Sim",
+                  "normalizado": 0.696,
                   "peso": 0.35,
-                  "aporte": 29.2
+                  "aporte": 24.3
                 },
                 {
                   "nombre": "proximidad",
-                  "crudo": "final el 2026-09-22 (en 41 días)",
-                  "normalizado": 0.888,
+                  "crudo": "final el 2026-12-01 (en 62 días)",
+                  "normalizado": 0.83,
                   "peso": 0.25,
-                  "aporte": 22.2
+                  "aporte": 20.8
                 },
                 {
                   "nombre": "esfuerzo",
@@ -855,9 +841,9 @@
             },
             "intentos": {
               "codigo": "AM2",
-              "usados": 0,
+              "usados": 1,
               "maximo": 4,
-              "restantes": 4,
+              "restantes": 3,
               "situacion": "ok",
               "mensaje": "sin intentos usados (4 disponibles)"
             },
@@ -866,46 +852,46 @@
           {
             "codigo": "F2",
             "nombre": "Física II",
-            "ventana": "oct 2026 (esp.)",
-            "ventanaClave": "oct-2026",
+            "ventana": "dic 2026",
+            "ventanaClave": "dic-2026",
             "ventanaEstimada": false,
-            "fecha": "2026-10-26",
-            "llamado": 1,
+            "fecha": "2026-12-11",
+            "llamado": 2,
             "origen": "declarado",
             "preparacion": {
               "codigo": "F2",
               "horas": 40.0,
               "diasUtiles": 14,
               "diasCalendario": 17,
-              "inicio": "2026-10-09",
-              "examen": "2026-10-26",
+              "inicio": "2026-11-24",
+              "examen": "2026-12-11",
               "origenHoras": "default por nivel 2 (config.json)"
             },
             "score": {
               "codigo": "F2",
-              "total": 35.3,
-              "explicacion": "35.3/100 = urgencia 4.2 + impacto 6.2 + proximidad 19.9 + esfuerzo 5",
+              "total": 54.7,
+              "explicacion": "54.7/100 = urgencia 25 + impacto 4.6 + proximidad 20.1 + esfuerzo 5",
               "componentes": [
                 {
                   "nombre": "urgencia",
-                  "crudo": "regularizada hace ~1 años (2025): contenido a refrescar",
-                  "normalizado": 0.167,
+                  "crudo": "regularizada hace ~7 años (2019): contenido a refrescar",
+                  "normalizado": 1.0,
                   "peso": 0.25,
-                  "aporte": 4.2
+                  "aporte": 25.0
                 },
                 {
                   "nombre": "impacto",
                   "crudo": "0 inmediatas, 1 directas, 1 aguas abajo",
-                  "normalizado": 0.176,
+                  "normalizado": 0.13,
                   "peso": 0.35,
-                  "aporte": 6.2
+                  "aporte": 4.6
                 },
                 {
                   "nombre": "proximidad",
-                  "crudo": "final el 2026-10-26 (en 75 días)",
-                  "normalizado": 0.795,
+                  "crudo": "final el 2026-12-11 (en 72 días)",
+                  "normalizado": 0.803,
                   "peso": 0.25,
-                  "aporte": 19.9
+                  "aporte": 20.1
                 },
                 {
                   "nombre": "esfuerzo",
@@ -934,48 +920,48 @@
             "slug": "fisica-2"
           },
           {
-            "codigo": "AdC",
-            "nombre": "Arquitectura de Computadoras",
+            "codigo": "SyPN",
+            "nombre": "Sistemas y Procesos de Negocio",
             "ventana": "dic 2026",
             "ventanaClave": "dic-2026",
             "ventanaEstimada": false,
-            "fecha": "2026-12-01",
-            "llamado": 1,
-            "origen": "declarado",
+            "fecha": "2026-12-22",
+            "llamado": 3,
+            "origen": "sugerido",
             "preparacion": {
-              "codigo": "AdC",
+              "codigo": "SyPN",
               "horas": 45.0,
               "diasUtiles": 15,
               "diasCalendario": 18,
-              "inicio": "2026-11-13",
-              "examen": "2026-12-01",
+              "inicio": "2026-12-04",
+              "examen": "2026-12-22",
               "origenHoras": "default por nivel 1 (config.json)"
             },
             "score": {
-              "codigo": "AdC",
-              "total": 73.0,
-              "explicacion": "73/100 = urgencia 25 + impacto 26.8 + proximidad 17.4 + esfuerzo 3.8",
+              "codigo": "SyPN",
+              "total": 59.9,
+              "explicacion": "59.9/100 = urgencia 12.5 + impacto 24.3 + proximidad 19.3 + esfuerzo 3.8",
               "componentes": [
                 {
                   "nombre": "urgencia",
-                  "crudo": "regularizada hace ~6 años (2020): contenido a refrescar",
-                  "normalizado": 1.0,
+                  "crudo": "regularizada hace ~3 años (2023): contenido a refrescar",
+                  "normalizado": 0.5,
                   "peso": 0.25,
-                  "aporte": 25.0
+                  "aporte": 12.5
                 },
                 {
                   "nombre": "impacto",
-                  "crudo": "1 inmediatas, 2 directas, 6 aguas abajo → CD",
-                  "normalizado": 0.765,
+                  "crudo": "1 inmediatas, 1 directas, 11 aguas abajo → DSI",
+                  "normalizado": 0.696,
                   "peso": 0.35,
-                  "aporte": 26.8
+                  "aporte": 24.3
                 },
                 {
                   "nombre": "proximidad",
-                  "crudo": "final el 2026-12-01 (en 111 días)",
-                  "normalizado": 0.696,
+                  "crudo": "final el 2026-12-22 (en 83 días)",
+                  "normalizado": 0.773,
                   "peso": 0.25,
-                  "aporte": 17.4
+                  "aporte": 19.3
                 },
                 {
                   "nombre": "esfuerzo",
@@ -987,14 +973,14 @@
               ]
             },
             "regularidad": {
-              "codigo": "AdC",
+              "codigo": "SyPN",
               "situacion": "vigente",
               "vence": null,
               "diasRestantes": null,
               "supuesto": "la regularidad no vence (vigencia_regularidad.modo = no_vence)"
             },
             "intentos": {
-              "codigo": "AdC",
+              "codigo": "SyPN",
               "usados": 0,
               "maximo": 4,
               "restantes": 4,
@@ -1004,48 +990,48 @@
             "slug": null
           },
           {
-            "codigo": "SSOO",
-            "nombre": "Sistemas Operativos",
-            "ventana": "dic 2026",
-            "ventanaClave": "dic-2026",
-            "ventanaEstimada": false,
-            "fecha": "2026-12-11",
-            "llamado": 2,
+            "codigo": "PdP",
+            "nombre": "Paradigmas de Programación",
+            "ventana": "feb-mar 2027 (est.)",
+            "ventanaClave": "feb-mar-2027",
+            "ventanaEstimada": true,
+            "fecha": "2027-02-10",
+            "llamado": 1,
             "origen": "sugerido",
             "preparacion": {
-              "codigo": "SSOO",
+              "codigo": "PdP",
               "horas": 40.0,
               "diasUtiles": 14,
               "diasCalendario": 17,
-              "inicio": "2026-11-24",
-              "examen": "2026-12-11",
+              "inicio": "2027-01-24",
+              "examen": "2027-02-10",
               "origenHoras": "default por nivel 2 (config.json)"
             },
             "score": {
-              "codigo": "SSOO",
-              "total": 50.8,
-              "explicacion": "50.8/100 = urgencia 16.7 + impacto 12.4 + proximidad 16.7 + esfuerzo 5",
+              "codigo": "PdP",
+              "total": 47.9,
+              "explicacion": "47.9/100 = urgencia 4.2 + impacto 22.8 + proximidad 15.9 + esfuerzo 5",
               "componentes": [
                 {
                   "nombre": "urgencia",
-                  "crudo": "regularizada hace ~4 años (2022): contenido a refrescar",
-                  "normalizado": 0.667,
+                  "crudo": "regularizada hace ~1 años (2025): contenido a refrescar",
+                  "normalizado": 0.167,
                   "peso": 0.25,
-                  "aporte": 16.7
+                  "aporte": 4.2
                 },
                 {
                   "nombre": "impacto",
-                  "crudo": "0 inmediatas, 1 directas, 4 aguas abajo",
-                  "normalizado": 0.353,
+                  "crudo": "0 inmediatas, 3 directas, 9 aguas abajo",
+                  "normalizado": 0.652,
                   "peso": 0.35,
-                  "aporte": 12.4
+                  "aporte": 22.8
                 },
                 {
                   "nombre": "proximidad",
-                  "crudo": "final el 2026-12-11 (en 121 días)",
-                  "normalizado": 0.668,
+                  "crudo": "final el 2027-02-10 (en 133 días)",
+                  "normalizado": 0.636,
                   "peso": 0.25,
-                  "aporte": 16.7
+                  "aporte": 15.9
                 },
                 {
                   "nombre": "esfuerzo",
@@ -1057,14 +1043,14 @@
               ]
             },
             "regularidad": {
-              "codigo": "SSOO",
+              "codigo": "PdP",
               "situacion": "vigente",
               "vence": null,
               "diasRestantes": null,
               "supuesto": "la regularidad no vence (vigencia_regularidad.modo = no_vence)"
             },
             "intentos": {
-              "codigo": "SSOO",
+              "codigo": "PdP",
               "usados": 0,
               "maximo": 4,
               "restantes": 4,
@@ -1074,48 +1060,48 @@
             "slug": null
           },
           {
-            "codigo": "BD",
-            "nombre": "Bases de Datos",
+            "codigo": "DdS",
+            "nombre": "Desarrollo de Software",
             "ventana": "feb-mar 2027 (est.)",
             "ventanaClave": "feb-mar-2027",
             "ventanaEstimada": true,
-            "fecha": "2027-02-10",
-            "llamado": 1,
-            "origen": "fijado",
+            "fecha": "2027-02-22",
+            "llamado": 2,
+            "origen": "sugerido",
             "preparacion": {
-              "codigo": "BD",
+              "codigo": "DdS",
               "horas": 35.0,
               "diasUtiles": 12,
               "diasCalendario": 14,
-              "inicio": "2027-01-27",
-              "examen": "2027-02-10",
+              "inicio": "2027-02-08",
+              "examen": "2027-02-22",
               "origenHoras": "default por nivel 3 (config.json)"
             },
             "score": {
-              "codigo": "BD",
-              "total": 41.5,
-              "explicacion": "41.5/100 = urgencia 12.5 + impacto 10.3 + proximidad 12.5 + esfuerzo 6.2",
+              "codigo": "DdS",
+              "total": 39.6,
+              "explicacion": "39.6/100 = urgencia 0 + impacto 18.3 + proximidad 15.1 + esfuerzo 6.2",
               "componentes": [
                 {
                   "nombre": "urgencia",
-                  "crudo": "regularizada hace ~3 años (2023): contenido a refrescar",
-                  "normalizado": 0.5,
+                  "crudo": "regularizada hace ~0 años (2026): contenido a refrescar",
+                  "normalizado": 0.0,
                   "peso": 0.25,
-                  "aporte": 12.5
+                  "aporte": 0.0
                 },
                 {
                   "nombre": "impacto",
-                  "crudo": "0 inmediatas, 1 directas, 3 aguas abajo",
-                  "normalizado": 0.294,
+                  "crudo": "0 inmediatas, 4 directas, 4 aguas abajo",
+                  "normalizado": 0.522,
                   "peso": 0.35,
-                  "aporte": 10.3
+                  "aporte": 18.3
                 },
                 {
                   "nombre": "proximidad",
-                  "crudo": "final el 2027-02-10 (en 182 días)",
-                  "normalizado": 0.501,
+                  "crudo": "final el 2027-02-22 (en 145 días)",
+                  "normalizado": 0.603,
                   "peso": 0.25,
-                  "aporte": 12.5
+                  "aporte": 15.1
                 },
                 {
                   "nombre": "esfuerzo",
@@ -1127,14 +1113,14 @@
               ]
             },
             "regularidad": {
-              "codigo": "BD",
+              "codigo": "DdS",
               "situacion": "vigente",
               "vence": null,
               "diasRestantes": null,
               "supuesto": "la regularidad no vence (vigencia_regularidad.modo = no_vence)"
             },
             "intentos": {
-              "codigo": "BD",
+              "codigo": "DdS",
               "usados": 0,
               "maximo": 4,
               "restantes": 4,
@@ -1145,47 +1131,47 @@
           },
           {
             "codigo": "SySL",
-            "nombre": "Sintaxis y Semántica de Lenguajes",
+            "nombre": "Sintaxis y Semántica de los Lenguajes",
             "ventana": "feb-mar 2027 (est.)",
             "ventanaClave": "feb-mar-2027",
             "ventanaEstimada": true,
-            "fecha": "2027-02-22",
-            "llamado": 2,
-            "origen": "fijado",
+            "fecha": "2027-03-06",
+            "llamado": 3,
+            "origen": "sugerido",
             "preparacion": {
               "codigo": "SySL",
               "horas": 40.0,
               "diasUtiles": 14,
               "diasCalendario": 17,
-              "inicio": "2027-02-05",
-              "examen": "2027-02-22",
+              "inicio": "2027-02-17",
+              "examen": "2027-03-06",
               "origenHoras": "default por nivel 2 (config.json)"
             },
             "score": {
               "codigo": "SySL",
-              "total": 66.3,
-              "explicacion": "66.3/100 = urgencia 20.8 + impacto 28.8 + proximidad 11.7 + esfuerzo 5",
+              "total": 37.9,
+              "explicacion": "37.9/100 = urgencia 5 + impacto 13.7 + proximidad 14.2 + esfuerzo 5",
               "componentes": [
                 {
                   "nombre": "urgencia",
-                  "crudo": "regularizada hace ~5 años (2021): contenido a refrescar",
-                  "normalizado": 0.833,
+                  "crudo": "cursando: sin apuro propio todavía",
+                  "normalizado": 0.2,
                   "peso": 0.25,
-                  "aporte": 20.8
+                  "aporte": 5.0
                 },
                 {
                   "nombre": "impacto",
-                  "crudo": "2 inmediatas, 2 directas, 4 aguas abajo → IyCS, SI",
-                  "normalizado": 0.824,
+                  "crudo": "0 inmediatas, 2 directas, 5 aguas abajo",
+                  "normalizado": 0.391,
                   "peso": 0.35,
-                  "aporte": 28.8
+                  "aporte": 13.7
                 },
                 {
                   "nombre": "proximidad",
-                  "crudo": "final el 2027-02-22 (en 194 días)",
-                  "normalizado": 0.468,
+                  "crudo": "final el 2027-03-06 (en 157 días)",
+                  "normalizado": 0.57,
                   "peso": 0.25,
-                  "aporte": 11.7
+                  "aporte": 14.2
                 },
                 {
                   "nombre": "esfuerzo",
@@ -1201,7 +1187,7 @@
               "situacion": "vigente",
               "vence": null,
               "diasRestantes": null,
-              "supuesto": "la regularidad no vence (vigencia_regularidad.modo = no_vence)"
+              "supuesto": "cursando: la regularidad arranca al cerrar la cursada"
             },
             "intentos": {
               "codigo": "SySL",
@@ -1211,7 +1197,7 @@
               "situacion": "ok",
               "mensaje": "sin intentos usados (4 disponibles)"
             },
-            "slug": null
+            "slug": "sintaxis-y-semantica-de-los-lenguajes"
           }
         ],
         "cupo": 5,
@@ -1223,34 +1209,174 @@
         "inicio": "2027-03-01",
         "fin": "2027-07-15",
         "cursa": [
-          "CD",
-          "IO",
-          "IyCS",
-          "SI",
-          "TpA"
+          "AN",
+          "BD",
+          "DSI",
+          "RD",
+          "Sim"
         ],
         "nuevas": [
-          "CD",
-          "IO",
-          "IyCS",
-          "SI",
-          "TpA"
+          "DSI",
+          "AN",
+          "RD",
+          "BD",
+          "Sim"
         ],
         "continua": [],
         "fijadas": [],
         "recursa": [],
         "regulariza": [
-          "CD",
-          "IO",
-          "IyCS",
-          "SI",
-          "TpA"
+          "AN",
+          "BD",
+          "DSI",
+          "RD",
+          "Sim"
         ],
         "promociona": [],
         "finales": [
           {
-            "codigo": "CD",
-            "nombre": "Comunicación de Datos",
+            "codigo": "Inglés2",
+            "nombre": "Inglés II",
+            "ventana": "mayo 2027 (est.)",
+            "ventanaClave": "mayo-2027",
+            "ventanaEstimada": true,
+            "fecha": "2027-05-19",
+            "llamado": 1,
+            "origen": "sugerido",
+            "preparacion": {
+              "codigo": "Inglés2",
+              "horas": 40.0,
+              "diasUtiles": 14,
+              "diasCalendario": 17,
+              "inicio": "2027-05-02",
+              "examen": "2027-05-19",
+              "origenHoras": "default por nivel 2 (config.json)"
+            },
+            "score": {
+              "codigo": "Inglés2",
+              "total": 29.7,
+              "explicacion": "29.7/100 = urgencia 5 + impacto 10.5 + proximidad 9.2 + esfuerzo 5",
+              "componentes": [
+                {
+                  "nombre": "urgencia",
+                  "crudo": "cursando: sin apuro propio todavía",
+                  "normalizado": 0.2,
+                  "peso": 0.25,
+                  "aporte": 5.0
+                },
+                {
+                  "nombre": "impacto",
+                  "crudo": "0 inmediatas, 2 directas, 2 aguas abajo",
+                  "normalizado": 0.3,
+                  "peso": 0.35,
+                  "aporte": 10.5
+                },
+                {
+                  "nombre": "proximidad",
+                  "crudo": "final el 2027-05-19 (en 231 días)",
+                  "normalizado": 0.367,
+                  "peso": 0.25,
+                  "aporte": 9.2
+                },
+                {
+                  "nombre": "esfuerzo",
+                  "crudo": "40 h estimadas (default por nivel 2 (config.json))",
+                  "normalizado": 0.333,
+                  "peso": 0.15,
+                  "aporte": 5.0
+                }
+              ]
+            },
+            "regularidad": {
+              "codigo": "Inglés2",
+              "situacion": "vigente",
+              "vence": null,
+              "diasRestantes": null,
+              "supuesto": "cursando: la regularidad arranca al cerrar la cursada"
+            },
+            "intentos": {
+              "codigo": "Inglés2",
+              "usados": 0,
+              "maximo": 4,
+              "restantes": 4,
+              "situacion": "ok",
+              "mensaje": "sin intentos usados (4 disponibles)"
+            },
+            "slug": null
+          },
+          {
+            "codigo": "SSOO",
+            "nombre": "Sistemas Operativos",
+            "ventana": "jul-1 2027 (est.)",
+            "ventanaClave": "jul-1-2027",
+            "ventanaEstimada": true,
+            "fecha": "2027-07-13",
+            "llamado": 1,
+            "origen": "sugerido",
+            "preparacion": {
+              "codigo": "SSOO",
+              "horas": 40.0,
+              "diasUtiles": 14,
+              "diasCalendario": 17,
+              "inicio": "2027-06-26",
+              "examen": "2027-07-13",
+              "origenHoras": "default por nivel 2 (config.json)"
+            },
+            "score": {
+              "codigo": "SSOO",
+              "total": 25.9,
+              "explicacion": "25.9/100 = urgencia 5 + impacto 10.5 + proximidad 5.4 + esfuerzo 5",
+              "componentes": [
+                {
+                  "nombre": "urgencia",
+                  "crudo": "cursando: sin apuro propio todavía",
+                  "normalizado": 0.2,
+                  "peso": 0.25,
+                  "aporte": 5.0
+                },
+                {
+                  "nombre": "impacto",
+                  "crudo": "0 inmediatas, 1 directas, 4 aguas abajo",
+                  "normalizado": 0.3,
+                  "peso": 0.35,
+                  "aporte": 10.5
+                },
+                {
+                  "nombre": "proximidad",
+                  "crudo": "final el 2027-07-13 (en 286 días)",
+                  "normalizado": 0.216,
+                  "peso": 0.25,
+                  "aporte": 5.4
+                },
+                {
+                  "nombre": "esfuerzo",
+                  "crudo": "40 h estimadas (default por nivel 2 (config.json))",
+                  "normalizado": 0.333,
+                  "peso": 0.15,
+                  "aporte": 5.0
+                }
+              ]
+            },
+            "regularidad": {
+              "codigo": "SSOO",
+              "situacion": "vigente",
+              "vence": null,
+              "diasRestantes": null,
+              "supuesto": "cursando: la regularidad arranca al cerrar la cursada"
+            },
+            "intentos": {
+              "codigo": "SSOO",
+              "usados": 0,
+              "maximo": 4,
+              "restantes": 4,
+              "situacion": "ok",
+              "mensaje": "sin intentos usados (4 disponibles)"
+            },
+            "slug": "sistemas-operativos"
+          },
+          {
+            "codigo": "DSI",
+            "nombre": "Diseño de Sistemas de Información",
             "ventana": "jul-2 2027 (est.)",
             "ventanaClave": "jul-2-2027",
             "ventanaEstimada": true,
@@ -1258,7 +1384,7 @@
             "llamado": 1,
             "origen": "sugerido",
             "preparacion": {
-              "codigo": "CD",
+              "codigo": "DSI",
               "horas": 35.0,
               "diasUtiles": 12,
               "diasCalendario": 14,
@@ -1267,9 +1393,9 @@
               "origenHoras": "default por nivel 3 (config.json)"
             },
             "score": {
-              "codigo": "CD",
-              "total": 33.5,
-              "explicacion": "33.5/100 = urgencia 7.5 + impacto 18.7 + proximidad 1.1 + esfuerzo 6.2",
+              "codigo": "DSI",
+              "total": 51.3,
+              "explicacion": "51.3/100 = urgencia 7.5 + impacto 33.1 + proximidad 4.5 + esfuerzo 6.2",
               "componentes": [
                 {
                   "nombre": "urgencia",
@@ -1280,17 +1406,17 @@
                 },
                 {
                   "nombre": "impacto",
-                  "crudo": "0 inmediatas, 2 directas, 4 aguas abajo",
-                  "normalizado": 0.533,
+                  "crudo": "0 inmediatas, 5 directas, 7 aguas abajo",
+                  "normalizado": 0.944,
                   "peso": 0.35,
-                  "aporte": 18.7
+                  "aporte": 33.1
                 },
                 {
                   "nombre": "proximidad",
-                  "crudo": "final el 2027-07-27 (en 349 días)",
-                  "normalizado": 0.044,
+                  "crudo": "final el 2027-07-27 (en 300 días)",
+                  "normalizado": 0.178,
                   "peso": 0.25,
-                  "aporte": 1.1
+                  "aporte": 4.5
                 },
                 {
                   "nombre": "esfuerzo",
@@ -1302,14 +1428,14 @@
               ]
             },
             "regularidad": {
-              "codigo": "CD",
+              "codigo": "DSI",
               "situacion": "no-aplica",
               "vence": null,
               "diasRestantes": null,
               "supuesto": null
             },
             "intentos": {
-              "codigo": "CD",
+              "codigo": "DSI",
               "usados": 0,
               "maximo": 4,
               "restantes": 4,
@@ -1328,27 +1454,34 @@
         "inicio": "2027-08-01",
         "fin": "2027-11-30",
         "cursa": [
-          "RD",
-          "Sim"
+          "AdmSI",
+          "ELEC3_1",
+          "ELEC4_1",
+          "IO",
+          "IyCS"
         ],
         "nuevas": [
-          "Sim",
-          "RD"
+          "AdmSI",
+          "IO",
+          "IyCS",
+          "ELEC3_1",
+          "ELEC4_1"
         ],
         "continua": [],
-        "fijadas": [
-          "Sim"
-        ],
+        "fijadas": [],
         "recursa": [],
         "regulariza": [
-          "RD",
-          "Sim"
+          "AdmSI",
+          "ELEC3_1",
+          "ELEC4_1",
+          "IO",
+          "IyCS"
         ],
         "promociona": [],
         "finales": [
           {
-            "codigo": "IyCS",
-            "nombre": "Ingeniería y Calidad de Software",
+            "codigo": "AN",
+            "nombre": "Análisis Numérico",
             "ventana": "sep 2027 (est.)",
             "ventanaClave": "sep-2027",
             "ventanaEstimada": true,
@@ -1356,18 +1489,18 @@
             "llamado": 1,
             "origen": "sugerido",
             "preparacion": {
-              "codigo": "IyCS",
-              "horas": 30.0,
-              "diasUtiles": 10,
-              "diasCalendario": 12,
-              "inicio": "2027-09-10",
+              "codigo": "AN",
+              "horas": 35.0,
+              "diasUtiles": 12,
+              "diasCalendario": 14,
+              "inicio": "2027-09-08",
               "examen": "2027-09-22",
-              "origenHoras": "default por nivel 4 (config.json)"
+              "origenHoras": "default por nivel 3 (config.json)"
             },
             "score": {
-              "codigo": "IyCS",
-              "total": 26.7,
-              "explicacion": "26.7/100 = urgencia 7.5 + impacto 11.7 + proximidad 0 + esfuerzo 7.5",
+              "codigo": "AN",
+              "total": 39.5,
+              "explicacion": "39.5/100 = urgencia 7.5 + impacto 25.3 + proximidad 0.5 + esfuerzo 6.2",
               "componentes": [
                 {
                   "nombre": "urgencia",
@@ -1378,14 +1511,84 @@
                 },
                 {
                   "nombre": "impacto",
-                  "crudo": "0 inmediatas, 2 directas, 2 aguas abajo",
-                  "normalizado": 0.333,
+                  "crudo": "1 inmediatas, 3 directas, 4 aguas abajo → IA",
+                  "normalizado": 0.722,
                   "peso": 0.35,
-                  "aporte": 11.7
+                  "aporte": 25.3
                 },
                 {
                   "nombre": "proximidad",
-                  "crudo": "final el 2027-09-22 (en 406 días)",
+                  "crudo": "final el 2027-09-22 (en 357 días)",
+                  "normalizado": 0.022,
+                  "peso": 0.25,
+                  "aporte": 0.5
+                },
+                {
+                  "nombre": "esfuerzo",
+                  "crudo": "35 h estimadas (default por nivel 3 (config.json))",
+                  "normalizado": 0.417,
+                  "peso": 0.15,
+                  "aporte": 6.2
+                }
+              ]
+            },
+            "regularidad": {
+              "codigo": "AN",
+              "situacion": "no-aplica",
+              "vence": null,
+              "diasRestantes": null,
+              "supuesto": null
+            },
+            "intentos": {
+              "codigo": "AN",
+              "usados": 0,
+              "maximo": 4,
+              "restantes": 4,
+              "situacion": "ok",
+              "mensaje": "sin intentos usados (4 disponibles)"
+            },
+            "slug": null
+          },
+          {
+            "codigo": "AdmSI",
+            "nombre": "Administración de Sistemas de Información",
+            "ventana": "dic 2027 (est.)",
+            "ventanaClave": "dic-2027",
+            "ventanaEstimada": true,
+            "fecha": "2027-12-01",
+            "llamado": 1,
+            "origen": "sugerido",
+            "preparacion": {
+              "codigo": "AdmSI",
+              "horas": 30.0,
+              "diasUtiles": 10,
+              "diasCalendario": 12,
+              "inicio": "2027-11-19",
+              "examen": "2027-12-01",
+              "origenHoras": "default por nivel 4 (config.json)"
+            },
+            "score": {
+              "codigo": "AdmSI",
+              "total": 39.7,
+              "explicacion": "39.7/100 = urgencia 7.5 + impacto 24.7 + proximidad 0 + esfuerzo 7.5",
+              "componentes": [
+                {
+                  "nombre": "urgencia",
+                  "crudo": "sin año de cursada: no hay señal de urgencia",
+                  "normalizado": 0.3,
+                  "peso": 0.25,
+                  "aporte": 7.5
+                },
+                {
+                  "nombre": "impacto",
+                  "crudo": "0 inmediatas, 4 directas, 4 aguas abajo",
+                  "normalizado": 0.706,
+                  "peso": 0.35,
+                  "aporte": 24.7
+                },
+                {
+                  "nombre": "proximidad",
+                  "crudo": "final el 2027-12-01 (en 427 días)",
                   "normalizado": 0.0,
                   "peso": 0.25,
                   "aporte": 0.0
@@ -1400,14 +1603,84 @@
               ]
             },
             "regularidad": {
-              "codigo": "IyCS",
+              "codigo": "AdmSI",
               "situacion": "no-aplica",
               "vence": null,
               "diasRestantes": null,
               "supuesto": null
             },
             "intentos": {
-              "codigo": "IyCS",
+              "codigo": "AdmSI",
+              "usados": 0,
+              "maximo": 4,
+              "restantes": 4,
+              "situacion": "ok",
+              "mensaje": "sin intentos usados (4 disponibles)"
+            },
+            "slug": null
+          },
+          {
+            "codigo": "BD",
+            "nombre": "Bases de Datos",
+            "ventana": "dic 2027 (est.)",
+            "ventanaClave": "dic-2027",
+            "ventanaEstimada": true,
+            "fecha": "2027-12-11",
+            "llamado": 2,
+            "origen": "sugerido",
+            "preparacion": {
+              "codigo": "BD",
+              "horas": 35.0,
+              "diasUtiles": 12,
+              "diasCalendario": 14,
+              "inicio": "2027-11-27",
+              "examen": "2027-12-11",
+              "origenHoras": "default por nivel 3 (config.json)"
+            },
+            "score": {
+              "codigo": "BD",
+              "total": 36.3,
+              "explicacion": "36.3/100 = urgencia 7.5 + impacto 22.6 + proximidad 0 + esfuerzo 6.2",
+              "componentes": [
+                {
+                  "nombre": "urgencia",
+                  "crudo": "sin año de cursada: no hay señal de urgencia",
+                  "normalizado": 0.3,
+                  "peso": 0.25,
+                  "aporte": 7.5
+                },
+                {
+                  "nombre": "impacto",
+                  "crudo": "1 inmediatas, 2 directas, 4 aguas abajo → CdD",
+                  "normalizado": 0.647,
+                  "peso": 0.35,
+                  "aporte": 22.6
+                },
+                {
+                  "nombre": "proximidad",
+                  "crudo": "final el 2027-12-11 (en 437 días)",
+                  "normalizado": 0.0,
+                  "peso": 0.25,
+                  "aporte": 0.0
+                },
+                {
+                  "nombre": "esfuerzo",
+                  "crudo": "35 h estimadas (default por nivel 3 (config.json))",
+                  "normalizado": 0.417,
+                  "peso": 0.15,
+                  "aporte": 6.2
+                }
+              ]
+            },
+            "regularidad": {
+              "codigo": "BD",
+              "situacion": "no-aplica",
+              "vence": null,
+              "diasRestantes": null,
+              "supuesto": null
+            },
+            "intentos": {
+              "codigo": "BD",
               "usados": 0,
               "maximo": 4,
               "restantes": 4,
@@ -1422,22 +1695,22 @@
             "ventana": "dic 2027 (est.)",
             "ventanaClave": "dic-2027",
             "ventanaEstimada": true,
-            "fecha": "2027-12-01",
-            "llamado": 1,
+            "fecha": "2027-12-22",
+            "llamado": 3,
             "origen": "sugerido",
             "preparacion": {
               "codigo": "RD",
               "horas": 30.0,
               "diasUtiles": 10,
               "diasCalendario": 12,
-              "inicio": "2027-11-19",
-              "examen": "2027-12-01",
+              "inicio": "2027-12-10",
+              "examen": "2027-12-22",
               "origenHoras": "default por nivel 4 (config.json)"
             },
             "score": {
               "codigo": "RD",
-              "total": 46.5,
-              "explicacion": "46.5/100 = urgencia 7.5 + impacto 31.5 + proximidad 0 + esfuerzo 7.5",
+              "total": 33.5,
+              "explicacion": "33.5/100 = urgencia 7.5 + impacto 18.5 + proximidad 0 + esfuerzo 7.5",
               "componentes": [
                 {
                   "nombre": "urgencia",
@@ -1449,13 +1722,13 @@
                 {
                   "nombre": "impacto",
                   "crudo": "0 inmediatas, 3 directas, 3 aguas abajo",
-                  "normalizado": 0.9,
+                  "normalizado": 0.529,
                   "peso": 0.35,
-                  "aporte": 31.5
+                  "aporte": 18.5
                 },
                 {
                   "nombre": "proximidad",
-                  "crudo": "final el 2027-12-01 (en 476 días)",
+                  "crudo": "final el 2027-12-22 (en 448 días)",
                   "normalizado": 0.0,
                   "peso": 0.25,
                   "aporte": 0.0
@@ -1487,27 +1760,27 @@
             "slug": null
           },
           {
-            "codigo": "IO",
-            "nombre": "Investigación Operativa",
-            "ventana": "dic 2027 (est.)",
-            "ventanaClave": "dic-2027",
+            "codigo": "IyCS",
+            "nombre": "Ingeniería y Calidad de Software",
+            "ventana": "feb-mar 2028 (est.)",
+            "ventanaClave": "feb-mar-2028",
             "ventanaEstimada": true,
-            "fecha": "2027-12-11",
-            "llamado": 2,
+            "fecha": "2028-02-10",
+            "llamado": 1,
             "origen": "sugerido",
             "preparacion": {
-              "codigo": "IO",
+              "codigo": "IyCS",
               "horas": 30.0,
               "diasUtiles": 10,
               "diasCalendario": 12,
-              "inicio": "2027-11-29",
-              "examen": "2027-12-11",
+              "inicio": "2028-01-29",
+              "examen": "2028-02-10",
               "origenHoras": "default por nivel 4 (config.json)"
             },
             "score": {
-              "codigo": "IO",
-              "total": 25.5,
-              "explicacion": "25.5/100 = urgencia 7.5 + impacto 10.5 + proximidad 0 + esfuerzo 7.5",
+              "codigo": "IyCS",
+              "total": 30.0,
+              "explicacion": "30/100 = urgencia 7.5 + impacto 15 + proximidad 0 + esfuerzo 7.5",
               "componentes": [
                 {
                   "nombre": "urgencia",
@@ -1518,14 +1791,14 @@
                 },
                 {
                   "nombre": "impacto",
-                  "crudo": "0 inmediatas, 1 directas, 1 aguas abajo",
-                  "normalizado": 0.3,
+                  "crudo": "0 inmediatas, 2 directas, 2 aguas abajo",
+                  "normalizado": 0.429,
                   "peso": 0.35,
-                  "aporte": 10.5
+                  "aporte": 15.0
                 },
                 {
                   "nombre": "proximidad",
-                  "crudo": "final el 2027-12-11 (en 486 días)",
+                  "crudo": "final el 2028-02-10 (en 498 días)",
                   "normalizado": 0.0,
                   "peso": 0.25,
                   "aporte": 0.0
@@ -1540,14 +1813,14 @@
               ]
             },
             "regularidad": {
-              "codigo": "IO",
+              "codigo": "IyCS",
               "situacion": "no-aplica",
               "vence": null,
               "diasRestantes": null,
               "supuesto": null
             },
             "intentos": {
-              "codigo": "IO",
+              "codigo": "IyCS",
               "usados": 0,
               "maximo": 4,
               "restantes": 4,
@@ -1559,25 +1832,25 @@
           {
             "codigo": "Sim",
             "nombre": "Simulación",
-            "ventana": "dic 2027 (est.)",
-            "ventanaClave": "dic-2027",
+            "ventana": "feb-mar 2028 (est.)",
+            "ventanaClave": "feb-mar-2028",
             "ventanaEstimada": true,
-            "fecha": "2027-12-22",
-            "llamado": 3,
+            "fecha": "2028-02-22",
+            "llamado": 2,
             "origen": "sugerido",
             "preparacion": {
               "codigo": "Sim",
               "horas": 30.0,
               "diasUtiles": 10,
               "diasCalendario": 12,
-              "inicio": "2027-12-10",
-              "examen": "2027-12-22",
+              "inicio": "2028-02-10",
+              "examen": "2028-02-22",
               "origenHoras": "default por nivel 4 (config.json)"
             },
             "score": {
               "codigo": "Sim",
-              "total": 25.5,
-              "explicacion": "25.5/100 = urgencia 7.5 + impacto 10.5 + proximidad 0 + esfuerzo 7.5",
+              "total": 30.0,
+              "explicacion": "30/100 = urgencia 7.5 + impacto 15 + proximidad 0 + esfuerzo 7.5",
               "componentes": [
                 {
                   "nombre": "urgencia",
@@ -1588,14 +1861,14 @@
                 },
                 {
                   "nombre": "impacto",
-                  "crudo": "0 inmediatas, 1 directas, 1 aguas abajo",
-                  "normalizado": 0.3,
+                  "crudo": "0 inmediatas, 2 directas, 2 aguas abajo",
+                  "normalizado": 0.429,
                   "peso": 0.35,
-                  "aporte": 10.5
+                  "aporte": 15.0
                 },
                 {
                   "nombre": "proximidad",
-                  "crudo": "final el 2027-12-22 (en 497 días)",
+                  "crudo": "final el 2028-02-22 (en 510 días)",
                   "normalizado": 0.0,
                   "peso": 0.25,
                   "aporte": 0.0
@@ -1627,12 +1900,884 @@
             "slug": null
           },
           {
-            "codigo": "TpA",
-            "nombre": "Tecnología para la Automatización",
+            "codigo": "IO",
+            "nombre": "Investigación Operativa",
             "ventana": "feb-mar 2028 (est.)",
             "ventanaClave": "feb-mar-2028",
             "ventanaEstimada": true,
-            "fecha": "2028-02-10",
+            "fecha": "2028-03-06",
+            "llamado": 3,
+            "origen": "sugerido",
+            "preparacion": {
+              "codigo": "IO",
+              "horas": 30.0,
+              "diasUtiles": 10,
+              "diasCalendario": 12,
+              "inicio": "2028-02-23",
+              "examen": "2028-03-06",
+              "origenHoras": "default por nivel 4 (config.json)"
+            },
+            "score": {
+              "codigo": "IO",
+              "total": 22.5,
+              "explicacion": "22.5/100 = urgencia 7.5 + impacto 7.5 + proximidad 0 + esfuerzo 7.5",
+              "componentes": [
+                {
+                  "nombre": "urgencia",
+                  "crudo": "sin año de cursada: no hay señal de urgencia",
+                  "normalizado": 0.3,
+                  "peso": 0.25,
+                  "aporte": 7.5
+                },
+                {
+                  "nombre": "impacto",
+                  "crudo": "0 inmediatas, 1 directas, 1 aguas abajo",
+                  "normalizado": 0.214,
+                  "peso": 0.35,
+                  "aporte": 7.5
+                },
+                {
+                  "nombre": "proximidad",
+                  "crudo": "final el 2028-03-06 (en 523 días)",
+                  "normalizado": 0.0,
+                  "peso": 0.25,
+                  "aporte": 0.0
+                },
+                {
+                  "nombre": "esfuerzo",
+                  "crudo": "30 h estimadas (default por nivel 4 (config.json))",
+                  "normalizado": 0.5,
+                  "peso": 0.15,
+                  "aporte": 7.5
+                }
+              ]
+            },
+            "regularidad": {
+              "codigo": "IO",
+              "situacion": "no-aplica",
+              "vence": null,
+              "diasRestantes": null,
+              "supuesto": null
+            },
+            "intentos": {
+              "codigo": "IO",
+              "usados": 0,
+              "maximo": 4,
+              "restantes": 4,
+              "situacion": "ok",
+              "mensaje": "sin intentos usados (4 disponibles)"
+            },
+            "slug": null
+          }
+        ],
+        "cupo": 5,
+        "inscripcionAbierta": true
+      },
+      {
+        "cuatrimestre": "1C-2028",
+        "etiqueta": "1C 2028",
+        "inicio": "2028-03-01",
+        "fin": "2028-07-15",
+        "cursa": [
+          "CdD",
+          "ELEC4_2",
+          "ELEC5_1",
+          "ELEC5_2",
+          "PFinal"
+        ],
+        "nuevas": [
+          "PFinal",
+          "CdD",
+          "ELEC4_2",
+          "ELEC5_1",
+          "ELEC5_2"
+        ],
+        "continua": [],
+        "fijadas": [],
+        "recursa": [],
+        "regulariza": [
+          "CdD",
+          "ELEC4_2",
+          "ELEC5_1",
+          "ELEC5_2"
+        ],
+        "promociona": [],
+        "finales": [
+          {
+            "codigo": "ELEC4_1",
+            "nombre": "Electiva 4º nivel #1 (a elegir)",
+            "ventana": "mayo 2028 (est.)",
+            "ventanaClave": "mayo-2028",
+            "ventanaEstimada": true,
+            "fecha": "2028-05-19",
+            "llamado": 1,
+            "origen": "sugerido",
+            "preparacion": {
+              "codigo": "ELEC4_1",
+              "horas": 30.0,
+              "diasUtiles": 10,
+              "diasCalendario": 12,
+              "inicio": "2028-05-07",
+              "examen": "2028-05-19",
+              "origenHoras": "default por nivel 4 (config.json)"
+            },
+            "score": {
+              "codigo": "ELEC4_1",
+              "total": 15.0,
+              "explicacion": "15/100 = urgencia 7.5 + impacto 0 + proximidad 0 + esfuerzo 7.5",
+              "componentes": [
+                {
+                  "nombre": "urgencia",
+                  "crudo": "sin año de cursada: no hay señal de urgencia",
+                  "normalizado": 0.3,
+                  "peso": 0.25,
+                  "aporte": 7.5
+                },
+                {
+                  "nombre": "impacto",
+                  "crudo": "0 inmediatas, 0 directas, 0 aguas abajo",
+                  "normalizado": 0.0,
+                  "peso": 0.35,
+                  "aporte": 0.0
+                },
+                {
+                  "nombre": "proximidad",
+                  "crudo": "final el 2028-05-19 (en 597 días)",
+                  "normalizado": 0.0,
+                  "peso": 0.25,
+                  "aporte": 0.0
+                },
+                {
+                  "nombre": "esfuerzo",
+                  "crudo": "30 h estimadas (default por nivel 4 (config.json))",
+                  "normalizado": 0.5,
+                  "peso": 0.15,
+                  "aporte": 7.5
+                }
+              ]
+            },
+            "regularidad": {
+              "codigo": "ELEC4_1",
+              "situacion": "no-aplica",
+              "vence": null,
+              "diasRestantes": null,
+              "supuesto": null
+            },
+            "intentos": {
+              "codigo": "ELEC4_1",
+              "usados": 0,
+              "maximo": 4,
+              "restantes": 4,
+              "situacion": "ok",
+              "mensaje": "sin intentos usados (4 disponibles)"
+            },
+            "slug": null
+          },
+          {
+            "codigo": "ELEC3_1",
+            "nombre": "Electiva 3º nivel #1 (a elegir)",
+            "ventana": "jul-1 2028 (est.)",
+            "ventanaClave": "jul-1-2028",
+            "ventanaEstimada": true,
+            "fecha": "2028-07-13",
+            "llamado": 1,
+            "origen": "sugerido",
+            "preparacion": {
+              "codigo": "ELEC3_1",
+              "horas": 35.0,
+              "diasUtiles": 12,
+              "diasCalendario": 14,
+              "inicio": "2028-06-29",
+              "examen": "2028-07-13",
+              "origenHoras": "default por nivel 3 (config.json)"
+            },
+            "score": {
+              "codigo": "ELEC3_1",
+              "total": 13.7,
+              "explicacion": "13.7/100 = urgencia 7.5 + impacto 0 + proximidad 0 + esfuerzo 6.2",
+              "componentes": [
+                {
+                  "nombre": "urgencia",
+                  "crudo": "sin año de cursada: no hay señal de urgencia",
+                  "normalizado": 0.3,
+                  "peso": 0.25,
+                  "aporte": 7.5
+                },
+                {
+                  "nombre": "impacto",
+                  "crudo": "0 inmediatas, 0 directas, 0 aguas abajo",
+                  "normalizado": 0.0,
+                  "peso": 0.35,
+                  "aporte": 0.0
+                },
+                {
+                  "nombre": "proximidad",
+                  "crudo": "final el 2028-07-13 (en 652 días)",
+                  "normalizado": 0.0,
+                  "peso": 0.25,
+                  "aporte": 0.0
+                },
+                {
+                  "nombre": "esfuerzo",
+                  "crudo": "35 h estimadas (default por nivel 3 (config.json))",
+                  "normalizado": 0.417,
+                  "peso": 0.15,
+                  "aporte": 6.2
+                }
+              ]
+            },
+            "regularidad": {
+              "codigo": "ELEC3_1",
+              "situacion": "no-aplica",
+              "vence": null,
+              "diasRestantes": null,
+              "supuesto": null
+            },
+            "intentos": {
+              "codigo": "ELEC3_1",
+              "usados": 0,
+              "maximo": 4,
+              "restantes": 4,
+              "situacion": "ok",
+              "mensaje": "sin intentos usados (4 disponibles)"
+            },
+            "slug": null
+          },
+          {
+            "codigo": "CdD",
+            "nombre": "Ciencia de Datos",
+            "ventana": "jul-2 2028 (est.)",
+            "ventanaClave": "jul-2-2028",
+            "ventanaEstimada": true,
+            "fecha": "2028-07-27",
+            "llamado": 1,
+            "origen": "sugerido",
+            "preparacion": {
+              "codigo": "CdD",
+              "horas": 25.0,
+              "diasUtiles": 9,
+              "diasCalendario": 11,
+              "inicio": "2028-07-16",
+              "examen": "2028-07-27",
+              "origenHoras": "default por nivel 5 (config.json)"
+            },
+            "score": {
+              "codigo": "CdD",
+              "total": 16.2,
+              "explicacion": "16.2/100 = urgencia 7.5 + impacto 0 + proximidad 0 + esfuerzo 8.7",
+              "componentes": [
+                {
+                  "nombre": "urgencia",
+                  "crudo": "sin año de cursada: no hay señal de urgencia",
+                  "normalizado": 0.3,
+                  "peso": 0.25,
+                  "aporte": 7.5
+                },
+                {
+                  "nombre": "impacto",
+                  "crudo": "0 inmediatas, 0 directas, 0 aguas abajo",
+                  "normalizado": 0.0,
+                  "peso": 0.35,
+                  "aporte": 0.0
+                },
+                {
+                  "nombre": "proximidad",
+                  "crudo": "final el 2028-07-27 (en 666 días)",
+                  "normalizado": 0.0,
+                  "peso": 0.25,
+                  "aporte": 0.0
+                },
+                {
+                  "nombre": "esfuerzo",
+                  "crudo": "25 h estimadas (default por nivel 5 (config.json))",
+                  "normalizado": 0.583,
+                  "peso": 0.15,
+                  "aporte": 8.7
+                }
+              ]
+            },
+            "regularidad": {
+              "codigo": "CdD",
+              "situacion": "no-aplica",
+              "vence": null,
+              "diasRestantes": null,
+              "supuesto": null
+            },
+            "intentos": {
+              "codigo": "CdD",
+              "usados": 0,
+              "maximo": 4,
+              "restantes": 4,
+              "situacion": "ok",
+              "mensaje": "sin intentos usados (4 disponibles)"
+            },
+            "slug": null
+          }
+        ],
+        "cupo": 5,
+        "inscripcionAbierta": true
+      },
+      {
+        "cuatrimestre": "2C-2028",
+        "etiqueta": "2C 2028",
+        "inicio": "2028-08-01",
+        "fin": "2028-11-30",
+        "cursa": [
+          "ELEC5_3",
+          "ELEC5_4",
+          "IA",
+          "PFinal",
+          "TpA"
+        ],
+        "nuevas": [
+          "ELEC5_3",
+          "ELEC5_4",
+          "TpA",
+          "IA"
+        ],
+        "continua": [
+          "PFinal"
+        ],
+        "fijadas": [],
+        "recursa": [],
+        "regulariza": [
+          "ELEC5_3",
+          "ELEC5_4",
+          "IA",
+          "PFinal",
+          "TpA"
+        ],
+        "promociona": [],
+        "finales": [
+          {
+            "codigo": "ELEC5_1",
+            "nombre": "Electiva 5º nivel #1 (a elegir)",
+            "ventana": "sep 2028 (est.)",
+            "ventanaClave": "sep-2028",
+            "ventanaEstimada": true,
+            "fecha": "2028-09-22",
+            "llamado": 1,
+            "origen": "sugerido",
+            "preparacion": {
+              "codigo": "ELEC5_1",
+              "horas": 25.0,
+              "diasUtiles": 9,
+              "diasCalendario": 11,
+              "inicio": "2028-09-11",
+              "examen": "2028-09-22",
+              "origenHoras": "default por nivel 5 (config.json)"
+            },
+            "score": {
+              "codigo": "ELEC5_1",
+              "total": 16.2,
+              "explicacion": "16.2/100 = urgencia 7.5 + impacto 0 + proximidad 0 + esfuerzo 8.7",
+              "componentes": [
+                {
+                  "nombre": "urgencia",
+                  "crudo": "sin año de cursada: no hay señal de urgencia",
+                  "normalizado": 0.3,
+                  "peso": 0.25,
+                  "aporte": 7.5
+                },
+                {
+                  "nombre": "impacto",
+                  "crudo": "0 inmediatas, 0 directas, 0 aguas abajo",
+                  "normalizado": 0.0,
+                  "peso": 0.35,
+                  "aporte": 0.0
+                },
+                {
+                  "nombre": "proximidad",
+                  "crudo": "final el 2028-09-22 (en 723 días)",
+                  "normalizado": 0.0,
+                  "peso": 0.25,
+                  "aporte": 0.0
+                },
+                {
+                  "nombre": "esfuerzo",
+                  "crudo": "25 h estimadas (default por nivel 5 (config.json))",
+                  "normalizado": 0.583,
+                  "peso": 0.15,
+                  "aporte": 8.7
+                }
+              ]
+            },
+            "regularidad": {
+              "codigo": "ELEC5_1",
+              "situacion": "no-aplica",
+              "vence": null,
+              "diasRestantes": null,
+              "supuesto": null
+            },
+            "intentos": {
+              "codigo": "ELEC5_1",
+              "usados": 0,
+              "maximo": 4,
+              "restantes": 4,
+              "situacion": "ok",
+              "mensaje": "sin intentos usados (4 disponibles)"
+            },
+            "slug": null
+          },
+          {
+            "codigo": "ELEC5_2",
+            "nombre": "Electiva 5º nivel #2 (a elegir)",
+            "ventana": "dic 2028 (est.)",
+            "ventanaClave": "dic-2028",
+            "ventanaEstimada": true,
+            "fecha": "2028-12-01",
+            "llamado": 1,
+            "origen": "sugerido",
+            "preparacion": {
+              "codigo": "ELEC5_2",
+              "horas": 25.0,
+              "diasUtiles": 9,
+              "diasCalendario": 11,
+              "inicio": "2028-11-20",
+              "examen": "2028-12-01",
+              "origenHoras": "default por nivel 5 (config.json)"
+            },
+            "score": {
+              "codigo": "ELEC5_2",
+              "total": 16.2,
+              "explicacion": "16.2/100 = urgencia 7.5 + impacto 0 + proximidad 0 + esfuerzo 8.7",
+              "componentes": [
+                {
+                  "nombre": "urgencia",
+                  "crudo": "sin año de cursada: no hay señal de urgencia",
+                  "normalizado": 0.3,
+                  "peso": 0.25,
+                  "aporte": 7.5
+                },
+                {
+                  "nombre": "impacto",
+                  "crudo": "0 inmediatas, 0 directas, 0 aguas abajo",
+                  "normalizado": 0.0,
+                  "peso": 0.35,
+                  "aporte": 0.0
+                },
+                {
+                  "nombre": "proximidad",
+                  "crudo": "final el 2028-12-01 (en 793 días)",
+                  "normalizado": 0.0,
+                  "peso": 0.25,
+                  "aporte": 0.0
+                },
+                {
+                  "nombre": "esfuerzo",
+                  "crudo": "25 h estimadas (default por nivel 5 (config.json))",
+                  "normalizado": 0.583,
+                  "peso": 0.15,
+                  "aporte": 8.7
+                }
+              ]
+            },
+            "regularidad": {
+              "codigo": "ELEC5_2",
+              "situacion": "no-aplica",
+              "vence": null,
+              "diasRestantes": null,
+              "supuesto": null
+            },
+            "intentos": {
+              "codigo": "ELEC5_2",
+              "usados": 0,
+              "maximo": 4,
+              "restantes": 4,
+              "situacion": "ok",
+              "mensaje": "sin intentos usados (4 disponibles)"
+            },
+            "slug": null
+          },
+          {
+            "codigo": "ELEC5_3",
+            "nombre": "Electiva 5º nivel #3 (a elegir)",
+            "ventana": "dic 2028 (est.)",
+            "ventanaClave": "dic-2028",
+            "ventanaEstimada": true,
+            "fecha": "2028-12-11",
+            "llamado": 2,
+            "origen": "sugerido",
+            "preparacion": {
+              "codigo": "ELEC5_3",
+              "horas": 25.0,
+              "diasUtiles": 9,
+              "diasCalendario": 11,
+              "inicio": "2028-11-30",
+              "examen": "2028-12-11",
+              "origenHoras": "default por nivel 5 (config.json)"
+            },
+            "score": {
+              "codigo": "ELEC5_3",
+              "total": 16.2,
+              "explicacion": "16.2/100 = urgencia 7.5 + impacto 0 + proximidad 0 + esfuerzo 8.7",
+              "componentes": [
+                {
+                  "nombre": "urgencia",
+                  "crudo": "sin año de cursada: no hay señal de urgencia",
+                  "normalizado": 0.3,
+                  "peso": 0.25,
+                  "aporte": 7.5
+                },
+                {
+                  "nombre": "impacto",
+                  "crudo": "0 inmediatas, 0 directas, 0 aguas abajo",
+                  "normalizado": 0.0,
+                  "peso": 0.35,
+                  "aporte": 0.0
+                },
+                {
+                  "nombre": "proximidad",
+                  "crudo": "final el 2028-12-11 (en 803 días)",
+                  "normalizado": 0.0,
+                  "peso": 0.25,
+                  "aporte": 0.0
+                },
+                {
+                  "nombre": "esfuerzo",
+                  "crudo": "25 h estimadas (default por nivel 5 (config.json))",
+                  "normalizado": 0.583,
+                  "peso": 0.15,
+                  "aporte": 8.7
+                }
+              ]
+            },
+            "regularidad": {
+              "codigo": "ELEC5_3",
+              "situacion": "no-aplica",
+              "vence": null,
+              "diasRestantes": null,
+              "supuesto": null
+            },
+            "intentos": {
+              "codigo": "ELEC5_3",
+              "usados": 0,
+              "maximo": 4,
+              "restantes": 4,
+              "situacion": "ok",
+              "mensaje": "sin intentos usados (4 disponibles)"
+            },
+            "slug": null
+          },
+          {
+            "codigo": "ELEC5_4",
+            "nombre": "Electiva 5º nivel #4 (a elegir)",
+            "ventana": "dic 2028 (est.)",
+            "ventanaClave": "dic-2028",
+            "ventanaEstimada": true,
+            "fecha": "2028-12-22",
+            "llamado": 3,
+            "origen": "sugerido",
+            "preparacion": {
+              "codigo": "ELEC5_4",
+              "horas": 25.0,
+              "diasUtiles": 9,
+              "diasCalendario": 11,
+              "inicio": "2028-12-11",
+              "examen": "2028-12-22",
+              "origenHoras": "default por nivel 5 (config.json)"
+            },
+            "score": {
+              "codigo": "ELEC5_4",
+              "total": 16.2,
+              "explicacion": "16.2/100 = urgencia 7.5 + impacto 0 + proximidad 0 + esfuerzo 8.7",
+              "componentes": [
+                {
+                  "nombre": "urgencia",
+                  "crudo": "sin año de cursada: no hay señal de urgencia",
+                  "normalizado": 0.3,
+                  "peso": 0.25,
+                  "aporte": 7.5
+                },
+                {
+                  "nombre": "impacto",
+                  "crudo": "0 inmediatas, 0 directas, 0 aguas abajo",
+                  "normalizado": 0.0,
+                  "peso": 0.35,
+                  "aporte": 0.0
+                },
+                {
+                  "nombre": "proximidad",
+                  "crudo": "final el 2028-12-22 (en 814 días)",
+                  "normalizado": 0.0,
+                  "peso": 0.25,
+                  "aporte": 0.0
+                },
+                {
+                  "nombre": "esfuerzo",
+                  "crudo": "25 h estimadas (default por nivel 5 (config.json))",
+                  "normalizado": 0.583,
+                  "peso": 0.15,
+                  "aporte": 8.7
+                }
+              ]
+            },
+            "regularidad": {
+              "codigo": "ELEC5_4",
+              "situacion": "no-aplica",
+              "vence": null,
+              "diasRestantes": null,
+              "supuesto": null
+            },
+            "intentos": {
+              "codigo": "ELEC5_4",
+              "usados": 0,
+              "maximo": 4,
+              "restantes": 4,
+              "situacion": "ok",
+              "mensaje": "sin intentos usados (4 disponibles)"
+            },
+            "slug": null
+          },
+          {
+            "codigo": "IA",
+            "nombre": "Inteligencia Artificial",
+            "ventana": "feb-mar 2029 (est.)",
+            "ventanaClave": "feb-mar-2029",
+            "ventanaEstimada": true,
+            "fecha": "2029-02-10",
+            "llamado": 1,
+            "origen": "sugerido",
+            "preparacion": {
+              "codigo": "IA",
+              "horas": 25.0,
+              "diasUtiles": 9,
+              "diasCalendario": 11,
+              "inicio": "2029-01-30",
+              "examen": "2029-02-10",
+              "origenHoras": "default por nivel 5 (config.json)"
+            },
+            "score": {
+              "codigo": "IA",
+              "total": 16.2,
+              "explicacion": "16.2/100 = urgencia 7.5 + impacto 0 + proximidad 0 + esfuerzo 8.7",
+              "componentes": [
+                {
+                  "nombre": "urgencia",
+                  "crudo": "sin año de cursada: no hay señal de urgencia",
+                  "normalizado": 0.3,
+                  "peso": 0.25,
+                  "aporte": 7.5
+                },
+                {
+                  "nombre": "impacto",
+                  "crudo": "0 inmediatas, 0 directas, 0 aguas abajo",
+                  "normalizado": 0.0,
+                  "peso": 0.35,
+                  "aporte": 0.0
+                },
+                {
+                  "nombre": "proximidad",
+                  "crudo": "final el 2029-02-10 (en 864 días)",
+                  "normalizado": 0.0,
+                  "peso": 0.25,
+                  "aporte": 0.0
+                },
+                {
+                  "nombre": "esfuerzo",
+                  "crudo": "25 h estimadas (default por nivel 5 (config.json))",
+                  "normalizado": 0.583,
+                  "peso": 0.15,
+                  "aporte": 8.7
+                }
+              ]
+            },
+            "regularidad": {
+              "codigo": "IA",
+              "situacion": "no-aplica",
+              "vence": null,
+              "diasRestantes": null,
+              "supuesto": null
+            },
+            "intentos": {
+              "codigo": "IA",
+              "usados": 0,
+              "maximo": 4,
+              "restantes": 4,
+              "situacion": "ok",
+              "mensaje": "sin intentos usados (4 disponibles)"
+            },
+            "slug": null
+          },
+          {
+            "codigo": "PFinal",
+            "nombre": "Proyecto Final",
+            "ventana": "feb-mar 2029 (est.)",
+            "ventanaClave": "feb-mar-2029",
+            "ventanaEstimada": true,
+            "fecha": "2029-02-22",
+            "llamado": 2,
+            "origen": "sugerido",
+            "preparacion": {
+              "codigo": "PFinal",
+              "horas": 25.0,
+              "diasUtiles": 9,
+              "diasCalendario": 11,
+              "inicio": "2029-02-11",
+              "examen": "2029-02-22",
+              "origenHoras": "default por nivel 5 (config.json)"
+            },
+            "score": {
+              "codigo": "PFinal",
+              "total": 16.2,
+              "explicacion": "16.2/100 = urgencia 7.5 + impacto 0 + proximidad 0 + esfuerzo 8.7",
+              "componentes": [
+                {
+                  "nombre": "urgencia",
+                  "crudo": "sin año de cursada: no hay señal de urgencia",
+                  "normalizado": 0.3,
+                  "peso": 0.25,
+                  "aporte": 7.5
+                },
+                {
+                  "nombre": "impacto",
+                  "crudo": "0 inmediatas, 0 directas, 0 aguas abajo",
+                  "normalizado": 0.0,
+                  "peso": 0.35,
+                  "aporte": 0.0
+                },
+                {
+                  "nombre": "proximidad",
+                  "crudo": "final el 2029-02-22 (en 876 días)",
+                  "normalizado": 0.0,
+                  "peso": 0.25,
+                  "aporte": 0.0
+                },
+                {
+                  "nombre": "esfuerzo",
+                  "crudo": "25 h estimadas (default por nivel 5 (config.json))",
+                  "normalizado": 0.583,
+                  "peso": 0.15,
+                  "aporte": 8.7
+                }
+              ]
+            },
+            "regularidad": {
+              "codigo": "PFinal",
+              "situacion": "no-aplica",
+              "vence": null,
+              "diasRestantes": null,
+              "supuesto": null
+            },
+            "intentos": {
+              "codigo": "PFinal",
+              "usados": 0,
+              "maximo": 4,
+              "restantes": 4,
+              "situacion": "ok",
+              "mensaje": "sin intentos usados (4 disponibles)"
+            },
+            "slug": null
+          },
+          {
+            "codigo": "ELEC4_2",
+            "nombre": "Electiva 4º nivel #2 (a elegir)",
+            "ventana": "feb-mar 2029 (est.)",
+            "ventanaClave": "feb-mar-2029",
+            "ventanaEstimada": true,
+            "fecha": "2029-03-06",
+            "llamado": 3,
+            "origen": "sugerido",
+            "preparacion": {
+              "codigo": "ELEC4_2",
+              "horas": 30.0,
+              "diasUtiles": 10,
+              "diasCalendario": 12,
+              "inicio": "2029-02-22",
+              "examen": "2029-03-06",
+              "origenHoras": "default por nivel 4 (config.json)"
+            },
+            "score": {
+              "codigo": "ELEC4_2",
+              "total": 15.0,
+              "explicacion": "15/100 = urgencia 7.5 + impacto 0 + proximidad 0 + esfuerzo 7.5",
+              "componentes": [
+                {
+                  "nombre": "urgencia",
+                  "crudo": "sin año de cursada: no hay señal de urgencia",
+                  "normalizado": 0.3,
+                  "peso": 0.25,
+                  "aporte": 7.5
+                },
+                {
+                  "nombre": "impacto",
+                  "crudo": "0 inmediatas, 0 directas, 0 aguas abajo",
+                  "normalizado": 0.0,
+                  "peso": 0.35,
+                  "aporte": 0.0
+                },
+                {
+                  "nombre": "proximidad",
+                  "crudo": "final el 2029-03-06 (en 888 días)",
+                  "normalizado": 0.0,
+                  "peso": 0.25,
+                  "aporte": 0.0
+                },
+                {
+                  "nombre": "esfuerzo",
+                  "crudo": "30 h estimadas (default por nivel 4 (config.json))",
+                  "normalizado": 0.5,
+                  "peso": 0.15,
+                  "aporte": 7.5
+                }
+              ]
+            },
+            "regularidad": {
+              "codigo": "ELEC4_2",
+              "situacion": "no-aplica",
+              "vence": null,
+              "diasRestantes": null,
+              "supuesto": null
+            },
+            "intentos": {
+              "codigo": "ELEC4_2",
+              "usados": 0,
+              "maximo": 4,
+              "restantes": 4,
+              "situacion": "ok",
+              "mensaje": "sin intentos usados (4 disponibles)"
+            },
+            "slug": null
+          }
+        ],
+        "cupo": 5,
+        "inscripcionAbierta": true
+      },
+      {
+        "cuatrimestre": "1C-2029",
+        "etiqueta": "1C 2029",
+        "inicio": "2029-03-01",
+        "fin": "2029-07-15",
+        "cursa": [
+          "GG",
+          "PPS",
+          "SG",
+          "SSI"
+        ],
+        "nuevas": [
+          "GG",
+          "PPS",
+          "SG",
+          "SSI"
+        ],
+        "continua": [],
+        "fijadas": [],
+        "recursa": [],
+        "regulariza": [
+          "GG",
+          "PPS",
+          "SG",
+          "SSI"
+        ],
+        "promociona": [],
+        "finales": [
+          {
+            "codigo": "TpA",
+            "nombre": "Tecnologías para la Automatización",
+            "ventana": "mayo 2029 (est.)",
+            "ventanaClave": "mayo-2029",
+            "ventanaEstimada": true,
+            "fecha": "2029-05-19",
             "llamado": 1,
             "origen": "sugerido",
             "preparacion": {
@@ -1640,8 +2785,8 @@
               "horas": 30.0,
               "diasUtiles": 10,
               "diasCalendario": 12,
-              "inicio": "2028-01-29",
-              "examen": "2028-02-10",
+              "inicio": "2029-05-07",
+              "examen": "2029-05-19",
               "origenHoras": "default por nivel 4 (config.json)"
             },
             "score": {
@@ -1665,7 +2810,7 @@
                 },
                 {
                   "nombre": "proximidad",
-                  "crudo": "final el 2028-02-10 (en 547 días)",
+                  "crudo": "final el 2029-05-19 (en 962 días)",
                   "normalizado": 0.0,
                   "peso": 0.25,
                   "aporte": 0.0
@@ -1697,27 +2842,27 @@
             "slug": null
           },
           {
-            "codigo": "SI",
-            "nombre": "Seminario Integrador",
-            "ventana": "feb-mar 2028 (est.)",
-            "ventanaClave": "feb-mar-2028",
+            "codigo": "GG",
+            "nombre": "Gestión Gerencial",
+            "ventana": "jul-2 2029 (est.)",
+            "ventanaClave": "jul-2-2029",
             "ventanaEstimada": true,
-            "fecha": "2028-02-22",
-            "llamado": 2,
+            "fecha": "2029-07-27",
+            "llamado": 1,
             "origen": "sugerido",
             "preparacion": {
-              "codigo": "SI",
-              "horas": 35.0,
-              "diasUtiles": 12,
-              "diasCalendario": 14,
-              "inicio": "2028-02-08",
-              "examen": "2028-02-22",
-              "origenHoras": "default por nivel 3 (config.json)"
+              "codigo": "GG",
+              "horas": 25.0,
+              "diasUtiles": 9,
+              "diasCalendario": 11,
+              "inicio": "2029-07-16",
+              "examen": "2029-07-27",
+              "origenHoras": "default por nivel 5 (config.json)"
             },
             "score": {
-              "codigo": "SI",
-              "total": 13.7,
-              "explicacion": "13.7/100 = urgencia 7.5 + impacto 0 + proximidad 0 + esfuerzo 6.2",
+              "codigo": "GG",
+              "total": 16.2,
+              "explicacion": "16.2/100 = urgencia 7.5 + impacto 0 + proximidad 0 + esfuerzo 8.7",
               "componentes": [
                 {
                   "nombre": "urgencia",
@@ -1735,29 +2880,29 @@
                 },
                 {
                   "nombre": "proximidad",
-                  "crudo": "final el 2028-02-22 (en 559 días)",
+                  "crudo": "final el 2029-07-27 (en 1031 días)",
                   "normalizado": 0.0,
                   "peso": 0.25,
                   "aporte": 0.0
                 },
                 {
                   "nombre": "esfuerzo",
-                  "crudo": "35 h estimadas (default por nivel 3 (config.json))",
-                  "normalizado": 0.417,
+                  "crudo": "25 h estimadas (default por nivel 5 (config.json))",
+                  "normalizado": 0.583,
                   "peso": 0.15,
-                  "aporte": 6.2
+                  "aporte": 8.7
                 }
               ]
             },
             "regularidad": {
-              "codigo": "SI",
+              "codigo": "GG",
               "situacion": "no-aplica",
               "vence": null,
               "diasRestantes": null,
               "supuesto": null
             },
             "intentos": {
-              "codigo": "SI",
+              "codigo": "GG",
               "usados": 0,
               "maximo": 4,
               "restantes": 4,
@@ -1771,41 +2916,25 @@
         "inscripcionAbierta": true
       },
       {
-        "cuatrimestre": "1C-2028",
-        "etiqueta": "1C 2028",
-        "inicio": "2028-03-01",
-        "fin": "2028-07-15",
-        "cursa": [
-          "IA",
-          "PFinal",
-          "PPS",
-          "SSI"
-        ],
-        "nuevas": [
-          "IA",
-          "PFinal",
-          "PPS",
-          "SSI"
-        ],
+        "cuatrimestre": "2C-2029",
+        "etiqueta": "2C 2029",
+        "inicio": "2029-08-01",
+        "fin": "2029-11-30",
+        "cursa": [],
+        "nuevas": [],
         "continua": [],
-        "fijadas": [
-          "IA"
-        ],
+        "fijadas": [],
         "recursa": [],
-        "regulariza": [
-          "IA",
-          "PPS",
-          "SSI"
-        ],
+        "regulariza": [],
         "promociona": [],
         "finales": [
           {
             "codigo": "PPS",
             "nombre": "Práctica Profesional Supervisada",
-            "ventana": "jul-2 2028 (est.)",
-            "ventanaClave": "jul-2-2028",
+            "ventana": "sep 2029 (est.)",
+            "ventanaClave": "sep-2029",
             "ventanaEstimada": true,
-            "fecha": "2028-07-27",
+            "fecha": "2029-09-22",
             "llamado": 1,
             "origen": "sugerido",
             "preparacion": {
@@ -1813,8 +2942,8 @@
               "horas": 25.0,
               "diasUtiles": 9,
               "diasCalendario": 11,
-              "inicio": "2028-07-16",
-              "examen": "2028-07-27",
+              "inicio": "2029-09-11",
+              "examen": "2029-09-22",
               "origenHoras": "default por nivel 5 (config.json)"
             },
             "score": {
@@ -1838,7 +2967,7 @@
                 },
                 {
                   "nombre": "proximidad",
-                  "crudo": "final el 2028-07-27 (en 715 días)",
+                  "crudo": "final el 2029-09-22 (en 1088 días)",
                   "normalizado": 0.0,
                   "peso": 0.25,
                   "aporte": 0.0
@@ -1861,175 +2990,6 @@
             },
             "intentos": {
               "codigo": "PPS",
-              "usados": 0,
-              "maximo": 4,
-              "restantes": 4,
-              "situacion": "ok",
-              "mensaje": "sin intentos usados (4 disponibles)"
-            },
-            "slug": null
-          }
-        ],
-        "cupo": 5,
-        "inscripcionAbierta": true
-      },
-      {
-        "cuatrimestre": "2C-2028",
-        "etiqueta": "2C 2028",
-        "inicio": "2028-08-01",
-        "fin": "2028-11-30",
-        "cursa": [
-          "PFinal",
-          "SG"
-        ],
-        "nuevas": [
-          "SG"
-        ],
-        "continua": [
-          "PFinal"
-        ],
-        "fijadas": [
-          "SG"
-        ],
-        "recursa": [],
-        "regulariza": [
-          "PFinal",
-          "SG"
-        ],
-        "promociona": [],
-        "finales": [
-          {
-            "codigo": "SSI",
-            "nombre": "Seguridad en los Sistemas de Información",
-            "ventana": "sep 2028 (est.)",
-            "ventanaClave": "sep-2028",
-            "ventanaEstimada": true,
-            "fecha": "2028-09-22",
-            "llamado": 1,
-            "origen": "sugerido",
-            "preparacion": {
-              "codigo": "SSI",
-              "horas": 25.0,
-              "diasUtiles": 9,
-              "diasCalendario": 11,
-              "inicio": "2028-09-11",
-              "examen": "2028-09-22",
-              "origenHoras": "default por nivel 5 (config.json)"
-            },
-            "score": {
-              "codigo": "SSI",
-              "total": 16.2,
-              "explicacion": "16.2/100 = urgencia 7.5 + impacto 0 + proximidad 0 + esfuerzo 8.7",
-              "componentes": [
-                {
-                  "nombre": "urgencia",
-                  "crudo": "sin año de cursada: no hay señal de urgencia",
-                  "normalizado": 0.3,
-                  "peso": 0.25,
-                  "aporte": 7.5
-                },
-                {
-                  "nombre": "impacto",
-                  "crudo": "0 inmediatas, 0 directas, 0 aguas abajo",
-                  "normalizado": 0.0,
-                  "peso": 0.35,
-                  "aporte": 0.0
-                },
-                {
-                  "nombre": "proximidad",
-                  "crudo": "final el 2028-09-22 (en 772 días)",
-                  "normalizado": 0.0,
-                  "peso": 0.25,
-                  "aporte": 0.0
-                },
-                {
-                  "nombre": "esfuerzo",
-                  "crudo": "25 h estimadas (default por nivel 5 (config.json))",
-                  "normalizado": 0.583,
-                  "peso": 0.15,
-                  "aporte": 8.7
-                }
-              ]
-            },
-            "regularidad": {
-              "codigo": "SSI",
-              "situacion": "no-aplica",
-              "vence": null,
-              "diasRestantes": null,
-              "supuesto": null
-            },
-            "intentos": {
-              "codigo": "SSI",
-              "usados": 0,
-              "maximo": 4,
-              "restantes": 4,
-              "situacion": "ok",
-              "mensaje": "sin intentos usados (4 disponibles)"
-            },
-            "slug": null
-          },
-          {
-            "codigo": "IA",
-            "nombre": "Inteligencia Artificial",
-            "ventana": "dic 2028 (est.)",
-            "ventanaClave": "dic-2028",
-            "ventanaEstimada": true,
-            "fecha": "2028-12-01",
-            "llamado": 1,
-            "origen": "fijado",
-            "preparacion": {
-              "codigo": "IA",
-              "horas": 25.0,
-              "diasUtiles": 9,
-              "diasCalendario": 11,
-              "inicio": "2028-11-20",
-              "examen": "2028-12-01",
-              "origenHoras": "default por nivel 5 (config.json)"
-            },
-            "score": {
-              "codigo": "IA",
-              "total": 16.2,
-              "explicacion": "16.2/100 = urgencia 7.5 + impacto 0 + proximidad 0 + esfuerzo 8.7",
-              "componentes": [
-                {
-                  "nombre": "urgencia",
-                  "crudo": "sin año de cursada: no hay señal de urgencia",
-                  "normalizado": 0.3,
-                  "peso": 0.25,
-                  "aporte": 7.5
-                },
-                {
-                  "nombre": "impacto",
-                  "crudo": "0 inmediatas, 0 directas, 0 aguas abajo",
-                  "normalizado": 0.0,
-                  "peso": 0.35,
-                  "aporte": 0.0
-                },
-                {
-                  "nombre": "proximidad",
-                  "crudo": "final el 2028-12-01 (en 842 días)",
-                  "normalizado": 0.0,
-                  "peso": 0.25,
-                  "aporte": 0.0
-                },
-                {
-                  "nombre": "esfuerzo",
-                  "crudo": "25 h estimadas (default por nivel 5 (config.json))",
-                  "normalizado": 0.583,
-                  "peso": 0.15,
-                  "aporte": 8.7
-                }
-              ]
-            },
-            "regularidad": {
-              "codigo": "IA",
-              "situacion": "no-aplica",
-              "vence": null,
-              "diasRestantes": null,
-              "supuesto": null
-            },
-            "intentos": {
-              "codigo": "IA",
               "usados": 0,
               "maximo": 4,
               "restantes": 4,
@@ -2041,19 +3001,19 @@
           {
             "codigo": "SG",
             "nombre": "Sistemas de Gestión",
-            "ventana": "dic 2028 (est.)",
-            "ventanaClave": "dic-2028",
+            "ventana": "dic 2029 (est.)",
+            "ventanaClave": "dic-2029",
             "ventanaEstimada": true,
-            "fecha": "2028-12-11",
-            "llamado": 2,
-            "origen": "fijado",
+            "fecha": "2029-12-01",
+            "llamado": 1,
+            "origen": "sugerido",
             "preparacion": {
               "codigo": "SG",
               "horas": 25.0,
               "diasUtiles": 9,
               "diasCalendario": 11,
-              "inicio": "2028-11-30",
-              "examen": "2028-12-11",
+              "inicio": "2029-11-20",
+              "examen": "2029-12-01",
               "origenHoras": "default por nivel 5 (config.json)"
             },
             "score": {
@@ -2077,7 +3037,7 @@
                 },
                 {
                   "nombre": "proximidad",
-                  "crudo": "final el 2028-12-11 (en 852 días)",
+                  "crudo": "final el 2029-12-01 (en 1158 días)",
                   "normalizado": 0.0,
                   "peso": 0.25,
                   "aporte": 0.0
@@ -2109,25 +3069,25 @@
             "slug": null
           },
           {
-            "codigo": "PFinal",
-            "nombre": "Proyecto Final",
-            "ventana": "dic 2028 (est.)",
-            "ventanaClave": "dic-2028",
+            "codigo": "SSI",
+            "nombre": "Seguridad en los Sistemas de Información",
+            "ventana": "dic 2029 (est.)",
+            "ventanaClave": "dic-2029",
             "ventanaEstimada": true,
-            "fecha": "2028-12-22",
-            "llamado": 3,
+            "fecha": "2029-12-11",
+            "llamado": 2,
             "origen": "sugerido",
             "preparacion": {
-              "codigo": "PFinal",
+              "codigo": "SSI",
               "horas": 25.0,
               "diasUtiles": 9,
               "diasCalendario": 11,
-              "inicio": "2028-12-11",
-              "examen": "2028-12-22",
+              "inicio": "2029-11-30",
+              "examen": "2029-12-11",
               "origenHoras": "default por nivel 5 (config.json)"
             },
             "score": {
-              "codigo": "PFinal",
+              "codigo": "SSI",
               "total": 16.2,
               "explicacion": "16.2/100 = urgencia 7.5 + impacto 0 + proximidad 0 + esfuerzo 8.7",
               "componentes": [
@@ -2147,7 +3107,7 @@
                 },
                 {
                   "nombre": "proximidad",
-                  "crudo": "final el 2028-12-22 (en 863 días)",
+                  "crudo": "final el 2029-12-11 (en 1168 días)",
                   "normalizado": 0.0,
                   "peso": 0.25,
                   "aporte": 0.0
@@ -2162,14 +3122,14 @@
               ]
             },
             "regularidad": {
-              "codigo": "PFinal",
+              "codigo": "SSI",
               "situacion": "no-aplica",
               "vence": null,
               "diasRestantes": null,
               "supuesto": null
             },
             "intentos": {
-              "codigo": "PFinal",
+              "codigo": "SSI",
               "usados": 0,
               "maximo": 4,
               "restantes": 4,
@@ -2187,82 +3147,47 @@
   "escenarios": [
     {
       "maxMateriasPorCuatrimestre": 3,
-      "graduacion": "2029-07-27",
-      "cuatrimestres": 6,
+      "graduacion": "2031-02-10",
+      "cuatrimestres": 9,
       "completa": true,
-      "ultimoPeriodo": "1C 2029"
+      "ultimoPeriodo": "2C 2030"
     },
     {
       "maxMateriasPorCuatrimestre": 4,
-      "graduacion": "2028-12-22",
-      "cuatrimestres": 5,
+      "graduacion": "2030-03-06",
+      "cuatrimestres": 7,
       "completa": true,
-      "ultimoPeriodo": "2C 2028"
+      "ultimoPeriodo": "2C 2029"
     },
     {
       "maxMateriasPorCuatrimestre": 5,
-      "graduacion": "2028-12-22",
-      "cuatrimestres": 5,
+      "graduacion": "2029-12-11",
+      "cuatrimestres": 7,
       "completa": true,
-      "ultimoPeriodo": "2C 2028"
+      "ultimoPeriodo": "2C 2029"
     }
   ],
   "objetivos": [
     {
-      "id": "am2-septiembre",
+      "id": "am2-diciembre",
       "tipo": "aprobar",
       "materia": "AM2",
-      "ventana": "sep",
-      "cuatrimestre": null,
-      "antesDe": null,
-      "resultado": "alcanzable",
-      "motivo": "AM2 puede rendir el 2026-09-22 arrancando la preparación el 2026-09-05 (40 h a 3 h/día)",
-      "queHariaFalta": []
-    },
-    {
-      "id": "f2-octubre",
-      "tipo": "aprobar",
-      "materia": "F2",
-      "ventana": "oct",
-      "cuatrimestre": null,
-      "antesDe": null,
-      "resultado": "alcanzable",
-      "motivo": "F2 puede rendir el 2026-10-26 arrancando la preparación el 2026-10-09 (40 h a 3 h/día)",
-      "queHariaFalta": []
-    },
-    {
-      "id": "adc-diciembre",
-      "tipo": "aprobar",
-      "materia": "AdC",
       "ventana": "dic",
       "cuatrimestre": null,
       "antesDe": null,
       "resultado": "alcanzable",
-      "motivo": "AdC puede rendir el 2026-12-01 arrancando la preparación el 2026-11-13 (45 h a 3 h/día)",
+      "motivo": "AM2 puede rendir el 2026-12-01 arrancando la preparación el 2026-11-14 (40 h a 3 h/día)",
       "queHariaFalta": []
     },
     {
-      "id": "recibirme-2028",
-      "tipo": "recibirme",
-      "materia": null,
-      "ventana": null,
+      "id": "f2-diciembre",
+      "tipo": "aprobar",
+      "materia": "F2",
+      "ventana": "dic",
       "cuatrimestre": null,
-      "antesDe": "2028-12-31",
-      "resultado": "ajustado",
-      "motivo": "la proyección con 5 materias/cuatrimestre termina el 2028-12-22 (9 días antes del límite)",
-      "queHariaFalta": [
-        "no hay margen para recursar ni desaprobar finales"
-      ]
-    },
-    {
-      "id": "cursar-ia-1c2028",
-      "tipo": "cursar",
-      "materia": "IA",
-      "ventana": null,
-      "cuatrimestre": "1C-2028",
       "antesDe": null,
       "resultado": "alcanzable",
-      "motivo": "la proyección ya la ubica en 1C 2028 (pedido: 1C 2028)",
+      "motivo": "F2 puede rendir el 2026-12-01 arrancando la preparación el 2026-11-14 (40 h a 3 h/día)",
       "queHariaFalta": []
     }
   ]

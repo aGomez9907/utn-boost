@@ -2,14 +2,14 @@
 
 - **Slug:** `fisica-2`
 - **Estado:** final-pendiente
-- **Año/cuatrimestre:** 2026 · turno de finales de julio
-- **Carrera/facultad:** UTN FRBA _(carrera: completar)_
+- **Año/cuatrimestre:** regularizada (cursada por equivalencia, 2019) · final en la mesa de diciembre 2026
+- **Carrera/facultad:** Ingeniería en Sistemas de Información · UTN.BA (plan K23)
 
 ## Evaluaciones
 
 | Evaluación | Carpeta | Fecha | Estado |
 |---|---|---|---|
-| Final | `final/` | _(a definir — el llamado del 2026-07-29 no se rinde, decisión del 2026-07-27)_ | pendiente |
+| Final | `final/` | **mesa de diciembre 2026** (2026-12-01 → 2026-12-22, 3 llamados; llamado _(a definir)_ — se pasó de la mesa especial de octubre el 2026-09-30) | **próximo** |
 
 ## Estructura del examen
 

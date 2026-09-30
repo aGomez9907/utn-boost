@@ -1,9 +1,9 @@
 # Análisis Matemático II (AM2)
 
 - **Slug:** `analisis-matematico-2`
-- **Estado:** cursando
-- **Año/cuatrimestre:** 2026 · 1er cuatrimestre
-- **Carrera/facultad:** _(completar)_
+- **Estado:** final-pendiente
+- **Año/cuatrimestre:** regularizada (cursada por equivalencia, 2019) · final en la mesa de diciembre 2026
+- **Carrera/facultad:** Ingeniería en Sistemas de Información · UTN.BA (plan K23)
 
 ## Evaluaciones
 
@@ -13,12 +13,15 @@
 | Segundo parcial | `segundo-parcial/` | 2026-07-08 | rendido |
 | Recuperatorio 1er parcial | `primer-parcial/` | 2026-07-17 | rendido |
 | Recuperatorio 2do parcial | `segundo-parcial/` | 2026-07-17 | rendido |
-| Recuperatorio 2do parcial (2ª instancia) | `segundo-parcial/` | **2026-07-31** | **próximo** |
-| Final | `final/` | **2026-09-29** _(movido del 22)_ | **próximo** |
+| Recuperatorio 2do parcial (2ª instancia) | `segundo-parcial/` | 2026-07-31 | rendido |
+| Final (1er intento) | `final/` | 2026-09-29 | **desaprobado** |
+| Final (2do intento) | `final/` | **mesa de diciembre 2026** (2026-12-01 → 2026-12-22, 3 llamados; llamado _(a definir)_) | **próximo** |
 
 > Los recuperatorios se preparan en la **carpeta de su parcial** (mismo temario, mismos
 > apuntes y mismo dataset de exámenes). El próximo (2026-07-31) es **solo del segundo
 > parcial**, con dedicación exclusiva: el final de Física II del 29/7 no se rinde.
+> Las filas de parciales y recuperatorios son de la cursada original del repo; para Alejo
+> AM2 ya está regularizada y lo único pendiente es el **final** (1 intento usado de 4).
 
 ## Estructura del examen
 

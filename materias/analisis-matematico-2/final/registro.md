@@ -24,6 +24,13 @@
 
 ## Sesiones
 
+## 2026-09-29 — FINAL rendido: desaprobado (1er intento)
+
+- **Material:** mesa del 2026-09-29.
+- **Resultado:** ❌ desaprobado. Intentos de final usados: **1 de 4** (cargado en `carrera/datos/estado.json`).
+- **Errores puntuales:** _(sin detalle todavía: anotar qué ítems se eligieron y qué falló, es el mejor insumo para el próximo plan)_.
+- **Nota:** próximo intento en la **mesa de diciembre 2026** (2026-12-01 → 2026-12-22). El plan de días se recalcula cuando se confirme el llamado.
+
 ## 2026-09-20 a 2026-09-22 — Circulación, un flujo más y EDO (informado el 2026-09-23)
 
 - **Material:** 1 flujo (el 4º; no se indicó cuál), 5 circulaciones entre Green y Stokes, 3 EDO de 2º orden. Sin detalle de exámenes ni de errores.

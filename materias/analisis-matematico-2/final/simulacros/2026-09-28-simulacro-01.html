@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simulacro 01 — Final (Análisis Matemático II)</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<style>
+:root { color-scheme: light dark; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.65; max-width: 820px; margin: 2.5rem auto; padding: 0 1.25rem;
+  color: #1a1a1a; background: #fff;
+}
+@media (prefers-color-scheme: dark) {
+  body { color: #e6e6e6; background: #16181c; }
+  a { color: #6cb6ff; }
+  details { background: #1f2228; border-color: #30343c; }
+  summary { background: #232730; }
+  blockquote { color: #aab; border-color: #30343c; }
+  code { background: #232730; }
+  th { background: #232730; }
+  th, td { border-color: #30343c; }
+  tbody tr:nth-child(even) { background: #1c1f24; }
+}
+h1, h2, h3 { line-height: 1.25; margin-top: 1.8rem; }
+h1 { border-bottom: 2px solid currentColor; padding-bottom: .3rem; }
+h2 { border-bottom: 1px solid #ddd; padding-bottom: .25rem; }
+a { color: #0969da; text-decoration: none; }
+a:hover { text-decoration: underline; }
+blockquote { margin: 1rem 0; padding: .2rem 1rem; border-left: 4px solid #ddd; color: #555; }
+code { background: #f3f4f6; padding: .12em .35em; border-radius: 4px; font-size: .9em; }
+details {
+  border: 1px solid #e1e4e8; border-radius: 8px; padding: 0 1rem; margin: .8rem 0;
+  background: #fafbfc;
+}
+details[open] { padding-bottom: .6rem; }
+summary {
+  cursor: pointer; font-weight: 600; padding: .7rem 1rem; margin: 0 -1rem;
+  background: #f1f3f5; border-radius: 8px; user-select: none;
+}
+details details { margin-left: .2rem; }
+.katex-display { overflow-x: auto; overflow-y: hidden; padding: .3rem 0; }
+.katex-error { color: #d1242f; }
+table { border-collapse: collapse; margin: 1rem 0; }
+th, td { border: 1px solid #c9ccd1; padding: .35rem .65rem; text-align: left; vertical-align: top; }
+th { background: #f1f3f5; }
+tbody tr:nth-child(even) { background: #f8f9fa; }
+@media print {
+  body { margin: 1.2cm; max-width: none; color: #000; background: #fff; }
+  summary { background: none; margin: 0; padding: .2rem 0; }
+  details { border-color: #ccc; background: #fff; padding: 0; }
+  a { color: #000; }
+  tr, blockquote, .katex-display { page-break-inside: avoid; }
+  thead { display: table-header-group; }
+  h1, h2, h3 { page-break-after: avoid; }
+  th, td { border-color: #999; }
+  th { background: #ececec; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  tbody tr:nth-child(even) { background: #f5f5f5; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+</style>
+</head>
+<body>
+<div id="content">Renderizando…</div>
+
+<script type="text/markdown" id="md-source">
+# Simulacro 01 — Final (Análisis Matemático II)
+
+> **Duración:** 2 horas · **Estructura:** 2 teóricos (T1, T2) + 4 prácticos (P1–P4).
+> **Condición de aprobación (6 puntos):** tres ejercicios correctamente resueltos
+> (**uno de T1 o T2** y **dos de P1, P2, P3 o P4**). Justificar todos los pasos.
+> **Técnica:** los primeros 10 minutos son de lectura y descarte. Elegí 1 teórico + 2
+> prácticos (3 si te sobra tiempo) y no mires los demás.
+
+---
+
+## T1)
+
+**a)** Enunciar el **teorema de Green** con todas sus hipótesis y deducir de él una fórmula
+que permita calcular el área de una región plana mediante una integral de línea.
+
+**b)** Indicar si la siguiente afirmación es verdadera o falsa, justificando: *«La circulación
+de $f(x,y)=(-y,\ x)$ a lo largo de la elipse $\dfrac{x^2}{9}+\dfrac{y^2}{4}=1$, recorrida en
+sentido positivo, es $6\pi$».*
+
+<details>
+<summary><strong>Corrección T1</strong></summary>
+
+<details>
+<summary>Resolución completa</summary>
+
+**a) Enunciado.** Sea $D\subset\mathbb{R}^2$ una región compacta cuya frontera $C=\partial D$
+es una curva cerrada, simple y suave a trozos, orientada en **sentido positivo** (antihorario:
+la región queda a la izquierda al recorrerla). Sea $f=(P,Q)$ un campo de clase $C^1$ en un
+abierto que contiene a $D$. Entonces:
+
+$$
+\oint_{C^+} P\,dx+Q\,dy=\iint_D\left(Q'_x-P'_y\right)dx\,dy
+$$
+
+**Fórmula de área.** Basta elegir un campo con $Q'_x-P'_y=1$, porque entonces el segundo
+miembro es $\iint_D 1\,dA=\text{Área}(D)$. Por ejemplo:
+
+- $f=(0,\ x)$: $\ \text{Área}(D)=\displaystyle\oint_{C^+}x\,dy$
+- $f=(-y,\ 0)$: $\ \text{Área}(D)=\displaystyle\oint_{C^+}-y\,dx$
+- promediando las dos, $f=\left(-\tfrac{y}{2},\ \tfrac{x}{2}\right)$:
+
+$$
+\text{Área}(D)=\frac12\oint_{C^+}x\,dy-y\,dx
+$$
+
+**b) Paso 1:** la elipse es curva cerrada simple suave y $f\in C^1(\mathbb{R}^2)$, así que vale
+Green con $D$ = interior de la elipse:
+
+$$
+Q'_x-P'_y=1-(-1)=2
+$$
+
+**Paso 2:**
+
+$$
+\oint_{C^+}f\cdot ds=\iint_D 2\,dA=2\cdot\text{Área}(D)=2\cdot(\pi\cdot3\cdot2)=12\pi
+$$
+
+**Resultado:**
+
+$$
+\boxed{\;\text{FALSA: la circulación vale }12\pi\text{ (el doble del área), no }6\pi\;}
+$$
+
+La trampa: $6\pi$ es el **área** de la elipse; el campo $(-y,x)$ da el **doble** del área.
+Es exactamente el factor $\tfrac12$ de la fórmula de a).
+
+</details>
+
+**Criterio de puntuación:** a) hipótesis completas (curva cerrada simple suave a trozos,
+orientación positiva, $f\in C^1$ en un abierto que contiene a $D$) y tesis (4 pts);
+deducción del área con el campo elegido (2 pts). b) verificar hipótesis y aplicar Green (2 pts);
+valor $12\pi$ y veredicto FALSO justificado (2 pts).
+
+</details>
+
+---
+
+## T2)
+
+**a)** Enunciar el **teorema de la divergencia (Gauss)** con sus hipótesis. ¿Es aplicable en
+forma directa para calcular el flujo de un campo $C^1$ a través de la superficie abierta
+$z=4-x^2-y^2$, $z\ge 0$? Justificar.
+
+**b)** Hallar $a\in\mathbb{R}$ tal que el flujo saliente de
+$f(x,y,z)=\left(ax+yz,\ 3y-x^2,\ z+e^{xy}\right)$ a través de la frontera de **cualquier**
+sólido $V$ (en las condiciones de Gauss) sea igual a $6\cdot\text{vol}(V)$.
+
+<details>
+<summary><strong>Corrección T2</strong></summary>
+
+<details>
+<summary>Resolución completa</summary>
+
+**a) Enunciado.** Sea $\Omega\subset\mathbb{R}^3$ una región sólida simple, cuya frontera
+$\partial\Omega$ es una superficie cerrada, orientable y suave a trozos, orientada con la
+**normal exterior**. Sea $f$ un campo de clase $C^1$ en un abierto que contiene a $\Omega$.
+Entonces:
+
+$$
+\oiint_{\partial\Omega}f\cdot\check n\,dS=\iiint_\Omega \operatorname{div}f\,dV
+$$
+
+**¿Aplicable en forma directa?** **No.** La superficie $z=4-x^2-y^2$, $z\ge0$, es **abierta**:
+no es la frontera de ningún sólido, así que no se cumple la hipótesis de superficie cerrada.
+Para usar Gauss hay que **cerrarla** (con la tapa $z=0$, $x^2+y^2\le4$), aplicar el teorema al
+sólido encerrado y restar el flujo por la tapa.
+
+**b) Paso 1:** $f\in C^1(\mathbb{R}^3)$, así que para cualquier $V$ en las condiciones de Gauss:
+
+$$
+\operatorname{div}f=\frac{\partial}{\partial x}(ax+yz)+\frac{\partial}{\partial y}(3y-x^2)+\frac{\partial}{\partial z}(z+e^{xy})=a+3+1=a+4
+$$
+
+**Paso 2:**
+
+$$
+\oiint_{\partial V}f\cdot\check n\,dS=\iiint_V (a+4)\,dV=(a+4)\,\text{vol}(V)
+$$
+
+**Paso 3:** para que valga $6\,\text{vol}(V)$ para **todo** $V$: $a+4=6$.
+
+**Resultado:**
+
+$$
+\boxed{\;a=2\;}
+$$
+
+</details>
+
+**Criterio de puntuación:** a) hipótesis (región sólida, frontera cerrada orientable suave a
+trozos con normal exterior, $f\in C^1$) y tesis (4 pts); «no, porque es abierta; hay que
+cerrarla» (2 pts). b) divergencia bien calculada (2 pts); $a=2$ con la justificación «para todo
+$V$» (2 pts).
+
+</details>
+
+---
+
+## P1)
+
+Calcular la circulación del campo $f\in C^1(\mathbb{R}^3)$ a lo largo de la curva
+
+$$
+C:\ \begin{cases} x+y+z=2\\ x^2+y^2=y\end{cases}
+$$
+
+sabiendo que su matriz jacobiana es
+
+$$
+Df(x,y,z)=\begin{pmatrix} y & x & 1\\ 2z & y^2 & x\\ y & 3 & z\end{pmatrix}
+$$
+
+Indicar gráficamente el sentido de recorrido elegido.
+
+<details>
+<summary><strong>Corrección P1</strong></summary>
+
+<details>
+<summary>Resolución completa</summary>
+
+**Paso 1 — Método.** No tenemos $f$, sólo $Df$: no se puede parametrizar la curva y calcular
+$\int f\cdot ds$. La curva es cerrada (intersección de un plano con un cilindro), así que
+usamos **Stokes**, y el rotor se lee de la jacobiana.
+
+**Paso 2 — Rotor desde $Df$.** Con $f=(P,Q,R)$, las filas de $Df$ son $\nabla P$, $\nabla Q$,
+$\nabla R$:
+
+$$
+P'_y=x,\quad P'_z=1,\qquad Q'_x=2z,\quad Q'_z=x,\qquad R'_x=y,\quad R'_y=3
+$$
+
+$$
+\operatorname{rot}f=\left(R'_y-Q'_z,\ P'_z-R'_x,\ Q'_x-P'_y\right)=\left(3-x,\ 1-y,\ 2z-x\right)
+$$
+
+(La diagonal de $Df$ no se usa.)
+
+**Paso 3 — Superficie.** Tomamos $S$ = porción del plano $z=2-x-y$ dentro del cilindro. Su
+proyección sobre el plano $xy$ es
+
+$$
+D:\ x^2+y^2\le y\iff x^2+\left(y-\tfrac12\right)^2\le\tfrac14
+$$
+
+un disco de centro $\left(0,\tfrac12\right)$ y radio $\tfrac12$: $\ \text{Área}(D)=\tfrac{\pi}{4}$.
+
+**Paso 4 — Normal y orientación.** Como gráfica $z=g(x,y)=2-x-y$:
+$N=(-g'_x,-g'_y,1)=(1,1,1)$, con componente $z$ positiva. Por la regla de la mano derecha,
+**$C$ se recorre en sentido antihorario visto desde arriba** ($z^+$).
+
+**Paso 5 — Producto escalar sobre $S$** (reemplazando $z=2-x-y$):
+
+$$
+\operatorname{rot}f\cdot N=(3-x)+(1-y)+\big(2(2-x-y)-x\big)=8-4x-3y
+$$
+
+**Paso 6 — Integrar sobre $D$.** Usando que $\iint_D x\,dA=\bar x\cdot\text{Área}(D)=0$ y
+$\iint_D y\,dA=\bar y\cdot\text{Área}(D)=\tfrac12\cdot\tfrac{\pi}{4}$ (centro del disco):
+
+$$
+\oint_C f\cdot ds=\iint_D(8-4x-3y)\,dA=8\cdot\frac{\pi}{4}-0-3\cdot\frac{\pi}{8}=2\pi-\frac{3\pi}{8}
+$$
+
+**Resultado:**
+
+$$
+\boxed{\;\oint_C f\cdot ds=\frac{13\pi}{8}\quad\text{(antihorario visto desde }z^+)\;}
+$$
+
+Si se elige el sentido opuesto, el resultado es $-\tfrac{13\pi}{8}$: vale igual si el gráfico lo
+indica.
+
+</details>
+
+**Criterio de puntuación:** identificar Stokes y leer bien el rotor de $Df$ (3 pts); superficie,
+proyección $D$ y normal coherente con el sentido dibujado (3 pts); producto escalar e integral
+(sin la simetría del disco corrido: error típico) (3 pts); resultado con signo coherente (1 pt).
+
+</details>
+
+---
+
+## P2)
+
+Calcular el flujo de $f(x,y,z)=\left(x+yz^2,\ y-xz^2,\ z+1\right)$ a través de la superficie
+**abierta** $S:\ z=4-x^2-y^2$, $z\ge 0$, orientada con normal de tercera componente positiva.
+
+<details>
+<summary><strong>Corrección P2</strong></summary>
+
+<details>
+<summary>Resolución completa</summary>
+
+Se puede hacer **directo** o por **Gauss con tapa**. Van los dos (en el examen alcanza con uno;
+el otro sirve para verificar).
+
+**Camino A — Directo.**
+
+**Paso 1:** parametrizo como gráfica $z=4-x^2-y^2$ sobre $D:\ x^2+y^2\le4$:
+$N=(-g'_x,-g'_y,1)=(2x,\ 2y,\ 1)$ → componente $z$ positiva ✓.
+
+**Paso 2:** evalúo $f$ sobre $S$ y hago el producto escalar:
+
+$$
+f\cdot N=2x(x+yz^2)+2y(y-xz^2)+(z+1)=2x^2+2y^2+z+1
+$$
+
+Los términos $2xyz^2$ se cancelan. Reemplazando $z=4-x^2-y^2$:
+
+$$
+f\cdot N=2(x^2+y^2)+4-(x^2+y^2)+1=(x^2+y^2)+5
+$$
+
+**Paso 3:** en polares sobre el disco de radio 2:
+
+$$
+\iint_D(\rho^2+5)\,\rho\,d\rho\,d\varphi=2\pi\int_0^2(\rho^3+5\rho)\,d\rho=2\pi\left(4+10\right)=28\pi
+$$
+
+**Camino B — Gauss con tapa.**
+
+**Paso 1:** cierro con la tapa $T:\ z=0$, $x^2+y^2\le4$, normal exterior $(0,0,-1)$. Sea $W$
+el sólido encerrado. $\ \operatorname{div}f=1+1+1=3$.
+
+$$
+\iiint_W 3\,dV=3\int_0^{2\pi}\!\!\int_0^2(4-\rho^2)\,\rho\,d\rho\,d\varphi=3\cdot2\pi\cdot(8-4)=24\pi
+$$
+
+**Paso 2:** flujo por la tapa: sobre $z=0$, $f\cdot(0,0,-1)=-(0+1)=-1$:
+
+$$
+\iint_T f\cdot\check n\,dS=-1\cdot\text{Área}(T)=-4\pi
+$$
+
+**Paso 3:** la normal $z^+$ de $S$ es la exterior de $W$, así que
+$\ \Phi_S=24\pi-(-4\pi)=28\pi$ ✓ (coincide con A).
+
+**Resultado:**
+
+$$
+\boxed{\;\Phi=28\pi\;}
+$$
+
+</details>
+
+**Criterio de puntuación:** elegir método y justificarlo (si es Gauss: explicar el cierre)
+(2 pts); normal correcta y coherente con la orientación pedida (2 pts); producto escalar /
+divergencia y flujo por la tapa con su signo (3 pts); integral y resultado (3 pts).
+
+</details>
+
+---
+
+## P3)
+
+Hallar la solución $y=f(x)$ de la ecuación diferencial
+
+$$
+y''+y'-6y=12\,e^{x}
+$$
+
+cuya recta tangente en el punto $(0,\ y_0)$ es $y=-4x-1$. Calcular $f''(0)$ e indicar la
+concavidad de $f$ en $x=0$.
+
+<details>
+<summary><strong>Corrección P3</strong></summary>
+
+<details>
+<summary>Resolución completa</summary>
+
+**Paso 1 — Homogénea.** Ecuación característica:
+
+$$
+r^2+r-6=0\iff(r+3)(r-2)=0\iff r=2,\ r=-3
+$$
+
+$$
+y_h=C_1e^{2x}+C_2e^{-3x}
+$$
+
+**Paso 2 — Particular.** El término es $12e^{x}$ y $1$ no es raíz de la característica, así
+que propongo $y_p=Ae^{x}$:
+
+$$
+Ae^x+Ae^x-6Ae^x=12e^x\iff-4A=12\iff A=-3
+$$
+
+**Paso 3 — Solución general:**
+
+$$
+y=C_1e^{2x}+C_2e^{-3x}-3e^{x}
+$$
+
+**Paso 4 — Condiciones.** La recta tangente $y=-4x-1$ en $x=0$ dice $f(0)=-1$ y $f'(0)=-4$:
+
+$$
+f(0)=C_1+C_2-3=-1\ \Rightarrow\ C_1+C_2=2
+$$
+
+$$
+f'(x)=2C_1e^{2x}-3C_2e^{-3x}-3e^x,\quad f'(0)=2C_1-3C_2-3=-4\ \Rightarrow\ 2C_1-3C_2=-1
+$$
+
+De la primera, $C_1=2-C_2$: $\ 4-2C_2-3C_2=-1\Rightarrow C_2=1$, $C_1=1$.
+
+**Paso 5 — Concavidad.**
+
+$$
+f''(x)=4e^{2x}+9e^{-3x}-3e^x\ \Rightarrow\ f''(0)=4+9-3=10>0
+$$
+
+Verificación con la ecuación: $f''(0)=12e^0-f'(0)+6f(0)=12+4-6=10$ ✓.
+
+**Resultado:**
+
+$$
+\boxed{\;f(x)=e^{2x}+e^{-3x}-3e^{x},\qquad f''(0)=10>0\ \Rightarrow\ \text{cóncava hacia arriba en }x=0\;}
+$$
+
+</details>
+
+**Criterio de puntuación:** homogénea (3 pts); propuesta y coeficiente de $y_p$ (3 pts);
+traducir la recta tangente en $f(0)$ y $f'(0)$ y hallar las constantes (3 pts); $f''(0)$ y
+concavidad (1 pt).
+
+</details>
+
+---
+
+## P4)
+
+Sea $h=f\circ g$, donde $g:\mathbb{R}^2\to\mathbb{R}^2$ es de clase $C^1$ con
+
+$$
+g(1,1)=(1,\ 2),\qquad Dg(1,1)=\begin{pmatrix}1&1\\2&1\end{pmatrix}
+$$
+
+y $w=f(u,v)$ está definida implícitamente por $w^3+u\,w-v=0$ en un entorno de $(1,\ 2,\ w_0)$.
+
+**a)** Hallar la dirección y el sentido de **máximo decrecimiento** de $h$ en $(1,1)$, y las
+direcciones en las que la derivada direccional de $h$ en $(1,1)$ es nula.
+
+**b)** Usando la aproximación lineal, estimar $h(1.02,\ 0.97)$.
+
+<details>
+<summary><strong>Corrección P4</strong></summary>
+
+<details>
+<summary>Resolución completa</summary>
+
+**Paso 1 — Hallar $w_0$** (primero el punto, después las derivadas). Con $(u,v)=(1,2)$:
+
+$$
+w_0^3+w_0-2=0\ \Rightarrow\ w_0=1
+$$
+
+(es la única raíz real: $w^3+w-2=(w-1)(w^2+w+2)$). Así $h(1,1)=f(1,2)=1$.
+
+**Paso 2 — Derivadas de $f$ por implícita.** $F(u,v,w)=w^3+uw-v$, $F\in C^1$:
+
+$$
+F'_u=w,\qquad F'_v=-1,\qquad F'_w=3w^2+u
+$$
+
+En $(1,2,1)$: $F'_w=4\neq0$ ✓ (vale el teorema de la función implícita).
+
+$$
+f'_u=-\frac{F'_u}{F'_w}=-\frac14,\qquad f'_v=-\frac{F'_v}{F'_w}=\frac14
+$$
+
+**Paso 3 — Regla de la cadena.** Ojo: $\nabla f$ va en el **punto imagen** $g(1,1)=(1,2)$:
+
+$$
+\nabla h(1,1)=\nabla f(1,2)\cdot Dg(1,1)=\begin{pmatrix}-\tfrac14 & \tfrac14\end{pmatrix}\begin{pmatrix}1&1\\2&1\end{pmatrix}=\left(-\tfrac14+\tfrac24,\ -\tfrac14+\tfrac14\right)=\left(\tfrac14,\ 0\right)
+$$
+
+(Fila $1\times2$ por matriz $2\times2$ → fila $1\times2$: cierra.)
+
+**Paso 4 — a).**
+- **Máximo decrecimiento:** sentido de $-\nabla h$ → versor $\check u=(-1,\ 0)$; ahí la
+  derivada direccional vale $-\lVert\nabla h\rVert=-\tfrac14$.
+- **Derivada direccional nula:** $\check u\perp\nabla h$ → $\check u=(0,\ 1)$ y
+  $\check u=(0,\ -1)$.
+
+**Paso 5 — b).** Con $\Delta x=0.02$, $\Delta y=-0.03$:
+
+$$
+h(1.02,\ 0.97)\approx h(1,1)+h'_x(1,1)\,\Delta x+h'_y(1,1)\,\Delta y=1+\tfrac14(0.02)+0\cdot(-0.03)=1.005
+$$
+
+**Resultado:**
+
+$$
+\boxed{\;\text{a) máx. decrecimiento: }(-1,0);\ \text{nula: }(0,\pm1)\qquad\text{b) }h(1.02,\ 0.97)\approx1.005\;}
+$$
+
+</details>
+
+**Criterio de puntuación:** $w_0$ y verificación de $F'_w\neq0$ (2 pts); $\nabla f$ por implícita
+(2 pts); regla de la cadena con $\nabla f$ en $g(1,1)$ y producto matricial correcto (3 pts);
+a) direcciones (2 pts); b) aproximación (1 pt). Evaluar $\nabla f$ en $(1,1)$ en vez de en
+$(1,2)$ invalida el ítem.
+
+</details>
+
+---
+
+## Cómo usar este simulacro
+
+1. **Cronometrado: 2 horas exactas**, sin apuntes, sin machete y sin abrir ninguna corrección.
+2. **10 minutos de lectura y descarte** al principio: marcá el teórico y los 2 prácticos que
+   vas a hacer (si sobra tiempo, un tercero).
+3. Al terminar, abrí cada `<details>` y corregite con el criterio de puntuación. El ítem cuenta
+   como «correctamente resuelto» sólo si el planteo, el desarrollo y el resultado están bien.
+4. Anotá la sesión con `/registrar`: qué ítems elegiste, cuáles salieron y **cada error concreto**
+   (tema, qué falló, cómo se corrige). Si algo falló feo, vuelvo a acomodar el `/plan`.
+
+---
+
+*Generado el 2026-09-28 a partir de `examenes/INDICE.md` (24 finales) y `estrategia.md` (no
+declara exámenes reservados a ciegas). Inspiración de cada ítem:* **T1** *— Green + área
+(`2026-03-03 T1a`) y V/F de circulación por el campo de área (`2026-02-10 T2b`);* **T2** *—
+Gauss con hipótesis y «¿aplicable en forma directa?» (`2026-02-10 T1a`), «flujo = k·vol»
+(`2025-02-18 T1b`, `2026-02-24 T2b`);* **P1** *— **reciclado casi textual**: misma curva y
+consigna que `2025-07-15 P1` ≡ `2025-12-02 P2`, con otras filas del jacobiano (como hace la
+cátedra);* **P2** *— variante de flujo por paraboloide abierto `z⁺` (`2025-09-25 P2` ≈
+`2025-12-09 P2` ≈ `2026-03-03 P4`);* **P3** *— variante de EDO 2º orden con recta tangente
+(`2025-07-29 P2`, `2025-12-09 P4`);* **P4** *— variante de regla de la cadena con `Dg` dada e
+implícita (`2025-05-20 P1`, `2024-10-09 P3`, `2026-07-28 P4`).*
+
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/markdown-it@14.1.0/dist/markdown-it.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/markdown-it-texmath@1.0.0/texmath.js"></script>
+<script>
+  const source = document.getElementById("md-source").textContent;
+  const md = window.markdownit({ html: true, linkify: true })
+    .use(window.texmath, {
+      engine: window.katex,
+      delimiters: "dollars",
+      katexOptions: { throwOnError: false },
+    });
+  document.getElementById("content").innerHTML = md.render(source);
+</script>
+</body>
+</html>

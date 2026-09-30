@@ -1,18 +1,13 @@
 # Plan de carrera — Ingeniería en Sistemas de Información
 
-> Plan K08 (Sistemas) · Generado el **2026-08-12** · Motor `tools/planificador` v2.0.
+> Plan K23 (Sistemas) · Generado el **2026-09-30** · Motor `tools/planificador` v2.0.
 > Documento REGENERABLE: se rehace con `/carrera` (no editar a mano).
-
-## ⚠️ Datos: cosas a revisar
-
-- 🟠 CdD: figura como aprobada pero falta regularizar Sim; falta aprobar BD (equivalencia, excepción o dato viejo: revisá)
-- 🟠 electivas: las horas de electivas mezclan escalas (40.0, 3.0): parecen totales vs. semanales. Unificá el criterio o el acumulado no significa nada
 
 ## Hoy
 
-- **Cursando:** AN, GG
-- **Con final pendiente (regularizadas):** AM2, AdC, BD, F2, SSOO, SySL
-- **Se podría anotar ya (cumple correlativas):** —
+- **Cursando:** Inglés2, SSOO, SySL
+- **Con final pendiente (regularizadas):** AM2, DdS, F2, PdP, SyPN
+- **Se podría anotar ya (cumple correlativas):** AN, ELEC3_1, ELEC4_1, ELEC4_2, ELEC5_1, ELEC5_2, ELEC5_3, ELEC5_4
 
 ## Regularidades e intentos de final
 
@@ -20,144 +15,156 @@ La regularidad **no vence** en este reglamento. Lo que sí corre: cada final des
 
 | Materia | Cursada en | Hace | Intentos de final | Situación |
 |---|---|---|---|---|
-| AdC | 2020 | ~6 años | 0 de 4 | 🟠 contenido de hace 6 años: refrescar antes de rendir |
-| AM2 | 2026 | ~0 años | 0 de 4 | 🟢 |
-| SySL | 2021 | ~5 años | 0 de 4 | 🟠 contenido de hace 5 años: refrescar antes de rendir |
-| F2 | 2025 | ~1 años | 0 de 4 | 🟢 |
-| SSOO | 2022 | ~4 años | 0 de 4 | 🟠 contenido de hace 4 años: refrescar antes de rendir |
-| BD | 2023 | ~3 años | 0 de 4 | 🟢 |
-
-✨ **Promociones asumidas (sin final):** AN, GG — si alguna promoción se cae, sacale la marca y recalculá.
+| SyPN | 2023 | ~3 años | 0 de 4 | 🟢 |
+| AM2 | 2019 | ~7 años | 1 de 4 | 🟠 contenido de hace 7 años: refrescar antes de rendir |
+| F2 | 2019 | ~7 años | 0 de 4 | 🟠 contenido de hace 7 años: refrescar antes de rendir |
+| PdP | 2025 | ~1 años | 0 de 4 | 🟢 |
+| DdS | 2026 | ~0 años | 0 de 4 | 🟢 |
 
 ## Plan de finales
 
 | Ventana | Fecha | Materia | Prepará desde | Carga | Score | Origen |
 |---|---|---|---|---|---|---|
-| sep 2026 | **2026-09-22** | AM2 — Análisis Matemático II | 2026-09-05 | 40 h (~17 días) | 56.4 | declarado |
-| oct 2026 (esp.) | **2026-10-26** | F2 — Física II | 2026-10-09 | 40 h (~17 días) | 35.3 | declarado |
-| dic 2026 | **2026-12-01** | AdC — Arquitectura de Computadoras | 2026-11-13 | 45 h (~18 días) | 73 | declarado |
-| dic 2026 | **2026-12-11** | SSOO — Sistemas Operativos | 2026-11-24 | 40 h (~17 días) | 50.8 | sugerido |
+| dic 2026 | **2026-12-01** | AM2 — Análisis Matemático II | 2026-11-14 | 40 h (~17 días) | 75.1 | declarado |
+| dic 2026 | **2026-12-11** | F2 — Física II | 2026-11-24 | 40 h (~17 días) | 54.7 | declarado |
+| dic 2026 | **2026-12-22** | SyPN — Sistemas y Procesos de Negocio | 2026-12-04 | 45 h (~18 días) | 59.9 | sugerido |
 
-- Sin ventana asignada todavía: BD, SySL (cargá más ventanas en `calendario.json` o entran en la proyección).
+- Sin ventana asignada todavía: DdS, Inglés2, PdP, SSOO, SySL (cargá más ventanas en `calendario.json` o entran en la proyección).
 
 ### Conflictos detectados
 
-- 🟠 **preparacion-solapada** (AdC + SSOO): la preparación de AdC y la de SSOO se pisan 8 días: necesitarías ~6 h/día en ese tramo.
-  - Sugerencia: empezá AdC antes o corré SSOO de ventana.
-- 🔴 **choque-con-parcial** (AdC + GG): preparar AdC (desde 2026-11-13) cae encima del GG P2 del 2026-11-16: 5 días compartidos.
-  - Sugerencia: adelantá el arranque de AdC o rendilo en el llamado siguiente.
-- 🔴 **choque-con-parcial** (AdC + AN): preparar AdC (desde 2026-11-13) cae encima del AN P2 del 2026-11-24: 7 días compartidos.
-  - Sugerencia: adelantá el arranque de AdC o rendilo en el llamado siguiente.
-- 🔴 **choque-con-parcial** (SSOO + AN): preparar SSOO (desde 2026-11-24) cae encima del AN P2 del 2026-11-24: 2 días compartidos.
-  - Sugerencia: adelantá el arranque de SSOO o rendilo en el llamado siguiente.
+- 🟠 **preparacion-solapada** (AM2 + F2): la preparación de AM2 y la de F2 se pisan 8 días: necesitarías ~6 h/día en ese tramo.
+  - Sugerencia: empezá AM2 antes o corré F2 de ventana.
+- 🟠 **preparacion-solapada** (F2 + SyPN): la preparación de F2 y la de SyPN se pisan 8 días: necesitarías ~6 h/día en ese tramo.
+  - Sugerencia: empezá F2 antes o corré SyPN de ventana.
+- 🔴 **choque-con-parcial** (AM2 + SySL): preparar AM2 (desde 2026-11-14) cae encima del SySL P3 del 2026-11-16: 4 días compartidos.
+  - Sugerencia: adelantá el arranque de AM2 o rendilo en el llamado siguiente.
+- 🔴 **choque-con-parcial** (AM2 + SSOO): preparar AM2 (desde 2026-11-14) cae encima del SSOO P2 del 2026-11-21: 7 días compartidos.
+  - Sugerencia: adelantá el arranque de AM2 o rendilo en el llamado siguiente.
+- 🔴 **choque-con-parcial** (AM2 + SySL): preparar AM2 (desde 2026-11-14) cae encima del SySL P4 del 2026-11-30: 7 días compartidos.
+  - Sugerencia: adelantá el arranque de AM2 o rendilo en el llamado siguiente.
+- 🔴 **choque-con-parcial** (F2 + SySL): preparar F2 (desde 2026-11-24) cae encima del SySL P4 del 2026-11-30: 7 días compartidos.
+  - Sugerencia: adelantá el arranque de F2 o rendilo en el llamado siguiente.
 
 ## Qué preparar primero (ranking explicado)
 
 | # | Materia | Score | Urgencia | Impacto | Proximidad | Esfuerzo |
 |---|---|---|---|---|---|---|
-| 1 | **AdC** | **71.5** | 25 | 25.3 | 17.4 | 3.8 |
-| 2 | **SySL** | **58.9** | 20.8 | 33.1 | 0 | 5 |
-| 3 | **AM2** | **56.4** | 0 | 29.2 | 22.2 | 5 |
-| 4 | **SSOO** | **50.1** | 16.7 | 11.7 | 16.7 | 5 |
-| 5 | **F2** | **34.9** | 4.2 | 5.8 | 19.9 | 5 |
-| 6 | **BD** | **28.4** | 12.5 | 9.7 | 0 | 6.2 |
+| 1 | **AM2** | **75.1** | 25 | 24.3 | 20.8 | 5 |
+| 2 | **SyPN** | **59.9** | 12.5 | 24.3 | 19.3 | 3.8 |
+| 3 | **F2** | **54.7** | 25 | 4.6 | 20.1 | 5 |
+| 4 | **PdP** | **32** | 4.2 | 22.8 | 0 | 5 |
+| 5 | **SySL** | **28.3** | 5 | 18.3 | 0 | 5 |
+| 6 | **DdS** | **24.5** | 0 | 18.3 | 0 | 6.2 |
+| 7 | **SSOO** | **23.7** | 5 | 13.7 | 0 | 5 |
+| 8 | **Inglés2** | **19.1** | 5 | 9.1 | 0 | 5 |
 
 <details><summary>Desglose completo de cada score</summary>
 
-**AdC** → 71.5/100
+**AM2** → 75.1/100
 
-- urgencia (peso 0.25): regularizada hace ~6 años (2020): contenido a refrescar → aporta 25
-- impacto (peso 0.35): 1 inmediatas, 2 directas, 6 aguas abajo → CD → aporta 25.3
-- proximidad (peso 0.25): final el 2026-12-01 (en 111 días) → aporta 17.4
-- esfuerzo (peso 0.15): 45 h estimadas (default por nivel 1 (config.json)) → aporta 3.8
-
-**SySL** → 58.9/100
-
-- urgencia (peso 0.25): regularizada hace ~5 años (2021): contenido a refrescar → aporta 20.8
-- impacto (peso 0.35): 2 inmediatas, 3 directas, 5 aguas abajo → IyCS, SI → aporta 33.1
-- proximidad (peso 0.25): sin ventana asignada → aporta 0
+- urgencia (peso 0.25): regularizada hace ~7 años (2019): contenido a refrescar → aporta 25
+- impacto (peso 0.35): 1 inmediatas, 3 directas, 7 aguas abajo → Sim → aporta 24.3
+- proximidad (peso 0.25): final el 2026-12-01 (en 62 días) → aporta 20.8
 - esfuerzo (peso 0.15): 40 h estimadas (default por nivel 2 (config.json)) → aporta 5
 
-**AM2** → 56.4/100
-
-- urgencia (peso 0.25): regularizada hace ~0 años (2026): contenido a refrescar → aporta 0
-- impacto (peso 0.35): 1 inmediatas, 3 directas, 6 aguas abajo → Sim → aporta 29.2
-- proximidad (peso 0.25): final el 2026-09-22 (en 41 días) → aporta 22.2
-- esfuerzo (peso 0.15): 40 h estimadas (default por nivel 2 (config.json)) → aporta 5
-
-**SSOO** → 50.1/100
-
-- urgencia (peso 0.25): regularizada hace ~4 años (2022): contenido a refrescar → aporta 16.7
-- impacto (peso 0.35): 0 inmediatas, 1 directas, 4 aguas abajo → aporta 11.7
-- proximidad (peso 0.25): final el 2026-12-11 (en 121 días) → aporta 16.7
-- esfuerzo (peso 0.15): 40 h estimadas (default por nivel 2 (config.json)) → aporta 5
-
-**F2** → 34.9/100
-
-- urgencia (peso 0.25): regularizada hace ~1 años (2025): contenido a refrescar → aporta 4.2
-- impacto (peso 0.35): 0 inmediatas, 1 directas, 1 aguas abajo → aporta 5.8
-- proximidad (peso 0.25): final el 2026-10-26 (en 75 días) → aporta 19.9
-- esfuerzo (peso 0.15): 40 h estimadas (default por nivel 2 (config.json)) → aporta 5
-
-**BD** → 28.4/100
+**SyPN** → 59.9/100
 
 - urgencia (peso 0.25): regularizada hace ~3 años (2023): contenido a refrescar → aporta 12.5
-- impacto (peso 0.35): 0 inmediatas, 1 directas, 3 aguas abajo → aporta 9.7
+- impacto (peso 0.35): 1 inmediatas, 1 directas, 11 aguas abajo → DSI → aporta 24.3
+- proximidad (peso 0.25): final el 2026-12-22 (en 83 días) → aporta 19.3
+- esfuerzo (peso 0.15): 45 h estimadas (default por nivel 1 (config.json)) → aporta 3.8
+
+**F2** → 54.7/100
+
+- urgencia (peso 0.25): regularizada hace ~7 años (2019): contenido a refrescar → aporta 25
+- impacto (peso 0.35): 0 inmediatas, 1 directas, 1 aguas abajo → aporta 4.6
+- proximidad (peso 0.25): final el 2026-12-11 (en 72 días) → aporta 20.1
+- esfuerzo (peso 0.15): 40 h estimadas (default por nivel 2 (config.json)) → aporta 5
+
+**PdP** → 32/100
+
+- urgencia (peso 0.25): regularizada hace ~1 años (2025): contenido a refrescar → aporta 4.2
+- impacto (peso 0.35): 0 inmediatas, 3 directas, 9 aguas abajo → aporta 22.8
+- proximidad (peso 0.25): sin ventana asignada → aporta 0
+- esfuerzo (peso 0.15): 40 h estimadas (default por nivel 2 (config.json)) → aporta 5
+
+**SySL** → 28.3/100
+
+- urgencia (peso 0.25): cursando: sin apuro propio todavía → aporta 5
+- impacto (peso 0.35): 1 inmediatas, 2 directas, 5 aguas abajo → BD → aporta 18.3
+- proximidad (peso 0.25): sin ventana asignada → aporta 0
+- esfuerzo (peso 0.15): 40 h estimadas (default por nivel 2 (config.json)) → aporta 5
+
+**DdS** → 24.5/100
+
+- urgencia (peso 0.25): regularizada hace ~0 años (2026): contenido a refrescar → aporta 0
+- impacto (peso 0.35): 0 inmediatas, 4 directas, 4 aguas abajo → aporta 18.3
 - proximidad (peso 0.25): sin ventana asignada → aporta 0
 - esfuerzo (peso 0.15): 35 h estimadas (default por nivel 3 (config.json)) → aporta 6.2
+
+**SSOO** → 23.7/100
+
+- urgencia (peso 0.25): cursando: sin apuro propio todavía → aporta 5
+- impacto (peso 0.35): 1 inmediatas, 1 directas, 4 aguas abajo → RD → aporta 13.7
+- proximidad (peso 0.25): sin ventana asignada → aporta 0
+- esfuerzo (peso 0.15): 40 h estimadas (default por nivel 2 (config.json)) → aporta 5
+
+**Inglés2** → 19.1/100
+
+- urgencia (peso 0.25): cursando: sin apuro propio todavía → aporta 5
+- impacto (peso 0.35): 0 inmediatas, 2 directas, 2 aguas abajo → aporta 9.1
+- proximidad (peso 0.25): sin ventana asignada → aporta 0
+- esfuerzo (peso 0.15): 40 h estimadas (default por nivel 2 (config.json)) → aporta 5
 
 </details>
 
 ## Proyección de cursada (cuatrimestre por cuatrimestre)
 
-**Fecha estimada de graduación: 2028-12-22** (5 cuatrimestres, máx. 5 materias c/u).
+**Fecha estimada de graduación: 2029-12-11** (7 cuatrimestres, máx. 5 materias c/u).
 
-Piso teórico por correlativas: **3 cuatrimestres** (cadena crítica: CD → RD → PFinal).
+Piso teórico por correlativas: **3 cuatrimestres** (cadena crítica: DSI → AdmSI → GG).
 
 | Cuatrimestre | Cursa | Cierra cursada | Finales |
 |---|---|---|---|
-| **2C 2026 *(en curso)*** | AN, GG | ✨AN, ✨GG | AM2 (2026-09-22)<br>F2 (2026-10-26)<br>AdC (2026-12-01)<br>SSOO (2026-12-11)<br>📌 BD (2027-02-10, est.)<br>📌 SySL (2027-02-22, est.) |
-| **1C 2027** | CD, IO, IyCS, SI, TpA | CD, IO, IyCS, SI, TpA | CD (2027-07-27, est.) |
-| **2C 2027** | RD, 📌 Sim | RD, Sim | IyCS (2027-09-22, est.)<br>RD (2027-12-01, est.)<br>IO (2027-12-11, est.)<br>Sim (2027-12-22, est.)<br>TpA (2028-02-10, est.)<br>SI (2028-02-22, est.) |
-| **1C 2028** | 📌 IA, PFinal, PPS, SSI | IA, PPS, SSI | PPS (2028-07-27, est.) |
-| **2C 2028** | PFinal, 📌 SG | PFinal, SG | SSI (2028-09-22, est.)<br>📌 IA (2028-12-01, est.)<br>📌 SG (2028-12-11, est.)<br>PFinal (2028-12-22, est.) |
+| **2C 2026 *(en curso)*** | Inglés2, SSOO, SySL | Inglés2, SSOO, SySL | AM2 (2026-12-01)<br>F2 (2026-12-11)<br>SyPN (2026-12-22)<br>PdP (2027-02-10, est.)<br>DdS (2027-02-22, est.)<br>SySL (2027-03-06, est.) |
+| **1C 2027** | AN, BD, DSI, RD, Sim | AN, BD, DSI, RD, Sim | Inglés2 (2027-05-19, est.)<br>SSOO (2027-07-13, est.)<br>DSI (2027-07-27, est.) |
+| **2C 2027** | AdmSI, ELEC3_1, ELEC4_1, IO, IyCS | AdmSI, ELEC3_1, ELEC4_1, IO, IyCS | AN (2027-09-22, est.)<br>AdmSI (2027-12-01, est.)<br>BD (2027-12-11, est.)<br>RD (2027-12-22, est.)<br>IyCS (2028-02-10, est.)<br>Sim (2028-02-22, est.)<br>IO (2028-03-06, est.) |
+| **1C 2028** | CdD, ELEC4_2, ELEC5_1, ELEC5_2, PFinal | CdD, ELEC4_2, ELEC5_1, ELEC5_2 | ELEC4_1 (2028-05-19, est.)<br>ELEC3_1 (2028-07-13, est.)<br>CdD (2028-07-27, est.) |
+| **2C 2028** | ELEC5_3, ELEC5_4, IA, PFinal, TpA | ELEC5_3, ELEC5_4, IA, PFinal, TpA | ELEC5_1 (2028-09-22, est.)<br>ELEC5_2 (2028-12-01, est.)<br>ELEC5_3 (2028-12-11, est.)<br>ELEC5_4 (2028-12-22, est.)<br>IA (2029-02-10, est.)<br>PFinal (2029-02-22, est.)<br>ELEC4_2 (2029-03-06, est.) |
+| **1C 2029** | GG, PPS, SG, SSI | GG, PPS, SG, SSI | TpA (2029-05-19, est.)<br>GG (2029-07-27, est.) |
+| **2C 2029** | — | — | PPS (2029-09-22, est.)<br>SG (2029-12-01, est.)<br>SSI (2029-12-11, est.) |
 
-Supuestos de la simulación: máximo 5 materias por cuatrimestre; se aprueba la cursada de todo lo que se cursa; se aprueba cada final en el primer intento; no hay inscripción a materias nuevas en un cuatrimestre ya empezado; las anuales arrancan en 1C; promocionan por parciales (sin final): AN, GG; se respetan 3 cursada(s) y 4 final(es) fijados en el tablero.
+Supuestos de la simulación: máximo 5 materias por cuatrimestre; se aprueba la cursada de todo lo que se cursa; se aprueba cada final en el primer intento; no hay inscripción a materias nuevas en un cuatrimestre ya empezado; las anuales arrancan en 1C.
 
 ### Escenarios (¿y si curso más/menos por cuatrimestre?)
 
 | Materias/cuatrimestre | Graduación | Cuatrimestres |
 |---|---|---|
-| 3 | 2029-07-27 | 6 |
-| 4 | 2028-12-22 | 5 |
-| 5 | 2028-12-22 | 5 |
+| 3 | 2031-02-10 | 9 |
+| 4 | 2030-03-06 | 7 |
+| 5 | 2029-12-11 | 7 |
 
 ## Objetivos declarados
 
-- ✅ **am2-septiembre** (alcanzable): AM2 puede rendir el 2026-09-22 arrancando la preparación el 2026-09-05 (40 h a 3 h/día).
-- ✅ **f2-octubre** (alcanzable): F2 puede rendir el 2026-10-26 arrancando la preparación el 2026-10-09 (40 h a 3 h/día).
-- ✅ **adc-diciembre** (alcanzable): AdC puede rendir el 2026-12-01 arrancando la preparación el 2026-11-13 (45 h a 3 h/día).
-- 🟡 **recibirme-2028** (ajustado): la proyección con 5 materias/cuatrimestre termina el 2028-12-22 (9 días antes del límite).
-  - → no hay margen para recursar ni desaprobar finales.
-- ✅ **cursar-ia-1c2028** (alcanzable): la proyección ya la ubica en 1C 2028 (pedido: 1C 2028).
+- ✅ **am2-diciembre** (alcanzable): AM2 puede rendir el 2026-12-01 arrancando la preparación el 2026-11-14 (40 h a 3 h/día).
+- ✅ **f2-diciembre** (alcanzable): F2 puede rendir el 2026-12-01 arrancando la preparación el 2026-11-14 (40 h a 3 h/día).
 
 ## Electivas
 
-Acumuladas: **46 h** aprobadas — ELEC_QA, ELEC_UX, ELEC_TH.
+Acumuladas: **0 h** aprobadas — ninguna.
 
 | Nivel | Requeridas | Acumuladas | Falta |
 |---|---|---|---|
-| 3 | 6 h | 46 h | ✅ |
-| 4 | 12 h | 46 h | ✅ |
-| 5 | 24 h | 46 h | ✅ |
-
-⚠️ las horas cargadas mezclan escalas (ELEC_QA=40, ELEC_UX=3, ELEC_TH=3): parecen horas totales vs. horas semanales. Unificá el criterio en estado.json antes de confiar en el acumulado.
+| 3 | 3 h | 0 h | faltan 3 h |
+| 4 | 9 h | 0 h | faltan 9 h |
+| 5 | 21 h | 0 h | faltan 21 h |
 
 ## Siguiente paso en el sistema de estudio
 
-- **AM2** vive en `materias/analisis-matematico-2/`: usá `/estrategia` y `/plan` ahí para bajar este objetivo (final el 2026-09-22, arrancar el 2026-09-05) a un plan de días concreto.
-- **F2** vive en `materias/fisica-2/`: usá `/estrategia` y `/plan` ahí para bajar este objetivo (final el 2026-10-26, arrancar el 2026-10-09) a un plan de días concreto.
-- Sin carpeta de materia todavía: AdC, SSOO → `/nueva-materia` cuando arranque la preparación.
+- **AM2** vive en `materias/analisis-matematico-2/`: usá `/estrategia` y `/plan` ahí para bajar este objetivo (final el 2026-12-01, arrancar el 2026-11-14) a un plan de días concreto.
+- **F2** vive en `materias/fisica-2/`: usá `/estrategia` y `/plan` ahí para bajar este objetivo (final el 2026-12-11, arrancar el 2026-11-24) a un plan de días concreto.
+- Sin carpeta de materia todavía: SyPN → `/nueva-materia` cuando arranque la preparación.
 
 ## Ajustar el plan a mano
 
@@ -165,4 +172,4 @@ Abrí **`carrera/exports/tablero.html`**: arrastrás cursadas a cuatrimestres y 
 
 ---
 
-*Generado el 2026-08-12 desde `carrera/datos/` (estado.json, correlativas.json, calendario.json, config.json, objetivos.json, plan-manual.json (pins del tablero)). Regenerar con `/carrera`.*
+*Generado el 2026-09-30 desde `carrera/datos/` (estado.json, correlativas.json, calendario.json, config.json, objetivos.json). Regenerar con `/carrera`.*

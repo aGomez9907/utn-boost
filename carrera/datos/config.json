@@ -66,8 +66,8 @@
   },
 
   "electivas": {
-    "_doc": "Horas de electivas acumuladas requeridas al llegar a cada nivel. Los valores vienen del tracker original (N3 6, N4 12, N5 24).",
-    "horas_requeridas_por_nivel": { "3": 6, "4": 12, "5": 24 }
+    "_doc": "Horas de electivas acumuladas requeridas al llegar a cada nivel. Plan K23: 1 electiva de 3 h en 3º nivel, 2 en 4º y 4 en 5º (hoy solo se dictan de 3º/4º, pero cuentan para 5º) → acumulado 3 / 9 / 21 h. En estado.json hay 7 placeholders ELEC* (renombralos al elegir la electiva real).",
+    "horas_requeridas_por_nivel": { "3": 3, "4": 9, "5": 21 }
   },
 
   "duracion_por_materia": {

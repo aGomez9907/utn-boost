@@ -1,102 +1,94 @@
-BEGIN:VCALENDAR
-VERSION:2.0
-PRODID:-//utn-boost//planificador-carrera//ES
-CALSCALE:GREGORIAN
-X-WR-CALNAME:Plan de carrera (utn-boost)
-BEGIN:VEVENT
-UID:utn-boost-am2-2026-09-22-final
-DTSTAMP:20260812T000000Z
-DTSTART;VALUE=DATE:20260922
-DTEND;VALUE=DATE:20260923
-SUMMARY:🎓 Final AM2 — Análisis Matemático II
-DESCRIPTION:Ventana sep 2026. Score 56.4. 56.4/100 = urgencia 0 + impacto 29.2 + proximidad 22.2 + esfuerzo 5
-END:VEVENT
-BEGIN:VEVENT
-UID:utn-boost-am2-2026-09-22-prep
-DTSTAMP:20260812T000000Z
-DTSTART;VALUE=DATE:20260905
-DTEND;VALUE=DATE:20260906
-SUMMARY:📚 Arrancar AM2 (final el 2026-09-22)
-DESCRIPTION:40 h estimadas en ~17 días (default por nivel 2 (config.json)).
-END:VEVENT
-BEGIN:VEVENT
-UID:utn-boost-f2-2026-10-26-final
-DTSTAMP:20260812T000000Z
-DTSTART;VALUE=DATE:20261026
-DTEND;VALUE=DATE:20261027
-SUMMARY:🎓 Final F2 — Física II
-DESCRIPTION:Ventana oct 2026 (esp.). Score 35.3. 35.3/100 = urgencia 4.2 + impacto 6.2 + proximidad 19.9 + esfuerzo 5
-END:VEVENT
-BEGIN:VEVENT
-UID:utn-boost-f2-2026-10-26-prep
-DTSTAMP:20260812T000000Z
-DTSTART;VALUE=DATE:20261009
-DTEND;VALUE=DATE:20261010
-SUMMARY:📚 Arrancar F2 (final el 2026-10-26)
-DESCRIPTION:40 h estimadas en ~17 días (default por nivel 2 (config.json)).
-END:VEVENT
-BEGIN:VEVENT
-UID:utn-boost-adc-2026-12-01-final
-DTSTAMP:20260812T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:🎓 Final AdC — Arquitectura de Computadoras
-DESCRIPTION:Ventana dic 2026. Score 73. 73/100 = urgencia 25 + impacto 26.8 + proximidad 17.4 + esfuerzo 3.8
-END:VEVENT
-BEGIN:VEVENT
-UID:utn-boost-adc-2026-12-01-prep
-DTSTAMP:20260812T000000Z
-DTSTART;VALUE=DATE:20261113
-DTEND;VALUE=DATE:20261114
-SUMMARY:📚 Arrancar AdC (final el 2026-12-01)
-DESCRIPTION:45 h estimadas en ~18 días (default por nivel 1 (config.json)).
-END:VEVENT
-BEGIN:VEVENT
-UID:utn-boost-ssoo-2026-12-11-final
-DTSTAMP:20260812T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:🎓 Final SSOO — Sistemas Operativos
-DESCRIPTION:Ventana dic 2026. Score 50.8. 50.8/100 = urgencia 16.7 + impacto 12.4 + proximidad 16.7 + esfuerzo 5
-END:VEVENT
-BEGIN:VEVENT
-UID:utn-boost-ssoo-2026-12-11-prep
-DTSTAMP:20260812T000000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:📚 Arrancar SSOO (final el 2026-12-11)
-DESCRIPTION:40 h estimadas en ~17 días (default por nivel 2 (config.json)).
-END:VEVENT
-BEGIN:VEVENT
-UID:utn-boost-gg-parcial1-2026-09-28
-DTSTAMP:20260812T000000Z
-DTSTART;VALUE=DATE:20260928
-DTEND;VALUE=DATE:20260929
-SUMMARY:📝 GG P1 — Gestión Gerencial
-DESCRIPTION:Parcial de cursada (calendario.json).
-END:VEVENT
-BEGIN:VEVENT
-UID:utn-boost-an-parcial1-2026-10-06
-DTSTAMP:20260812T000000Z
-DTSTART;VALUE=DATE:20261006
-DTEND;VALUE=DATE:20261007
-SUMMARY:📝 AN P1 — Análisis Numérico
-DESCRIPTION:Parcial de cursada (calendario.json).
-END:VEVENT
-BEGIN:VEVENT
-UID:utn-boost-gg-parcial2-2026-11-16
-DTSTAMP:20260812T000000Z
-DTSTART;VALUE=DATE:20261116
-DTEND;VALUE=DATE:20261117
-SUMMARY:📝 GG P2 — Gestión Gerencial
-DESCRIPTION:Parcial de cursada (calendario.json).
-END:VEVENT
-BEGIN:VEVENT
-UID:utn-boost-an-parcial2-2026-11-24
-DTSTAMP:20260812T000000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:📝 AN P2 — Análisis Numérico
-DESCRIPTION:Parcial de cursada (calendario.json).
-END:VEVENT
-END:VCALENDAR
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//utn-boost//planificador-carrera//ES
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Plan de carrera (utn-boost)
+BEGIN:VEVENT
+UID:utn-boost-am2-2026-12-01-final
+DTSTAMP:20260930T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:🎓 Final AM2 — Análisis Matemático II
+DESCRIPTION:Ventana dic 2026. Score 75.1. 75.1/100 = urgencia 25 + impacto 24.3 + proximidad 20.8 + esfuerzo 5
+END:VEVENT
+BEGIN:VEVENT
+UID:utn-boost-am2-2026-12-01-prep
+DTSTAMP:20260930T000000Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:📚 Arrancar AM2 (final el 2026-12-01)
+DESCRIPTION:40 h estimadas en ~17 días (default por nivel 2 (config.json)).
+END:VEVENT
+BEGIN:VEVENT
+UID:utn-boost-f2-2026-12-11-final
+DTSTAMP:20260930T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:🎓 Final F2 — Física II
+DESCRIPTION:Ventana dic 2026. Score 54.7. 54.7/100 = urgencia 25 + impacto 4.6 + proximidad 20.1 + esfuerzo 5
+END:VEVENT
+BEGIN:VEVENT
+UID:utn-boost-f2-2026-12-11-prep
+DTSTAMP:20260930T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:📚 Arrancar F2 (final el 2026-12-11)
+DESCRIPTION:40 h estimadas en ~17 días (default por nivel 2 (config.json)).
+END:VEVENT
+BEGIN:VEVENT
+UID:utn-boost-sypn-2026-12-22-final
+DTSTAMP:20260930T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:🎓 Final SyPN — Sistemas y Procesos de Negocio
+DESCRIPTION:Ventana dic 2026. Score 59.9. 59.9/100 = urgencia 12.5 + impacto 24.3 + proximidad 19.3 + esfuerzo 3.8
+END:VEVENT
+BEGIN:VEVENT
+UID:utn-boost-sypn-2026-12-22-prep
+DTSTAMP:20260930T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:📚 Arrancar SyPN (final el 2026-12-22)
+DESCRIPTION:45 h estimadas en ~18 días (default por nivel 1 (config.json)).
+END:VEVENT
+BEGIN:VEVENT
+UID:utn-boost-ssoo-parcial1-2026-10-03
+DTSTAMP:20260930T000000Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+SUMMARY:📝 SSOO P1 — Sistemas Operativos
+DESCRIPTION:Parcial de cursada (calendario.json).
+END:VEVENT
+BEGIN:VEVENT
+UID:utn-boost-sysl-parcial2-2026-10-26
+DTSTAMP:20260930T000000Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:📝 SySL P2 — Sintaxis y Semántica de los Lenguajes (1P aprobado con 9\; 2P\, recup. 2P\, 2do recup.)
+DESCRIPTION:Parcial de cursada (calendario.json).
+END:VEVENT
+BEGIN:VEVENT
+UID:utn-boost-sysl-parcial3-2026-11-16
+DTSTAMP:20260930T000000Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:📝 SySL P3 — Sintaxis y Semántica de los Lenguajes (1P aprobado con 9\; 2P\, recup. 2P\, 2do recup.)
+DESCRIPTION:Parcial de cursada (calendario.json).
+END:VEVENT
+BEGIN:VEVENT
+UID:utn-boost-ssoo-parcial2-2026-11-21
+DTSTAMP:20260930T000000Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:📝 SSOO P2 — Sistemas Operativos
+DESCRIPTION:Parcial de cursada (calendario.json).
+END:VEVENT
+BEGIN:VEVENT
+UID:utn-boost-sysl-parcial4-2026-11-30
+DTSTAMP:20260930T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:📝 SySL P4 — Sintaxis y Semántica de los Lenguajes (1P aprobado con 9\; 2P\, recup. 2P\, 2do recup.)
+DESCRIPTION:Parcial de cursada (calendario.json).
+END:VEVENT
+END:VCALENDAR
