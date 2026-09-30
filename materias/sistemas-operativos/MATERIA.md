@@ -91,6 +91,6 @@ Según el calendario público de la cátedra (clases 2026-08-12 → 2026-11-28):
 
 | Evaluación | Apuntes | INDICE | Estrategia | Poda | Plan | Registro | Flashcards | Machete | Simulacros |
 |---|---|---|---|---|---|---|---|---|---|
-| **Primer parcial (2026-10-03)** | — | ✅ 39 exámenes (2017–2026) | — | — | — | ✅ (vacío) | — | — | — |
+| **Primer parcial (2026-10-03)** | — | ✅ 39 exámenes (2017–2026) | ✅ (2026-09-30) | — | — | ✅ (vacío) | — | — | — |
 | Segundo parcial | — | pendiente (41 PDFs sin indexar) | — | — | — | ✅ (vacío) | — | — | — |
 | Final | — | pendiente | — | — | — | ✅ (vacío) | — | — | — |
