@@ -8,13 +8,23 @@
 
 | Tema | Practicado | Último resultado | Tendencia |
 |---|---|---|---|
-| _(sin entradas todavía)_ | | | |
+| #PrevencionDeadlock #EvasionDeadlock #DeteccionDeadlock (teoría) | 1× | ✅ (declarado) | → |
+| #Deadlock #EvasionDeadlock (práctica) | 1× | 🟡 | → |
+| #GrafoAsignacion | 1× | ✅ (declarado) | → |
 
-**Errores recurrentes detectados:** _(ninguno registrado aún)_
+**Errores recurrentes detectados:** _(ninguno todavía)_. Duda puntual: cómo intercalar la ejecución de procesos que piden recursos de a uno (2024-10-05 TM P3).
 
 ---
 
 ## Sesiones
+
+## 2026-09-30 — Deadlock: teoría + primeros ejercicios (informado el 2026-10-01)
+
+- **Material:** `unidad-6-deadlock` + `cuadro-tratamiento-de-deadlock`; P3 de 2024-10-05 TM (A, B, C y evasión); P5 de 2025-10-04 TM (grafo desde el estado de los semáforos).
+- **Temas:** #PrevencionDeadlock #EvasionDeadlock #DeteccionDeadlock #Deadlock #GrafoAsignacion
+- **Resultado:** ✅ declarado «listo» para la teoría y el grafo; 🟡 en 2024-10-05 TM P3: no le cerraba el orden de ejecución (intercalar pedidos de a uno; por qué sin espera circular no hay deadlock; por qué el SO bloquea a P1 = evasión). Se explicó con trazas paso a paso.
+- **Errores puntuales:** no especificados.
+- **Nota:** el plan sigue el jueves 2026-10-01 con GANTT con hilos + sincronización.
 
 <!-- Formato de cada entrada (una por sesión de práctica):
 
