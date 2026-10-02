@@ -11,12 +11,23 @@
 | #PrevencionDeadlock #EvasionDeadlock #DeteccionDeadlock (teoría) | 1× | ✅ (declarado) | → |
 | #Deadlock #EvasionDeadlock (práctica) | 1× | 🟡 | → |
 | #GrafoAsignacion | 1× | ✅ (declarado) | → |
+| #GanttInverso (algoritmo del SO) | 1× | ❌ (dijo RR, era VRR) | → |
+| #GanttInverso (algoritmos de las bibliotecas) | 1× | ❌ | → |
+| #Jacketing | 1× | ✅ | → |
 
-**Errores recurrentes detectados:** _(ninguno todavía)_. Duda puntual: cómo intercalar la ejecución de procesos que piden recursos de a uno (2024-10-05 TM P3).
+**Errores recurrentes detectados:** no distinguir **RR de VRR** en un GANTT (no ver la cola auxiliar de VRR); **no conoce todavía los algoritmos de planificación** (SJF, HRRN, prioridades), por eso no puede deducir el de cada biblioteca. Duda puntual: cómo intercalar la ejecución de procesos que piden recursos de a uno (2024-10-05 TM P3).
 
 ---
 
 ## Sesiones
+
+## 2026-10-01 — GANTT inverso KA/KB/KC (G1)
+
+- **Material:** Ej. 1 de 2025-05-24 TM (reciclado en 2026-05-16 TM P2 y TT P2), corregido con la resolución de cátedra.
+- **Temas:** #GanttInverso #Hilos #Jacketing #AlgoritmosPlanificacion
+- **Resultado:** 🟡 — ✅ jacketing (KA sí, KB no); ❌ algoritmo del SO (respondió RR Q=3, era **VRR Q=3**); ❌ algoritmos de las bibliotecas (la resolución: KA usa SJF sin desalojo con jacketing; KB prioridades fijas sin jacketing).
+- **Errores puntuales:** no vio que en t=10 KC vuelve a ejecutar las 2 unidades que le quedaban de su quantum (se nota la cola prioritaria de VRR). No pudo deducir los algoritmos de las bibliotecas porque **todavía no estudió los algoritmos**.
+- **Nota:** antes de seguir con más GANTT hace falta repasar `unidad-4-planificacion` + `cuadro-algoritmos-de-planificacion`.
 
 ## 2026-09-30 — Deadlock: teoría + primeros ejercicios (informado el 2026-10-01)
 
