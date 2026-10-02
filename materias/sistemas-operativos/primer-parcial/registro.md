@@ -14,12 +14,20 @@
 | #GanttInverso (algoritmo del SO) | 1× | ❌ (dijo RR, era VRR) | → |
 | #GanttInverso (algoritmos de las bibliotecas) | 1× | ❌ | → |
 | #Jacketing | 1× | ✅ | → |
+| #SincronizarSemaforos #ProductorConsumidor | 2× | 🟡 (casi completo) | ↑ |
 
 **Errores recurrentes detectados:** no distinguir **RR de VRR** en un GANTT (no ver la cola auxiliar de VRR); **no conoce todavía los algoritmos de planificación** (SJF, HRRN, prioridades), por eso no puede deducir el de cada biblioteca. Duda puntual: cómo intercalar la ejecución de procesos que piden recursos de a uno (2024-10-05 TM P3).
 
 ---
 
 ## Sesiones
+
+## 2026-10-02 — Sincronización: cafetería y LyL
+
+- **Material:** P4 de 2025-10-04 TM (cafetería de robots) y Ej. 2 de 2025-05-24 TM (impresión 3D LyL), corregidos con la resolución de cátedra.
+- **Temas:** #SincronizarSemaforos #ProductorConsumidor
+- **Resultado:** 🟡 en los dos, con mejora clara. Cafetería: le faltó el semáforo de capacidad (no entendía por qué arranca en 50). LyL: mutex, límite de 10 y **turnos 3 a 1 perfectos**, igual que la cátedra; le faltó el contador de pedidos pendientes (`pedidosPendientes`) entre Usuario y WEB.
+- **Errores puntuales:** en los dos ejercicios faltó **uno de los dos contadores espejo** de una lista (el de «lugares libres» en la cafetería, el de «hay elementos» en LyL). Regla: cada lista con productor y consumidor lleva `hay` (arranca en 0) y, si tiene máximo, `lugar` (arranca en N).
 
 ## 2026-10-01 — GANTT inverso KA/KB/KC (G1)
 
