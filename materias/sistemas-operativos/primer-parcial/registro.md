@@ -22,6 +22,14 @@
 
 ## Sesiones
 
+## 2026-10-02 / 2026-10-03 — Plan de cierre completo (bloques 1–5)
+
+- **Material:** repaso `repaso/teoria-preguntas.md` (partes 1–3); sincro parte 1: 2026-05-16 TT P1, 2026-07-04 R1 TM P1, 2025-10-04 TT P3; sincro parte 2: 2026-05-16 TM P4 (Claudio Code) y 2026-05-16 TT P4 (Málaga); desarrollo D1–D5; análisis de GANTT 2026-05-16 TM/TT P2 y deadlock 2025-12-02 R1 P5.
+- **Temas:** #SincronizarSemaforos #ErroresSincronizacion #SecuenciaImpresion #PrevencionDeadlock #GanttInverso
+- **Resultado:** ✅ declarado completo. Claudio Code igual a la cátedra salvo un `signal(hay_prs)` de más tras el merge (rompe el invariante del contador).
+- **Errores puntuales:** contadores: cada `signal` tiene que corresponder a exactamente un elemento agregado.
+- **Nota:** decisión del usuario (2026-10-02): **no practicar armado de GANTT** para este parcial; foco en sincronización + teoría.
+
 ## 2026-10-02 — Sincronización: cafetería y LyL
 
 - **Material:** P4 de 2025-10-04 TM (cafetería de robots) y Ej. 2 de 2025-05-24 TM (impresión 3D LyL), corregidos con la resolución de cátedra.
