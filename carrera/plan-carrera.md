@@ -46,15 +46,25 @@ La regularidad **no vence** en este reglamento. Lo que sí corre: cada final des
   - Sugerencia: empezá F2 antes o corré SySL de ventana.
 - 🔴 **preparacion-solapada** (SySL + DdS): la preparación de SySL y la de DdS se pisan 10 días: necesitarías ~4 h/día en ese tramo.
   - Sugerencia: empezá SySL antes o corré DdS de ventana.
+- 🔴 **choque-con-parcial** (AM2 + Inglés2): preparar AM2 (desde 2026-11-07) cae encima del Inglés2 P2 del 2026-11-12: 7 días compartidos.
+  - Sugerencia: adelantá el arranque de AM2 o rendilo en el llamado siguiente.
 - 🔴 **choque-con-parcial** (AM2 + SySL): preparar AM2 (desde 2026-11-07) cae encima del SySL P3 del 2026-11-16: 7 días compartidos.
   - Sugerencia: adelantá el arranque de AM2 o rendilo en el llamado siguiente.
+- 🔴 **choque-con-parcial** (AM2 + Inglés2): preparar AM2 (desde 2026-11-07) cae encima del Inglés2 P3 del 2026-11-19: 7 días compartidos.
+  - Sugerencia: adelantá el arranque de AM2 o rendilo en el llamado siguiente.
 - 🔴 **choque-con-parcial** (AM2 + SSOO): preparar AM2 (desde 2026-11-07) cae encima del SSOO P2 del 2026-11-21: 7 días compartidos.
+  - Sugerencia: adelantá el arranque de AM2 o rendilo en el llamado siguiente.
+- 🔴 **choque-con-parcial** (AM2 + Inglés2): preparar AM2 (desde 2026-11-07) cae encima del Inglés2 P4 del 2026-11-26: 7 días compartidos.
   - Sugerencia: adelantá el arranque de AM2 o rendilo en el llamado siguiente.
 - 🔴 **choque-con-parcial** (AM2 + SySL): preparar AM2 (desde 2026-11-07) cae encima del SySL P4 del 2026-11-30: 7 días compartidos.
   - Sugerencia: adelantá el arranque de AM2 o rendilo en el llamado siguiente.
 - 🔴 **choque-con-parcial** (SyPN + SySL): preparar SyPN (desde 2026-11-14) cae encima del SySL P3 del 2026-11-16: 4 días compartidos.
   - Sugerencia: adelantá el arranque de SyPN o rendilo en el llamado siguiente.
+- 🔴 **choque-con-parcial** (SyPN + Inglés2): preparar SyPN (desde 2026-11-14) cae encima del Inglés2 P3 del 2026-11-19: 7 días compartidos.
+  - Sugerencia: adelantá el arranque de SyPN o rendilo en el llamado siguiente.
 - 🔴 **choque-con-parcial** (SyPN + SSOO): preparar SyPN (desde 2026-11-14) cae encima del SSOO P2 del 2026-11-21: 7 días compartidos.
+  - Sugerencia: adelantá el arranque de SyPN o rendilo en el llamado siguiente.
+- 🔴 **choque-con-parcial** (SyPN + Inglés2): preparar SyPN (desde 2026-11-14) cae encima del Inglés2 P4 del 2026-11-26: 7 días compartidos.
   - Sugerencia: adelantá el arranque de SyPN o rendilo en el llamado siguiente.
 - 🔴 **choque-con-parcial** (SyPN + SySL): preparar SyPN (desde 2026-11-14) cae encima del SySL P4 del 2026-11-30: 7 días compartidos.
   - Sugerencia: adelantá el arranque de SyPN o rendilo en el llamado siguiente.

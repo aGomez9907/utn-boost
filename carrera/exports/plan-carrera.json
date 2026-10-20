@@ -659,6 +659,16 @@
         "severidad": "alta",
         "involucra": [
           "AM2",
+          "Inglés2"
+        ],
+        "mensaje": "preparar AM2 (desde 2026-11-07) cae encima del Inglés2 P2 del 2026-11-12: 7 días compartidos",
+        "sugerencia": "adelantá el arranque de AM2 o rendilo en el llamado siguiente"
+      },
+      {
+        "tipo": "choque-con-parcial",
+        "severidad": "alta",
+        "involucra": [
+          "AM2",
           "SySL"
         ],
         "mensaje": "preparar AM2 (desde 2026-11-07) cae encima del SySL P3 del 2026-11-16: 7 días compartidos",
@@ -669,9 +679,29 @@
         "severidad": "alta",
         "involucra": [
           "AM2",
+          "Inglés2"
+        ],
+        "mensaje": "preparar AM2 (desde 2026-11-07) cae encima del Inglés2 P3 del 2026-11-19: 7 días compartidos",
+        "sugerencia": "adelantá el arranque de AM2 o rendilo en el llamado siguiente"
+      },
+      {
+        "tipo": "choque-con-parcial",
+        "severidad": "alta",
+        "involucra": [
+          "AM2",
           "SSOO"
         ],
         "mensaje": "preparar AM2 (desde 2026-11-07) cae encima del SSOO P2 del 2026-11-21: 7 días compartidos",
+        "sugerencia": "adelantá el arranque de AM2 o rendilo en el llamado siguiente"
+      },
+      {
+        "tipo": "choque-con-parcial",
+        "severidad": "alta",
+        "involucra": [
+          "AM2",
+          "Inglés2"
+        ],
+        "mensaje": "preparar AM2 (desde 2026-11-07) cae encima del Inglés2 P4 del 2026-11-26: 7 días compartidos",
         "sugerencia": "adelantá el arranque de AM2 o rendilo en el llamado siguiente"
       },
       {
@@ -699,9 +729,29 @@
         "severidad": "alta",
         "involucra": [
           "SyPN",
+          "Inglés2"
+        ],
+        "mensaje": "preparar SyPN (desde 2026-11-14) cae encima del Inglés2 P3 del 2026-11-19: 7 días compartidos",
+        "sugerencia": "adelantá el arranque de SyPN o rendilo en el llamado siguiente"
+      },
+      {
+        "tipo": "choque-con-parcial",
+        "severidad": "alta",
+        "involucra": [
+          "SyPN",
           "SSOO"
         ],
         "mensaje": "preparar SyPN (desde 2026-11-14) cae encima del SSOO P2 del 2026-11-21: 7 días compartidos",
+        "sugerencia": "adelantá el arranque de SyPN o rendilo en el llamado siguiente"
+      },
+      {
+        "tipo": "choque-con-parcial",
+        "severidad": "alta",
+        "involucra": [
+          "SyPN",
+          "Inglés2"
+        ],
+        "mensaje": "preparar SyPN (desde 2026-11-14) cae encima del Inglés2 P4 del 2026-11-26: 7 días compartidos",
         "sugerencia": "adelantá el arranque de SyPN o rendilo en el llamado siguiente"
       },
       {

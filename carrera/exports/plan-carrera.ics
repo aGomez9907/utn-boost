@@ -108,6 +108,14 @@ SUMMARY:📝 SySL P2 — Sintaxis y Semántica de los Lenguajes (1P aprobado con
 DESCRIPTION:Parcial de cursada (calendario.json).
 END:VEVENT
 BEGIN:VEVENT
+UID:utn-boost-inglés2-parcial2-2026-11-12
+DTSTAMP:20261020T000000Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:📝 Inglés2 P2 — Inglés Técnico II (1P del 24/09 no rendido → recuperatorio/complementaria 19/11\; 2do recup. 26/11)
+DESCRIPTION:Parcial de cursada (calendario.json).
+END:VEVENT
+BEGIN:VEVENT
 UID:utn-boost-sysl-parcial3-2026-11-16
 DTSTAMP:20261020T000000Z
 DTSTART;VALUE=DATE:20261116
@@ -116,11 +124,27 @@ SUMMARY:📝 SySL P3 — Sintaxis y Semántica de los Lenguajes (1P aprobado con
 DESCRIPTION:Parcial de cursada (calendario.json).
 END:VEVENT
 BEGIN:VEVENT
+UID:utn-boost-inglés2-parcial3-2026-11-19
+DTSTAMP:20261020T000000Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:📝 Inglés2 P3 — Inglés Técnico II (1P del 24/09 no rendido → recuperatorio/complementaria 19/11\; 2do recup. 26/11)
+DESCRIPTION:Parcial de cursada (calendario.json).
+END:VEVENT
+BEGIN:VEVENT
 UID:utn-boost-ssoo-parcial2-2026-11-21
 DTSTAMP:20261020T000000Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:📝 SSOO P2 — Sistemas Operativos (1P aprobado con 7)
+DESCRIPTION:Parcial de cursada (calendario.json).
+END:VEVENT
+BEGIN:VEVENT
+UID:utn-boost-inglés2-parcial4-2026-11-26
+DTSTAMP:20261020T000000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:📝 Inglés2 P4 — Inglés Técnico II (1P del 24/09 no rendido → recuperatorio/complementaria 19/11\; 2do recup. 26/11)
 DESCRIPTION:Parcial de cursada (calendario.json).
 END:VEVENT
 BEGIN:VEVENT
