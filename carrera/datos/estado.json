@@ -99,7 +99,8 @@
       "level": 2,
       "status": "cursando",
       "grade": null,
-      "year": 2026
+      "year": 2026,
+      "slug": "ingles-tecnico-2"
     },
     {
       "code": "SySL",
