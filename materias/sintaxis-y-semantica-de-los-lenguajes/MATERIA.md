@@ -23,7 +23,7 @@
 
 ## Estructura del examen
 
-- **Segundo parcial:** _(completar cuando se indexen los exámenes de `segundo-parcial/examenes/`)_
+- **Segundo parcial** (según los 4 modelos de la cátedra, `segundo-parcial/examenes/INDICE.md`): **4 ejercicios, 10 puntos**, orden fijo: **Ej. 1** scanner, parser y rutinas semánticas (2,5) · **Ej. 2** gramáticas: pasar a LL(1), PRIMERO/SIGUIENTE (2–2,5) · **Ej. 3** código C: errores léxicos/sintácticos/semánticos + declaraciones (3) · **Ej. 4** algoritmos: Thompson, clausura-ε, clases, AFP (2–2,5). El modelo «actual» es todo multiple choice A–F con justificación.
 - **Final:** _(completar)_
 
 ## Temario por evaluación
@@ -57,5 +57,5 @@ tags `#CamelCase` a medida que aparecen los temas reales._
 
 | Evaluación | Apuntes | INDICE | Estrategia | Poda | Plan | Registro | Flashcards | Machete | Simulacros |
 |---|---|---|---|---|---|---|---|---|---|
-| **Segundo parcial (2026-10-26)** | — | pendiente | — | — | — | ✅ (vacío) | — | — | — |
+| **Segundo parcial (2026-10-26)** | — | ✅ 4 modelos de la cátedra | ✅ (2026-10-20) | — | ✅ (2026-10-20) | ✅ (vacío) | — | — | — |
 | Final | — | pendiente | — | — | — | ✅ (vacío) | — | — | — |
