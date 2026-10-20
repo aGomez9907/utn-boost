@@ -1,6 +1,6 @@
 # Plan de carrera — Ingeniería en Sistemas de Información
 
-> Plan K23 (Sistemas) · Generado el **2026-09-30** · Motor `tools/planificador` v2.0.
+> Plan K23 (Sistemas) · Generado el **2026-10-20** · Motor `tools/planificador` v2.0.
 > Documento REGENERABLE: se rehace con `/carrera` (no editar a mano).
 
 ## Hoy
@@ -25,9 +25,9 @@ La regularidad **no vence** en este reglamento. Lo que sí corre: cada final des
 
 | Ventana | Fecha | Materia | Prepará desde | Carga | Score | Origen |
 |---|---|---|---|---|---|---|
-| dic 2026 | **2026-12-01** | AM2 — Análisis Matemático II | 2026-11-14 | 40 h (~17 días) | 75.1 | declarado |
-| dic 2026 | **2026-12-11** | F2 — Física II | 2026-11-24 | 40 h (~17 días) | 54.7 | declarado |
-| dic 2026 | **2026-12-22** | SyPN — Sistemas y Procesos de Negocio | 2026-12-04 | 45 h (~18 días) | 59.9 | sugerido |
+| dic 2026 | **2026-12-01** | AM2 — Análisis Matemático II | 2026-11-14 | 40 h (~17 días) | 76.4 | declarado |
+| dic 2026 | **2026-12-11** | F2 — Física II | 2026-11-24 | 40 h (~17 días) | 56 | declarado |
+| dic 2026 | **2026-12-22** | SyPN — Sistemas y Procesos de Negocio | 2026-12-04 | 45 h (~18 días) | 61.3 | sugerido |
 
 - Sin ventana asignada todavía: DdS, Inglés2, PdP, SSOO, SySL (cargá más ventanas en `calendario.json` o entran en la proyección).
 
@@ -50,9 +50,9 @@ La regularidad **no vence** en este reglamento. Lo que sí corre: cada final des
 
 | # | Materia | Score | Urgencia | Impacto | Proximidad | Esfuerzo |
 |---|---|---|---|---|---|---|
-| 1 | **AM2** | **75.1** | 25 | 24.3 | 20.8 | 5 |
-| 2 | **SyPN** | **59.9** | 12.5 | 24.3 | 19.3 | 3.8 |
-| 3 | **F2** | **54.7** | 25 | 4.6 | 20.1 | 5 |
+| 1 | **AM2** | **76.4** | 25 | 24.3 | 22.1 | 5 |
+| 2 | **SyPN** | **61.3** | 12.5 | 24.3 | 20.7 | 3.8 |
+| 3 | **F2** | **56** | 25 | 4.6 | 21.4 | 5 |
 | 4 | **PdP** | **32** | 4.2 | 22.8 | 0 | 5 |
 | 5 | **SySL** | **28.3** | 5 | 18.3 | 0 | 5 |
 | 6 | **DdS** | **24.5** | 0 | 18.3 | 0 | 6.2 |
@@ -61,25 +61,25 @@ La regularidad **no vence** en este reglamento. Lo que sí corre: cada final des
 
 <details><summary>Desglose completo de cada score</summary>
 
-**AM2** → 75.1/100
+**AM2** → 76.4/100
 
 - urgencia (peso 0.25): regularizada hace ~7 años (2019): contenido a refrescar → aporta 25
 - impacto (peso 0.35): 1 inmediatas, 3 directas, 7 aguas abajo → Sim → aporta 24.3
-- proximidad (peso 0.25): final el 2026-12-01 (en 62 días) → aporta 20.8
+- proximidad (peso 0.25): final el 2026-12-01 (en 42 días) → aporta 22.1
 - esfuerzo (peso 0.15): 40 h estimadas (default por nivel 2 (config.json)) → aporta 5
 
-**SyPN** → 59.9/100
+**SyPN** → 61.3/100
 
 - urgencia (peso 0.25): regularizada hace ~3 años (2023): contenido a refrescar → aporta 12.5
 - impacto (peso 0.35): 1 inmediatas, 1 directas, 11 aguas abajo → DSI → aporta 24.3
-- proximidad (peso 0.25): final el 2026-12-22 (en 83 días) → aporta 19.3
+- proximidad (peso 0.25): final el 2026-12-22 (en 63 días) → aporta 20.7
 - esfuerzo (peso 0.15): 45 h estimadas (default por nivel 1 (config.json)) → aporta 3.8
 
-**F2** → 54.7/100
+**F2** → 56/100
 
 - urgencia (peso 0.25): regularizada hace ~7 años (2019): contenido a refrescar → aporta 25
 - impacto (peso 0.35): 0 inmediatas, 1 directas, 1 aguas abajo → aporta 4.6
-- proximidad (peso 0.25): final el 2026-12-11 (en 72 días) → aporta 20.1
+- proximidad (peso 0.25): final el 2026-12-11 (en 52 días) → aporta 21.4
 - esfuerzo (peso 0.15): 40 h estimadas (default por nivel 2 (config.json)) → aporta 5
 
 **PdP** → 32/100
@@ -172,4 +172,4 @@ Abrí **`carrera/exports/tablero.html`**: arrastrás cursadas a cuatrimestres y 
 
 ---
 
-*Generado el 2026-09-30 desde `carrera/datos/` (estado.json, correlativas.json, calendario.json, config.json, objetivos.json). Regenerar con `/carrera`.*
+*Generado el 2026-10-20 desde `carrera/datos/` (estado.json, correlativas.json, calendario.json, config.json, objetivos.json). Regenerar con `/carrera`.*

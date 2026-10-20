@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "generado": "2026-09-30",
+  "generado": "2026-10-20",
   "plan": "K23 (Sistemas)",
   "carrera": "Ingeniería en Sistemas de Información",
   "validacion": {
@@ -192,8 +192,8 @@
         },
         "score": {
           "codigo": "AM2",
-          "total": 75.1,
-          "explicacion": "75.1/100 = urgencia 25 + impacto 24.3 + proximidad 20.8 + esfuerzo 5",
+          "total": 76.4,
+          "explicacion": "76.4/100 = urgencia 25 + impacto 24.3 + proximidad 22.1 + esfuerzo 5",
           "componentes": [
             {
               "nombre": "urgencia",
@@ -211,10 +211,10 @@
             },
             {
               "nombre": "proximidad",
-              "crudo": "final el 2026-12-01 (en 62 días)",
-              "normalizado": 0.83,
+              "crudo": "final el 2026-12-01 (en 42 días)",
+              "normalizado": 0.885,
               "peso": 0.25,
-              "aporte": 20.8
+              "aporte": 22.1
             },
             {
               "nombre": "esfuerzo",
@@ -262,8 +262,8 @@
         },
         "score": {
           "codigo": "F2",
-          "total": 54.7,
-          "explicacion": "54.7/100 = urgencia 25 + impacto 4.6 + proximidad 20.1 + esfuerzo 5",
+          "total": 56.0,
+          "explicacion": "56/100 = urgencia 25 + impacto 4.6 + proximidad 21.4 + esfuerzo 5",
           "componentes": [
             {
               "nombre": "urgencia",
@@ -281,10 +281,10 @@
             },
             {
               "nombre": "proximidad",
-              "crudo": "final el 2026-12-11 (en 72 días)",
-              "normalizado": 0.803,
+              "crudo": "final el 2026-12-11 (en 52 días)",
+              "normalizado": 0.858,
               "peso": 0.25,
-              "aporte": 20.1
+              "aporte": 21.4
             },
             {
               "nombre": "esfuerzo",
@@ -332,8 +332,8 @@
         },
         "score": {
           "codigo": "SyPN",
-          "total": 59.9,
-          "explicacion": "59.9/100 = urgencia 12.5 + impacto 24.3 + proximidad 19.3 + esfuerzo 3.8",
+          "total": 61.3,
+          "explicacion": "61.3/100 = urgencia 12.5 + impacto 24.3 + proximidad 20.7 + esfuerzo 3.8",
           "componentes": [
             {
               "nombre": "urgencia",
@@ -351,10 +351,10 @@
             },
             {
               "nombre": "proximidad",
-              "crudo": "final el 2026-12-22 (en 83 días)",
-              "normalizado": 0.773,
+              "crudo": "final el 2026-12-22 (en 63 días)",
+              "normalizado": 0.827,
               "peso": 0.25,
-              "aporte": 19.3
+              "aporte": 20.7
             },
             {
               "nombre": "esfuerzo",
@@ -458,8 +458,8 @@
   "ranking": [
     {
       "codigo": "AM2",
-      "total": 75.1,
-      "explicacion": "75.1/100 = urgencia 25 + impacto 24.3 + proximidad 20.8 + esfuerzo 5",
+      "total": 76.4,
+      "explicacion": "76.4/100 = urgencia 25 + impacto 24.3 + proximidad 22.1 + esfuerzo 5",
       "componentes": [
         {
           "nombre": "urgencia",
@@ -477,10 +477,10 @@
         },
         {
           "nombre": "proximidad",
-          "crudo": "final el 2026-12-01 (en 62 días)",
-          "normalizado": 0.83,
+          "crudo": "final el 2026-12-01 (en 42 días)",
+          "normalizado": 0.885,
           "peso": 0.25,
-          "aporte": 20.8
+          "aporte": 22.1
         },
         {
           "nombre": "esfuerzo",
@@ -493,8 +493,8 @@
     },
     {
       "codigo": "SyPN",
-      "total": 59.9,
-      "explicacion": "59.9/100 = urgencia 12.5 + impacto 24.3 + proximidad 19.3 + esfuerzo 3.8",
+      "total": 61.3,
+      "explicacion": "61.3/100 = urgencia 12.5 + impacto 24.3 + proximidad 20.7 + esfuerzo 3.8",
       "componentes": [
         {
           "nombre": "urgencia",
@@ -512,10 +512,10 @@
         },
         {
           "nombre": "proximidad",
-          "crudo": "final el 2026-12-22 (en 83 días)",
-          "normalizado": 0.773,
+          "crudo": "final el 2026-12-22 (en 63 días)",
+          "normalizado": 0.827,
           "peso": 0.25,
-          "aporte": 19.3
+          "aporte": 20.7
         },
         {
           "nombre": "esfuerzo",
@@ -528,8 +528,8 @@
     },
     {
       "codigo": "F2",
-      "total": 54.7,
-      "explicacion": "54.7/100 = urgencia 25 + impacto 4.6 + proximidad 20.1 + esfuerzo 5",
+      "total": 56.0,
+      "explicacion": "56/100 = urgencia 25 + impacto 4.6 + proximidad 21.4 + esfuerzo 5",
       "componentes": [
         {
           "nombre": "urgencia",
@@ -547,10 +547,10 @@
         },
         {
           "nombre": "proximidad",
-          "crudo": "final el 2026-12-11 (en 72 días)",
-          "normalizado": 0.803,
+          "crudo": "final el 2026-12-11 (en 52 días)",
+          "normalizado": 0.858,
           "peso": 0.25,
-          "aporte": 20.1
+          "aporte": 21.4
         },
         {
           "nombre": "esfuerzo",
@@ -799,8 +799,8 @@
             },
             "score": {
               "codigo": "AM2",
-              "total": 75.1,
-              "explicacion": "75.1/100 = urgencia 25 + impacto 24.3 + proximidad 20.8 + esfuerzo 5",
+              "total": 76.4,
+              "explicacion": "76.4/100 = urgencia 25 + impacto 24.3 + proximidad 22.1 + esfuerzo 5",
               "componentes": [
                 {
                   "nombre": "urgencia",
@@ -818,10 +818,10 @@
                 },
                 {
                   "nombre": "proximidad",
-                  "crudo": "final el 2026-12-01 (en 62 días)",
-                  "normalizado": 0.83,
+                  "crudo": "final el 2026-12-01 (en 42 días)",
+                  "normalizado": 0.885,
                   "peso": 0.25,
-                  "aporte": 20.8
+                  "aporte": 22.1
                 },
                 {
                   "nombre": "esfuerzo",
@@ -869,8 +869,8 @@
             },
             "score": {
               "codigo": "F2",
-              "total": 54.7,
-              "explicacion": "54.7/100 = urgencia 25 + impacto 4.6 + proximidad 20.1 + esfuerzo 5",
+              "total": 56.0,
+              "explicacion": "56/100 = urgencia 25 + impacto 4.6 + proximidad 21.4 + esfuerzo 5",
               "componentes": [
                 {
                   "nombre": "urgencia",
@@ -888,10 +888,10 @@
                 },
                 {
                   "nombre": "proximidad",
-                  "crudo": "final el 2026-12-11 (en 72 días)",
-                  "normalizado": 0.803,
+                  "crudo": "final el 2026-12-11 (en 52 días)",
+                  "normalizado": 0.858,
                   "peso": 0.25,
-                  "aporte": 20.1
+                  "aporte": 21.4
                 },
                 {
                   "nombre": "esfuerzo",
@@ -939,8 +939,8 @@
             },
             "score": {
               "codigo": "SyPN",
-              "total": 59.9,
-              "explicacion": "59.9/100 = urgencia 12.5 + impacto 24.3 + proximidad 19.3 + esfuerzo 3.8",
+              "total": 61.3,
+              "explicacion": "61.3/100 = urgencia 12.5 + impacto 24.3 + proximidad 20.7 + esfuerzo 3.8",
               "componentes": [
                 {
                   "nombre": "urgencia",
@@ -958,10 +958,10 @@
                 },
                 {
                   "nombre": "proximidad",
-                  "crudo": "final el 2026-12-22 (en 83 días)",
-                  "normalizado": 0.773,
+                  "crudo": "final el 2026-12-22 (en 63 días)",
+                  "normalizado": 0.827,
                   "peso": 0.25,
-                  "aporte": 19.3
+                  "aporte": 20.7
                 },
                 {
                   "nombre": "esfuerzo",
@@ -1009,8 +1009,8 @@
             },
             "score": {
               "codigo": "PdP",
-              "total": 47.9,
-              "explicacion": "47.9/100 = urgencia 4.2 + impacto 22.8 + proximidad 15.9 + esfuerzo 5",
+              "total": 49.3,
+              "explicacion": "49.3/100 = urgencia 4.2 + impacto 22.8 + proximidad 17.3 + esfuerzo 5",
               "componentes": [
                 {
                   "nombre": "urgencia",
@@ -1028,10 +1028,10 @@
                 },
                 {
                   "nombre": "proximidad",
-                  "crudo": "final el 2027-02-10 (en 133 días)",
-                  "normalizado": 0.636,
+                  "crudo": "final el 2027-02-10 (en 113 días)",
+                  "normalizado": 0.69,
                   "peso": 0.25,
-                  "aporte": 15.9
+                  "aporte": 17.3
                 },
                 {
                   "nombre": "esfuerzo",
@@ -1079,8 +1079,8 @@
             },
             "score": {
               "codigo": "DdS",
-              "total": 39.6,
-              "explicacion": "39.6/100 = urgencia 0 + impacto 18.3 + proximidad 15.1 + esfuerzo 6.2",
+              "total": 40.9,
+              "explicacion": "40.9/100 = urgencia 0 + impacto 18.3 + proximidad 16.4 + esfuerzo 6.2",
               "componentes": [
                 {
                   "nombre": "urgencia",
@@ -1098,10 +1098,10 @@
                 },
                 {
                   "nombre": "proximidad",
-                  "crudo": "final el 2027-02-22 (en 145 días)",
-                  "normalizado": 0.603,
+                  "crudo": "final el 2027-02-22 (en 125 días)",
+                  "normalizado": 0.658,
                   "peso": 0.25,
-                  "aporte": 15.1
+                  "aporte": 16.4
                 },
                 {
                   "nombre": "esfuerzo",
@@ -1149,8 +1149,8 @@
             },
             "score": {
               "codigo": "SySL",
-              "total": 37.9,
-              "explicacion": "37.9/100 = urgencia 5 + impacto 13.7 + proximidad 14.2 + esfuerzo 5",
+              "total": 39.3,
+              "explicacion": "39.3/100 = urgencia 5 + impacto 13.7 + proximidad 15.6 + esfuerzo 5",
               "componentes": [
                 {
                   "nombre": "urgencia",
@@ -1168,10 +1168,10 @@
                 },
                 {
                   "nombre": "proximidad",
-                  "crudo": "final el 2027-03-06 (en 157 días)",
-                  "normalizado": 0.57,
+                  "crudo": "final el 2027-03-06 (en 137 días)",
+                  "normalizado": 0.625,
                   "peso": 0.25,
-                  "aporte": 14.2
+                  "aporte": 15.6
                 },
                 {
                   "nombre": "esfuerzo",
@@ -1254,8 +1254,8 @@
             },
             "score": {
               "codigo": "Inglés2",
-              "total": 29.7,
-              "explicacion": "29.7/100 = urgencia 5 + impacto 10.5 + proximidad 9.2 + esfuerzo 5",
+              "total": 31.0,
+              "explicacion": "31/100 = urgencia 5 + impacto 10.5 + proximidad 10.5 + esfuerzo 5",
               "componentes": [
                 {
                   "nombre": "urgencia",
@@ -1273,10 +1273,10 @@
                 },
                 {
                   "nombre": "proximidad",
-                  "crudo": "final el 2027-05-19 (en 231 días)",
-                  "normalizado": 0.367,
+                  "crudo": "final el 2027-05-19 (en 211 días)",
+                  "normalizado": 0.422,
                   "peso": 0.25,
-                  "aporte": 9.2
+                  "aporte": 10.5
                 },
                 {
                   "nombre": "esfuerzo",
@@ -1324,8 +1324,8 @@
             },
             "score": {
               "codigo": "SSOO",
-              "total": 25.9,
-              "explicacion": "25.9/100 = urgencia 5 + impacto 10.5 + proximidad 5.4 + esfuerzo 5",
+              "total": 27.3,
+              "explicacion": "27.3/100 = urgencia 5 + impacto 10.5 + proximidad 6.8 + esfuerzo 5",
               "componentes": [
                 {
                   "nombre": "urgencia",
@@ -1343,10 +1343,10 @@
                 },
                 {
                   "nombre": "proximidad",
-                  "crudo": "final el 2027-07-13 (en 286 días)",
-                  "normalizado": 0.216,
+                  "crudo": "final el 2027-07-13 (en 266 días)",
+                  "normalizado": 0.271,
                   "peso": 0.25,
-                  "aporte": 5.4
+                  "aporte": 6.8
                 },
                 {
                   "nombre": "esfuerzo",
@@ -1394,8 +1394,8 @@
             },
             "score": {
               "codigo": "DSI",
-              "total": 51.3,
-              "explicacion": "51.3/100 = urgencia 7.5 + impacto 33.1 + proximidad 4.5 + esfuerzo 6.2",
+              "total": 52.6,
+              "explicacion": "52.6/100 = urgencia 7.5 + impacto 33.1 + proximidad 5.8 + esfuerzo 6.2",
               "componentes": [
                 {
                   "nombre": "urgencia",
@@ -1413,10 +1413,10 @@
                 },
                 {
                   "nombre": "proximidad",
-                  "crudo": "final el 2027-07-27 (en 300 días)",
-                  "normalizado": 0.178,
+                  "crudo": "final el 2027-07-27 (en 280 días)",
+                  "normalizado": 0.233,
                   "peso": 0.25,
-                  "aporte": 4.5
+                  "aporte": 5.8
                 },
                 {
                   "nombre": "esfuerzo",
@@ -1499,8 +1499,8 @@
             },
             "score": {
               "codigo": "AN",
-              "total": 39.5,
-              "explicacion": "39.5/100 = urgencia 7.5 + impacto 25.3 + proximidad 0.5 + esfuerzo 6.2",
+              "total": 40.9,
+              "explicacion": "40.9/100 = urgencia 7.5 + impacto 25.3 + proximidad 1.9 + esfuerzo 6.2",
               "componentes": [
                 {
                   "nombre": "urgencia",
@@ -1518,10 +1518,10 @@
                 },
                 {
                   "nombre": "proximidad",
-                  "crudo": "final el 2027-09-22 (en 357 días)",
-                  "normalizado": 0.022,
+                  "crudo": "final el 2027-09-22 (en 337 días)",
+                  "normalizado": 0.077,
                   "peso": 0.25,
-                  "aporte": 0.5
+                  "aporte": 1.9
                 },
                 {
                   "nombre": "esfuerzo",
@@ -1588,7 +1588,7 @@
                 },
                 {
                   "nombre": "proximidad",
-                  "crudo": "final el 2027-12-01 (en 427 días)",
+                  "crudo": "final el 2027-12-01 (en 407 días)",
                   "normalizado": 0.0,
                   "peso": 0.25,
                   "aporte": 0.0
@@ -1658,7 +1658,7 @@
                 },
                 {
                   "nombre": "proximidad",
-                  "crudo": "final el 2027-12-11 (en 437 días)",
+                  "crudo": "final el 2027-12-11 (en 417 días)",
                   "normalizado": 0.0,
                   "peso": 0.25,
                   "aporte": 0.0
@@ -1728,7 +1728,7 @@
                 },
                 {
                   "nombre": "proximidad",
-                  "crudo": "final el 2027-12-22 (en 448 días)",
+                  "crudo": "final el 2027-12-22 (en 428 días)",
                   "normalizado": 0.0,
                   "peso": 0.25,
                   "aporte": 0.0
@@ -1798,7 +1798,7 @@
                 },
                 {
                   "nombre": "proximidad",
-                  "crudo": "final el 2028-02-10 (en 498 días)",
+                  "crudo": "final el 2028-02-10 (en 478 días)",
                   "normalizado": 0.0,
                   "peso": 0.25,
                   "aporte": 0.0
@@ -1868,7 +1868,7 @@
                 },
                 {
                   "nombre": "proximidad",
-                  "crudo": "final el 2028-02-22 (en 510 días)",
+                  "crudo": "final el 2028-02-22 (en 490 días)",
                   "normalizado": 0.0,
                   "peso": 0.25,
                   "aporte": 0.0
@@ -1938,7 +1938,7 @@
                 },
                 {
                   "nombre": "proximidad",
-                  "crudo": "final el 2028-03-06 (en 523 días)",
+                  "crudo": "final el 2028-03-06 (en 503 días)",
                   "normalizado": 0.0,
                   "peso": 0.25,
                   "aporte": 0.0
@@ -2042,7 +2042,7 @@
                 },
                 {
                   "nombre": "proximidad",
-                  "crudo": "final el 2028-05-19 (en 597 días)",
+                  "crudo": "final el 2028-05-19 (en 577 días)",
                   "normalizado": 0.0,
                   "peso": 0.25,
                   "aporte": 0.0
@@ -2112,7 +2112,7 @@
                 },
                 {
                   "nombre": "proximidad",
-                  "crudo": "final el 2028-07-13 (en 652 días)",
+                  "crudo": "final el 2028-07-13 (en 632 días)",
                   "normalizado": 0.0,
                   "peso": 0.25,
                   "aporte": 0.0
@@ -2182,7 +2182,7 @@
                 },
                 {
                   "nombre": "proximidad",
-                  "crudo": "final el 2028-07-27 (en 666 días)",
+                  "crudo": "final el 2028-07-27 (en 646 días)",
                   "normalizado": 0.0,
                   "peso": 0.25,
                   "aporte": 0.0
@@ -2288,7 +2288,7 @@
                 },
                 {
                   "nombre": "proximidad",
-                  "crudo": "final el 2028-09-22 (en 723 días)",
+                  "crudo": "final el 2028-09-22 (en 703 días)",
                   "normalizado": 0.0,
                   "peso": 0.25,
                   "aporte": 0.0
@@ -2358,7 +2358,7 @@
                 },
                 {
                   "nombre": "proximidad",
-                  "crudo": "final el 2028-12-01 (en 793 días)",
+                  "crudo": "final el 2028-12-01 (en 773 días)",
                   "normalizado": 0.0,
                   "peso": 0.25,
                   "aporte": 0.0
@@ -2428,7 +2428,7 @@
                 },
                 {
                   "nombre": "proximidad",
-                  "crudo": "final el 2028-12-11 (en 803 días)",
+                  "crudo": "final el 2028-12-11 (en 783 días)",
                   "normalizado": 0.0,
                   "peso": 0.25,
                   "aporte": 0.0
@@ -2498,7 +2498,7 @@
                 },
                 {
                   "nombre": "proximidad",
-                  "crudo": "final el 2028-12-22 (en 814 días)",
+                  "crudo": "final el 2028-12-22 (en 794 días)",
                   "normalizado": 0.0,
                   "peso": 0.25,
                   "aporte": 0.0
@@ -2568,7 +2568,7 @@
                 },
                 {
                   "nombre": "proximidad",
-                  "crudo": "final el 2029-02-10 (en 864 días)",
+                  "crudo": "final el 2029-02-10 (en 844 días)",
                   "normalizado": 0.0,
                   "peso": 0.25,
                   "aporte": 0.0
@@ -2638,7 +2638,7 @@
                 },
                 {
                   "nombre": "proximidad",
-                  "crudo": "final el 2029-02-22 (en 876 días)",
+                  "crudo": "final el 2029-02-22 (en 856 días)",
                   "normalizado": 0.0,
                   "peso": 0.25,
                   "aporte": 0.0
@@ -2708,7 +2708,7 @@
                 },
                 {
                   "nombre": "proximidad",
-                  "crudo": "final el 2029-03-06 (en 888 días)",
+                  "crudo": "final el 2029-03-06 (en 868 días)",
                   "normalizado": 0.0,
                   "peso": 0.25,
                   "aporte": 0.0
@@ -2810,7 +2810,7 @@
                 },
                 {
                   "nombre": "proximidad",
-                  "crudo": "final el 2029-05-19 (en 962 días)",
+                  "crudo": "final el 2029-05-19 (en 942 días)",
                   "normalizado": 0.0,
                   "peso": 0.25,
                   "aporte": 0.0
@@ -2880,7 +2880,7 @@
                 },
                 {
                   "nombre": "proximidad",
-                  "crudo": "final el 2029-07-27 (en 1031 días)",
+                  "crudo": "final el 2029-07-27 (en 1011 días)",
                   "normalizado": 0.0,
                   "peso": 0.25,
                   "aporte": 0.0
@@ -2967,7 +2967,7 @@
                 },
                 {
                   "nombre": "proximidad",
-                  "crudo": "final el 2029-09-22 (en 1088 días)",
+                  "crudo": "final el 2029-09-22 (en 1068 días)",
                   "normalizado": 0.0,
                   "peso": 0.25,
                   "aporte": 0.0
@@ -3037,7 +3037,7 @@
                 },
                 {
                   "nombre": "proximidad",
-                  "crudo": "final el 2029-12-01 (en 1158 días)",
+                  "crudo": "final el 2029-12-01 (en 1138 días)",
                   "normalizado": 0.0,
                   "peso": 0.25,
                   "aporte": 0.0
@@ -3107,7 +3107,7 @@
                 },
                 {
                   "nombre": "proximidad",
-                  "crudo": "final el 2029-12-11 (en 1168 días)",
+                  "crudo": "final el 2029-12-11 (en 1148 días)",
                   "normalizado": 0.0,
                   "peso": 0.25,
                   "aporte": 0.0

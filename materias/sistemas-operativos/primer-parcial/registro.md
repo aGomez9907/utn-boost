@@ -22,6 +22,11 @@
 
 ## Sesiones
 
+## 2026-10-03 — PARCIAL rendido: aprobado con 7
+
+- **Resultado:** ✅ 7 (informado el 2026-10-20). Sin detalle por ítem.
+- **Nota:** se preparó con foco en sincronización + teoría, sin practicar armado de GANTT.
+
 ## 2026-10-02 / 2026-10-03 — Plan de cierre completo (bloques 1–5)
 
 - **Material:** repaso `repaso/teoria-preguntas.md` (partes 1–3); sincro parte 1: 2026-05-16 TT P1, 2026-07-04 R1 TM P1, 2025-10-04 TT P3; sincro parte 2: 2026-05-16 TM P4 (Claudio Code) y 2026-05-16 TT P4 (Málaga); desarrollo D1–D5; análisis de GANTT 2026-05-16 TM/TT P2 y deadlock 2025-12-02 R1 P5.

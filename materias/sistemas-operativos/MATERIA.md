@@ -9,8 +9,8 @@
 
 | Evaluación | Carpeta | Fecha | Estado |
 |---|---|---|---|
-| Primer parcial | `primer-parcial/` | **2026-10-03** | **próximo** |
-| Segundo parcial | `segundo-parcial/` | 2026-11-21 | pendiente |
+| Primer parcial | `primer-parcial/` | 2026-10-03 | rendido · **aprobado con 7** |
+| Segundo parcial | `segundo-parcial/` | **2026-11-21** | **próximo** |
 | Recuperatorios | carpeta del parcial | _(a definir)_ | pendiente |
 | Final | `final/` | _(a definir)_ | pendiente |
 

@@ -13,7 +13,8 @@
 | Segundo parcial | `segundo-parcial/` | **2026-10-26** | **próximo** |
 | Entrega + exposición del TP integrador | — | 2026-11-02 | pendiente |
 | Recuperatorio del 2º parcial | `segundo-parcial/` | 2026-11-16 | pendiente (solo si hace falta) |
-| 2º recuperatorio (de ambos parciales) | `segundo-parcial/` | 2026-11-30 (opción 2: febrero, _(a definir)_) | pendiente (solo si hace falta) |
+| Complementos de ambos parciales | `segundo-parcial/` | 2026-11-16 | pendiente (según la página de fechas de la cátedra, 2026-10-20) |
+| 2º recuperatorio (de ambos parciales) | `segundo-parcial/` | 2026-11-30 (opción 2: febrero, _(a definir)_) — figura en el Excel del cronograma; no aparece en la página de fechas consultada el 2026-10-20 | pendiente (solo si hace falta) |
 | Final | `final/` | _(a definir)_ | pendiente |
 
 > Conviven varias materias `cursando` (SSL y Sistemas Operativos): las skills van a
