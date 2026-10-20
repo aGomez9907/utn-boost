@@ -14,42 +14,90 @@ END:VEVENT
 BEGIN:VEVENT
 UID:utn-boost-am2-2026-12-01-prep
 DTSTAMP:20261020T000000Z
-DTSTART;VALUE=DATE:20261114
-DTEND;VALUE=DATE:20261115
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
 SUMMARY:📚 Arrancar AM2 (final el 2026-12-01)
-DESCRIPTION:40 h estimadas en ~17 días (default por nivel 2 (config.json)).
+DESCRIPTION:40 h estimadas en ~24 días (default por nivel 2 (config.json)).
 END:VEVENT
 BEGIN:VEVENT
-UID:utn-boost-f2-2026-12-11-final
+UID:utn-boost-sypn-2026-12-11-final
 DTSTAMP:20261020T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-SUMMARY:🎓 Final F2 — Física II
-DESCRIPTION:Ventana dic 2026. Score 56. 56/100 = urgencia 25 + impacto 4.6 + proximidad 21.4 + esfuerzo 5
+SUMMARY:🎓 Final SyPN — Sistemas y Procesos de Negocio
+DESCRIPTION:Ventana dic 2026. Score 62. 62/100 = urgencia 12.5 + impacto 24.3 + proximidad 21.4 + esfuerzo 3.8
 END:VEVENT
 BEGIN:VEVENT
-UID:utn-boost-f2-2026-12-11-prep
+UID:utn-boost-sypn-2026-12-11-prep
 DTSTAMP:20261020T000000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:📚 Arrancar F2 (final el 2026-12-11)
-DESCRIPTION:40 h estimadas en ~17 días (default por nivel 2 (config.json)).
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:📚 Arrancar SyPN (final el 2026-12-11)
+DESCRIPTION:45 h estimadas en ~27 días (default por nivel 1 (config.json)).
 END:VEVENT
 BEGIN:VEVENT
-UID:utn-boost-sypn-2026-12-22-final
+UID:utn-boost-pdp-2026-12-22-final
 DTSTAMP:20261020T000000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-SUMMARY:🎓 Final SyPN — Sistemas y Procesos de Negocio
-DESCRIPTION:Ventana dic 2026. Score 61.3. 61.3/100 = urgencia 12.5 + impacto 24.3 + proximidad 20.7 + esfuerzo 3.8
+SUMMARY:🎓 Final PdP — Paradigmas de Programación
+DESCRIPTION:Ventana dic 2026. Score 52.7. 52.7/100 = urgencia 4.2 + impacto 22.8 + proximidad 20.7 + esfuerzo 5
 END:VEVENT
 BEGIN:VEVENT
-UID:utn-boost-sypn-2026-12-22-prep
+UID:utn-boost-pdp-2026-12-22-prep
 DTSTAMP:20261020T000000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:📚 Arrancar SyPN (final el 2026-12-22)
-DESCRIPTION:45 h estimadas en ~18 días (default por nivel 1 (config.json)).
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:📚 Arrancar PdP (final el 2026-12-22)
+DESCRIPTION:40 h estimadas en ~24 días (default por nivel 2 (config.json)).
+END:VEVENT
+BEGIN:VEVENT
+UID:utn-boost-f2-2027-02-10-final
+DTSTAMP:20261020T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:🎓 Final F2 — Física II
+DESCRIPTION:Ventana feb 2027. Score 52.5. 52.5/100 = urgencia 25 + impacto 5.2 + proximidad 17.3 + esfuerzo 5
+END:VEVENT
+BEGIN:VEVENT
+UID:utn-boost-f2-2027-02-10-prep
+DTSTAMP:20261020T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:📚 Arrancar F2 (final el 2027-02-10)
+DESCRIPTION:40 h estimadas en ~24 días (default por nivel 2 (config.json)).
+END:VEVENT
+BEGIN:VEVENT
+UID:utn-boost-sysl-2027-02-22-final
+DTSTAMP:20261020T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:🎓 Final SySL — Sintaxis y Semántica de los Lenguajes
+DESCRIPTION:Ventana feb 2027. Score 47.4. 47.4/100 = urgencia 5 + impacto 21 + proximidad 16.4 + esfuerzo 5
+END:VEVENT
+BEGIN:VEVENT
+UID:utn-boost-sysl-2027-02-22-prep
+DTSTAMP:20261020T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:📚 Arrancar SySL (final el 2027-02-22)
+DESCRIPTION:40 h estimadas en ~24 días (default por nivel 2 (config.json)).
+END:VEVENT
+BEGIN:VEVENT
+UID:utn-boost-dds-2027-03-06-final
+DTSTAMP:20261020T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:🎓 Final DdS — Desarrollo de Software
+DESCRIPTION:Ventana feb 2027. Score 42.8. 42.8/100 = urgencia 0 + impacto 21 + proximidad 15.6 + esfuerzo 6.2
+END:VEVENT
+BEGIN:VEVENT
+UID:utn-boost-dds-2027-03-06-prep
+DTSTAMP:20261020T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:📚 Arrancar DdS (final el 2027-03-06)
+DESCRIPTION:35 h estimadas en ~21 días (default por nivel 3 (config.json)).
 END:VEVENT
 BEGIN:VEVENT
 UID:utn-boost-sysl-parcial2-2026-10-26

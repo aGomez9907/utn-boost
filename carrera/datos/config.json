@@ -20,7 +20,7 @@
     "_doc": "Horas de preparación estimadas por final. Default por nivel (las básicas de nivel 1-2 pesan más que las de gestión de nivel 5). `horas_por_materia` pisa el default para un código puntual.",
     "horas_por_nivel": { "1": 45, "2": 40, "3": 35, "4": 30, "5": 25 },
     "horas_por_materia": {},
-    "horas_por_dia": 3,
+    "horas_por_dia": 2,
     "dias_utiles_por_semana": 6,
     "dias_minimos_preparacion": 5
   },

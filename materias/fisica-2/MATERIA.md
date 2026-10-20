@@ -2,14 +2,14 @@
 
 - **Slug:** `fisica-2`
 - **Estado:** final-pendiente
-- **Año/cuatrimestre:** regularizada (cursada por equivalencia, 2019) · final en la mesa de diciembre 2026
+- **Año/cuatrimestre:** regularizada (cursada por equivalencia, 2019) · final en la mesa de febrero 2027
 - **Carrera/facultad:** Ingeniería en Sistemas de Información · UTN.BA (plan K23)
 
 ## Evaluaciones
 
 | Evaluación | Carpeta | Fecha | Estado |
 |---|---|---|---|
-| Final | `final/` | **mesa de diciembre 2026** (2026-12-01 → 2026-12-22, 3 llamados; llamado _(a definir)_ — se pasó de la mesa especial de octubre el 2026-09-30) | **próximo** |
+| Final | `final/` | **mesa de febrero-marzo 2027** (2027-02-10 → 2027-03-06, estimada; llamado _(a definir)_ — pasada de diciembre a febrero el 2026-10-20) | **próximo** |
 
 ## Estructura del examen
 
