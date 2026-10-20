@@ -94,3 +94,18 @@ Según el calendario público de la cátedra (clases 2026-08-12 → 2026-11-28):
 | **Primer parcial (2026-10-03)** | — | ✅ 39 exámenes (2017–2026) | ✅ (2026-09-30) | — | — | ✅ (vacío) | — | — | — |
 | Segundo parcial | — | pendiente (41 PDFs sin indexar) | — | — | — | ✅ (vacío) | — | — | — |
 | Final | — | pendiente | — | — | — | ✅ (vacío) | — | — | — |
+
+## Trabajo práctico 2C2026 (EntrenadOS)
+
+Fuente: enunciado v1.0 (publicado 2026-08-25), Google Doc de la cátedra. Inicio 2026-08-25.
+Inscripción de grupos cerró 2026-09-05; cambios de grupo 2026-09-13 a 2026-10-24 (un solo cambio por alumno).
+
+| Hito | Fecha |
+|---|---|
+| Check de control 1: conexiones y serialización | 2026-09-12 |
+| Check de control 2: planificación y ejecución básica | 2026-10-10 |
+| Check de control 3: memoria, paginación, servicios y storage | 2026-10-31 |
+| Check de control 4: storage, filesystem y persistencia | 2026-11-14 |
+| Entrega final 1 | 2026-11-28 |
+| Entrega final 2 | 2026-12-12 |
+| Entrega final 3 | 2026-12-19 |
