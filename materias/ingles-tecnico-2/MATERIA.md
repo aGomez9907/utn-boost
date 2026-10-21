@@ -19,9 +19,12 @@
 > preparan todos en `segundo-parcial/`. Conviven varias materias `cursando` (SO, SSL, IT2):
 > las skills van a preguntar cuál usar cuando no se dé la ruta explícita.
 
-**Otras fechas del aula:**
-- **2026-10-29 23:59:** cierran los cuestionarios 1 y 2 del texto «Measurement of electric charges on foraging bumblebees» (actividades de la clase asincrónica del 22/10).
-- **2026-11-05:** último día para completar **todas** las «Actividades para obtener rewards» → **Final Reward = +1 punto**. Los cuestionarios de esa sección cierran el 2026-11-05 23:59.
+**Prioridad:** la más baja de todas las materias (decisión del usuario, 2026-10-21). Sólo se
+siguen las fechas de **parcial** y de **TP obligatorio**; no se hacen actividades opcionales
+ni «rewards».
+
+**TP obligatorios:** los lineamientos exigen **2 trabajos prácticos presenciales**, sin fecha
+publicada. Confirmar en la clase presencial del 2026-11-05.
 
 ## Condiciones de aprobación (lineamientos de la cátedra 2C2026)
 
