@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Machete — Segundo Parcial SSL (2026-10-26)</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<style>
+:root { color-scheme: light dark; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.65; max-width: 820px; margin: 2.5rem auto; padding: 0 1.25rem;
+  color: #1a1a1a; background: #fff;
+}
+@media (prefers-color-scheme: dark) {
+  body { color: #e6e6e6; background: #16181c; }
+  a { color: #6cb6ff; }
+  details { background: #1f2228; border-color: #30343c; }
+  summary { background: #232730; }
+  blockquote { color: #aab; border-color: #30343c; }
+  code { background: #232730; }
+  th { background: #232730; }
+  th, td { border-color: #30343c; }
+  tbody tr:nth-child(even) { background: #1c1f24; }
+}
+h1, h2, h3 { line-height: 1.25; margin-top: 1.8rem; }
+h1 { border-bottom: 2px solid currentColor; padding-bottom: .3rem; }
+h2 { border-bottom: 1px solid #ddd; padding-bottom: .25rem; }
+a { color: #0969da; text-decoration: none; }
+a:hover { text-decoration: underline; }
+blockquote { margin: 1rem 0; padding: .2rem 1rem; border-left: 4px solid #ddd; color: #555; }
+code { background: #f3f4f6; padding: .12em .35em; border-radius: 4px; font-size: .9em; }
+details {
+  border: 1px solid #e1e4e8; border-radius: 8px; padding: 0 1rem; margin: .8rem 0;
+  background: #fafbfc;
+}
+details[open] { padding-bottom: .6rem; }
+summary {
+  cursor: pointer; font-weight: 600; padding: .7rem 1rem; margin: 0 -1rem;
+  background: #f1f3f5; border-radius: 8px; user-select: none;
+}
+details details { margin-left: .2rem; }
+.katex-display { overflow-x: auto; overflow-y: hidden; padding: .3rem 0; }
+.katex-error { color: #d1242f; }
+table { border-collapse: collapse; margin: 1rem 0; }
+th, td { border: 1px solid #c9ccd1; padding: .35rem .65rem; text-align: left; vertical-align: top; }
+th { background: #f1f3f5; }
+tbody tr:nth-child(even) { background: #f8f9fa; }
+@media print {
+  body { margin: 1.2cm; max-width: none; color: #000; background: #fff; }
+  summary { background: none; margin: 0; padding: .2rem 0; }
+  details { border-color: #ccc; background: #fff; padding: 0; }
+  a { color: #000; }
+  tr, blockquote, .katex-display { page-break-inside: avoid; }
+  thead { display: table-header-group; }
+  h1, h2, h3 { page-break-after: avoid; }
+  th, td { border-color: #999; }
+  th { background: #ececec; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  tbody tr:nth-child(even) { background: #f5f5f5; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+</style>
+</head>
+<body>
+<div id="content">Renderizando…</div>
+
+<script type="text/markdown" id="md-source">
+# Machete — Segundo Parcial SSL (2026-10-26)
+
+> Sale **solo** de las resoluciones de la cátedra de los Modelos 1, 2 y 3. El Modelo 4 no se
+> usó, porque queda para practicar con reloj.
+
+---
+
+## Ej. 1 · Scanner, parser y rutinas semánticas (2,5 p) — frases que se repiten
+
+| Afirmación típica | V/F | Justificación de la cátedra |
+|---|---|---|
+| yylval es una «columna» de la tabla de símbolos | **F** | Es una **variable compartida** scanner ↔ parser. El scanner la escribe, el parser la lee (pseudovariables `$1`, `$3`…). |
+| yylval tiene tantos campos como tipos de token | **F** | Tiene los campos que hagan falta. Ej.: todas las constantes numéricas → solo un campo `int` y uno `float`. |
+| Scanner y parser se comunican por la tabla de símbolos | **F** | Se comunican con `yylex()`, que devuelve un **entero = número de token**, y con **yylval**, que lleva el valor semántico. |
+| El scanner guarda en la TS los nombres y tipos de las variables declaradas | **F** | El scanner no reconoce declaraciones. Las cargan las **rutinas semánticas** cuando el parser reconoce una declaración. |
+| El sintáctico arranca cuando termina el léxico / lo semántico se valida al final | **F** | Las fases corren **en paralelo**, orquestadas por el **parser**, que le pide tokens al scanner y dispara las rutinas semánticas. |
+| Las validaciones semánticas usan gramáticas sensibles al contexto | **F** | Usan **rutinas semánticas + tabla de símbolos**, que complementan la GIC. Una GSC no es práctica. |
+| En C la validación de tipos se hace en ejecución | **F** | Se hace en **compilación**, en el análisis semántico (3ª etapa del análisis). |
+| El scanner puede determinar el tipo de una constante entera | **V** | La categoría léxica ya dice que es `int`; no hace falta contexto ni TS. |
+| Los descendentes no manejan recursividad **a derecha** | **F** | No manejan recursividad **a izquierda**; por eso se la transforma a derecha. |
+| Factorizar garantiza una gramática LL(1) | **F** | Es necesario pero **no suficiente**. Contraejemplo: `S → aa \| ab \| Sb` → `S → aT \| Sb`, `T → a \| b`, que sigue con recursividad izquierda. |
+| Los literales cadena necesitan centinela | **F** | Terminan al leer la **comilla de cierre** (sin escape previo). |
+| Los operadores de C necesitan centinela | **V** | `+` necesita mirar el siguiente carácter para distinguirse de `++` y `+=`. |
+| «En **todos** los LR infinitos hace falta centinela» | **F** | Contraejemplo: los literales cadena. |
+
+**Truco V/F:** si la frase dice «siempre», «todos» o «garantiza», buscá un contraejemplo.
+
+---
+
+## Ej. 2 · Gramáticas (2 p) — receta LL(1)
+
+1. **Factorizar** en S (o donde haya alternativas que arranquen igual):
+   `A → αβ1 | αβ2 | α` ⟹ `A → αA'`, `A' → β1 | β2 | ε`.
+2. **Quitar la recursividad a izquierda**:
+   `A → Aα1 | Aα2 | β` ⟹ `A → βA'`, `A' → α1A' | α2A' | ε` («arranque y luego repeticiones»).
+3. **Verificar los PRIMERO** de las alternativas de cada no terminal: tienen que ser disjuntos.
+   - **Trampa (Modelo 2):** si una alternativa empieza con un no terminal (`Xba`), calculá PRIMERO(X). Si choca con otra alternativa, **reemplazá X adentro de S** y volvé a factorizar.
+4. **(b) ¿Parser predictivo?** «Sí: la gramática es LL(1), sin ambigüedades; con el próximo token se determina inequívocamente qué producción aplicar.»
+
+> La cátedra exige **mostrar cada paso con su nombre** (1° factorización, 2° recursividad,
+> 3° verificación). Dar solo la gramática final no alcanza.
+
+**Chequeo de que se conserva el lenguaje:** leé cada no terminal como expresión regular
+antes y después; tiene que dar lo mismo. Ejemplo: `X → Xa | Xb | a` = `a(a|b)*` = `X → aZ`, `Z → aZ | bZ | ε`.
+
+---
+
+## Ej. 3 · Código C (3 p)
+
+### a) Errores léxicos, sintácticos y semánticos — el formato que usa la cátedra
+
+1. **Léxico.** Casi siempre **no hay**. Se justifica **listando las categorías léxicas**:
+   - IDENTIFICADORES = {…} · PALABRAS RESERVADAS = {int, while, return…}
+   - CARACTERES DE PUNTUACIÓN / OPERADORES = { ( ) { } [ ] ; , = += ++ -- <= * }
+   - CONSTANTES ENTERAS **OCTALES** = {0} ← ¡el `0` es octal! · DECIMALES = {10, 64…}
+   - LITERALES CADENA = {"%d \n"}
+   - Habría error léxico si apareciera un carácter que no forma ningún token.
+2. **Sintáctico** = estructura, secuencia de tokens:
+   - Falta la **llave de cierre** de la función. Con un AFP, en la cima de la pila queda esperando `}`.
+   - `char a[1] = 64;` → el inicializador de un arreglo va **entre llaves**. La cátedra lo cuenta como restricción **sintáctica**.
+   - `;;` o `;}` **no** son error: el `;` extra es una **sentencia de expresión vacía**.
+   - Si no hay errores, se justifica listando las estructuras: definición de función, declaración, `while`, sentencia de expresión, `return`…
+3. **Semántico** = contexto, tabla de símbolos:
+   - Variable **no declarada** (`i` usada sin declarar).
+   - Variable usada **fuera de su ámbito** (`x` declarada dentro del `while` y usada afuera).
+   - Función **no declarada** (`printf` sin `#include <stdio.h>`).
+   - **No** son errores, como mucho **warnings**: variable sin inicializar, o `return 3;` en una función `void`.
+
+### b) Declaraciones — leer la sentencia operador por operador
+
+| Ves | Declarás |
+|---|---|
+| `M.campo` | `M` es una variable **struct** con `campo` |
+| `M.a.b` | struct anidado: `M` tiene un campo `a`, que es struct con `b` |
+| `R[3]` | arreglo de **al menos 4** elementos: `int R[4];` |
+| `R.contador[3]` | struct con un campo arreglo: `int contador[4];` |
+| `*S` | `S` es **puntero**: `int *S;` |
+| `(*S).campo` o `S->campo` | `S` es **puntero a struct** |
+
+Usá tipos compatibles con la operación (todo `int` si hay `+`).
+
+**Modelo de respuesta** (M1: `M.acumulador = R.contador[3] + *S;`):
+
+```c
+typedef struct { int acumulador; int contador[4]; } est;
+est M, R;
+int *S;
+```
+
+---
+
+## Ej. 4 · Algoritmos (2,5 p)
+
+**Thompson — contar estados:**
+
+| Pieza | Estados que agrega |
+|---|---|
+| un símbolo (o la ER nula) | **2** |
+| unión `+` | **+2** (nuevo inicial y nuevo final) |
+| clausura de Kleene `*` | **+2** |
+| concatenación | **0** (solo une con ε) |
+
+- ⇒ **siempre una cantidad par** de estados. «Puede ser impar» → F.
+- `(X)*` → `((X)*)*` agrega **solo 2**, así que **no** duplica.
+  - `(ab)*` = 6 estados → `((ab)*)*` = 8.
+  - `(a+b)*` = 8 estados → `((a+b)*)*` = 10.
+- AFD mínimo «por lógica»:
+  - `(a+b)*` es el lenguaje universal → **1 estado** con bucle.
+  - `(ab)*` → **2 estados**.
+
+**Clausura-ε y hacia:**
+- «La clausura del estado inicial tiene siempre 3 estados» → **F**. Con la ER `a`, clausura-ε(q0) = {q0}.
+- «Las clausuras de dos estados distintos son siempre disjuntas» → **F**. Si q7 →ε q8, entonces q8 está en las dos.
+- «El hacia del estado inicial puede ser vacío para todo símbolo» → **V**. Pasa en `a+b` y en `a*`: del inicial solo salen ε.
+
+**Algoritmo de clases (minimización):**
+1. Tabla de transiciones.
+2. Separar finales y no finales.
+3. **Equivalencia inmediata:** filas idénticas → queda uno.
+4. **Equivalencia por clases:** dos estados son equivalentes si con cada símbolo van a la **misma clase**; si no, se separan. Se repite hasta que no cambie nada.
+
+Frases típicas:
+- «Puede eliminar el estado de rechazo» → **F**: es único, así que no es equivalente a ninguno. Solo se podría si hubiera más de un estado de rechazo.
+- «Elimina los inalcanzables» → **F**: solo los elimina si son equivalentes a otro estado.
+
+---
+
+*Generado el 2026-10-25 a partir de las resoluciones de la cátedra de los Modelos 1, 2 y 3
+(`examenes/modelos-segundo-parcial_catedra.pdf`) y de `estrategia.md` §6.*
+
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/markdown-it@14.1.0/dist/markdown-it.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/markdown-it-texmath@1.0.0/texmath.js"></script>
+<script>
+  const source = document.getElementById("md-source").textContent;
+  const md = window.markdownit({ html: true, linkify: true })
+    .use(window.texmath, {
+      engine: window.katex,
+      delimiters: "dollars",
+      katexOptions: { throwOnError: false },
+    });
+  document.getElementById("content").innerHTML = md.render(source);
+</script>
+</body>
+</html>
