@@ -115,12 +115,16 @@ antes y después; tiene que dar lo mismo. Ejemplo: `X → Xa | Xb | a` = `a(a|b)
 
 ### a) Errores léxicos, sintácticos y semánticos — el formato que usa la cátedra
 
-1. **Léxico.** Casi siempre **no hay**. Se justifica **listando las categorías léxicas**:
+1. **Léxico.** En los **4 modelos nunca hubo** un error léxico; en el formato actual se pregunta
+   el «diagnóstico léxico» con opciones que hacen pasar errores sintácticos por léxicos (una
+   `)` que falta **no** es léxica). Se justifica **listando las categorías léxicas**:
    - IDENTIFICADORES = {…} · PALABRAS RESERVADAS = {int, while, return…}
    - CARACTERES DE PUNTUACIÓN / OPERADORES = { ( ) { } [ ] ; , = += ++ -- <= * }
    - CONSTANTES ENTERAS **OCTALES** = {0} ← ¡el `0` es octal! · DECIMALES = {10, 64…}
    - LITERALES CADENA = {"%d \n"}
-   - Habría error léxico si apareciera un carácter que no forma ningún token.
+   - Habría error léxico solo si un lexema no encaja en ninguna categoría léxica (p. ej. un
+     carácter como `@` o un literal cadena sin la comilla de cierre). _Ejemplos generales, no
+     salen de los modelos._
 2. **Sintáctico** = estructura, secuencia de tokens:
    - Falta la **llave de cierre** de la función. Con un AFP, en la cima de la pila queda esperando `}`.
    - `char a[1] = 64;` → el inicializador de un arreglo va **entre llaves**. La cátedra lo cuenta como restricción **sintáctica**.
