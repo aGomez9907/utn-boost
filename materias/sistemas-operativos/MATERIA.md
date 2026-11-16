@@ -33,7 +33,17 @@
     o deducir el algoritmo de un GANTT dado) + **sincronización con semáforos** (casi siempre
     un productor/consumidor «de la vida real» o una secuencia de impresión) + **deadlock**
     (banquero / detección con matrices / pseudocódigo que se traba).
-- **Segundo parcial:** _(completar cuando se indexen los exámenes de `segundo-parcial/examenes/`)_
+- **Segundo parcial** (41 exámenes 2017–2026 indexados en `segundo-parcial/examenes/INDICE.md`):
+  - **2017 → 1C2025:** 5 preguntas de teoría (1 o 2 son V/F) + 3 ejercicios. Aprobación: 3
+    preguntas + 1,5 ejercicios.
+  - **2C2025:** 7–8 single choice + 3 a desarrollar + 5 ejercicios.
+  - **1C2026 (vigente):** teoría parte 1 sin justificar (2 preguntas de 4 ítems) y parte 2 con
+    3 a desarrollar; práctica parte 1 sin justificar (1–2 ejercicios de 4 ítems) y parte 2 con
+    3 a desarrollar. Aprobación: **3 puntos teóricos + 3 prácticos**.
+  - Práctica típica: 1 de **EXT2** (tamaños máximos + accesos a bloques), 1 de **FAT** (cadena,
+    tamaño de la tabla), 1 de **memoria virtual** (traza con Clock modificado / LRU o deducir
+    el algoritmo) y 1 de **segmentación / segmentación paginada** (traducir direcciones). Muchos
+    ejercicios integran memoria y FS. Planificación de disco, RAID y E/S (2017–2019) ya no entran.
 - **Final:** _(completar)_
 
 ## Temario por evaluación
@@ -57,8 +67,10 @@ Según el calendario público de la cátedra (clases 2026-08-12 → 2026-11-28):
 - **Exámenes reales:** 1P — **39 PDFs** (2017-05-13 → 2026-07-04, teoría + práctica) en
   `primer-parcial/examenes/` con sus resoluciones de cátedra en `primer-parcial/examenes/resueltos/`,
   indexados en `primer-parcial/examenes/INDICE.md` (la teoría 2023–2025 también está en el Notion
-  <https://s4n7i29.notion.site/Primer-Parcial-e88b16453e25830a8ed2819db776305a>). 2P — 41 PDFs +
-  resoluciones en `segundo-parcial/examenes/`, **sin indexar todavía**.
+  <https://s4n7i29.notion.site/Primer-Parcial-e88b16453e25830a8ed2819db776305a>). 2P — **41 PDFs**
+  (2017-07-01 → 2026-07-14) en `segundo-parcial/examenes/` con sus resoluciones en `resueltos/`,
+  indexados en `segundo-parcial/examenes/INDICE.md`. Teoría de memoria y FS: no está en
+  `fuentes/`; hay diapositivas en el aula general (carpeta «Profesora Ponzo»).
 
 ## Leyenda de tags (para `examenes/INDICE.md`)
 
@@ -84,6 +96,25 @@ Según el calendario público de la cátedra (clases 2026-08-12 → 2026-11-28):
 
 **Fuera de temario actual:** `#Filesystem` (sólo 2017)
 
+### Tags del segundo parcial
+
+**Memoria real:** `#Particiones` `#BuddySystem` `#Segmentacion` `#Paginacion`
+`#SegmentacionPaginada` `#Fragmentacion` `#Compactacion` `#AlgoritmosUbicacion`
+`#DireccionesLogicas` `#TraduccionDirecciones` `#PaginacionJerarquica` `#TablaInvertida` `#TLB`
+`#CompartirMemoria` `#TamaniosMemoria`
+
+**Memoria virtual:** `#MemoriaVirtual` `#PageFault` `#Thrashing` `#AsignacionSustitucion`
+`#AlgoritmosReemplazo` `#ClockModificado` `#Clock` `#LRU` `#FIFO` `#DeducirAlgoritmo`
+`#Localidad` `#BitsTablaPaginas`
+
+**File systems:** `#FAT` `#EXT2` `#AccesosBloques` `#TamaniosFS` `#TablaFAT`
+`#AsignacionBloques` `#Links` `#Permisos` `#ArchivosAbiertos` `#Locks` `#ArchivosMapeados`
+`#EspacioLibre` `#FCB` `#Directorios` `#DisenoInodo` `#MigracionFS` `#Swap`
+
+**Fuera de temario actual (2P):** `#PlanificacionDisco` `#RAID` `#EntradaSalida` `#Deadlock`
+
+**Transversales extra:** `#Integrador` (mezcla memoria y FS)
+
 **Transversales (forma de la consigna):** `#VoF` `#MultipleChoice` `#RespuestaCorta`
 `#Diseno` (proponer algoritmo/arquitectura) `#Pseudocodigo` `#CuadroComparativo`
 
@@ -92,7 +123,7 @@ Según el calendario público de la cátedra (clases 2026-08-12 → 2026-11-28):
 | Evaluación | Apuntes | INDICE | Estrategia | Poda | Plan | Registro | Flashcards | Machete | Simulacros |
 |---|---|---|---|---|---|---|---|---|---|
 | **Primer parcial (2026-10-03)** | — | ✅ 39 exámenes (2017–2026) | ✅ (2026-09-30) | — | — | ✅ (vacío) | — | — | — |
-| Segundo parcial | — | pendiente (41 PDFs sin indexar) | — | — | — | ✅ (vacío) | — | — | — |
+| **Segundo parcial (2026-11-21)** | — | ✅ 41 exámenes (2017–2026) | ✅ (2026-11-16) | — | ✅ (2026-11-16) | ✅ (vacío) | — | — | — |
 | Final | — | pendiente | — | — | — | ✅ (vacío) | — | — | — |
 
 ## Trabajo práctico 2C2026 (EntrenadOS)
