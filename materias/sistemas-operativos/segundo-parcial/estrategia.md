@@ -5,8 +5,8 @@
 > **Punto de partida declarado:** 1P aprobado con 7; para el 2P no hay práctica registrada.
 > **Fuentes analizadas:** `examenes/INDICE.md` — **41 parciales con resolución** (2017 → 2026);
 > las frecuencias se calculan sobre los **28 exámenes de 2022 en adelante**, que es el temario
-> vigente. Apuntes `apuntes/md/`: **ninguno**. En `fuentes/` solo está la teoría de las
-> unidades 1 a 6 (1P): **falta la teoría de memoria y file systems**.
+> vigente. Apuntes `apuntes/md/`: **ninguno**. Teoría de memoria y FS de la cátedra en `fuentes/`
+> (unidades 7–9 y cuadros comparativos, agregados el 2026-11-18).
 
 ---
 
@@ -91,7 +91,7 @@ enunciado). No es un tema nuevo: son dos recetas encadenadas.
 
 | Brecha | Impacto | Qué hacer |
 |---|---|---|
-| **No hay teoría de memoria ni de FS en el repo** | no se pueden generar apuntes ni flashcards desde la fuente | Estudiar la teoría con las **resoluciones de la cátedra** (`examenes/resueltos/`) y con las diapositivas del aula general (carpeta «Profesora Ponzo»: Memoria Principal, Memoria Virtual, File System, EXT2 y FAT). Si tenés los PDFs de las unidades 7 a 9 de tu curso, pasámelos. |
+| ~~No hay teoría de memoria ni de FS en el repo~~ **resuelto el 2026-11-18** | — | La teoría de la cátedra (unidades 7, 8, 9 y 9.2 + 5 cuadros comparativos) está en `fuentes/`. Para el checklist §6, estudiar con los **cuadros comparativos** (1 página cada uno) y las unidades. |
 | **Ningún ejercicio practicado** | las 4 recetas valen los 3 puntos prácticos | Una receta por día, con ejercicios de 2025–2026 primero. |
 | **Poco tiempo (≈ 10 h)** | no entra todo | Se saltea: integradores largos con archivos mapeados, locks, diseño de inodos, tabla invertida. |
 

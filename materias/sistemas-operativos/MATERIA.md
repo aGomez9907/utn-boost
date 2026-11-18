@@ -64,13 +64,22 @@ Según el calendario público de la cátedra (clases 2026-08-12 → 2026-11-28):
   tratamiento de deadlock). Calendario público de la cátedra
   (<https://calendar.google.com/calendar/embed?src=b7418500d5b3cd7ac4cdbc0bfef484ac9de73c6c2d4e6086e7e1ef1b3a41d6db%40group.calendar.google.com>);
   _(completar: PDFs de cátedra, libros, fotos en `fuentes/`)_.
+- **Teoría del 2P** (Drive público de la cátedra,
+  <https://drive.google.com/drive/folders/1gEY_yd0vze0LN7uEFe2njS74hfBPlgbW>, carpeta
+  «Resúmenes», bajado el 2026-11-18): `unidad-7-memoria.pdf`, `unidad-7-2-buddy-system.pdf`,
+  `unidad-8-memoria-virtual.pdf`, `unidad-9-file-system.pdf`, `unidad-9-2-implementaciones-fs.pdf`
+  y los cuadros `cuadro-memoria`, `cuadro-algoritmos-de-sustitucion`, `cuadro-asignacion-de-bloques`,
+  `cuadro-fat-ext`, `cuadro-softlinks-hardlinks`. Práctica de la cátedra: `ejercicios-fs-parcial.pdf`
+  (resueltos de FS), `practica-avanzada-2do-parcial.pdf`, `practica-avanzada-memoria.pdf` y
+  `preguntas-generales-2do-parcial.pdf` (dudas de alumnos). En el Drive también están las
+  diapositivas (.pptx) de las clases 8 a 13 y planillas de práctica de FS.
 - **Exámenes reales:** 1P — **39 PDFs** (2017-05-13 → 2026-07-04, teoría + práctica) en
   `primer-parcial/examenes/` con sus resoluciones de cátedra en `primer-parcial/examenes/resueltos/`,
   indexados en `primer-parcial/examenes/INDICE.md` (la teoría 2023–2025 también está en el Notion
   <https://s4n7i29.notion.site/Primer-Parcial-e88b16453e25830a8ed2819db776305a>). 2P — **41 PDFs**
   (2017-07-01 → 2026-07-14) en `segundo-parcial/examenes/` con sus resoluciones en `resueltos/`,
-  indexados en `segundo-parcial/examenes/INDICE.md`. Teoría de memoria y FS: no está en
-  `fuentes/`; hay diapositivas en el aula general (carpeta «Profesora Ponzo»).
+  indexados en `segundo-parcial/examenes/INDICE.md`. Teoría de memoria y FS en `fuentes/`
+  (ver abajo).
 
 ## Leyenda de tags (para `examenes/INDICE.md`)
 
