@@ -1,7 +1,7 @@
 # Sintaxis y Semántica de los Lenguajes (SSL)
 
 - **Slug:** `sintaxis-y-semantica-de-los-lenguajes`
-- **Estado:** cursando
+- **Estado:** aprobada (promocionada)
 - **Año/cuatrimestre:** 2026 · anual (curso de los lunes: K2001 / K2101 / K2051 / K2151; TM 8:30–11:30, TN 19:00–22:00)
 - **Carrera/facultad:** Ingeniería en Sistemas de Información · UTN.BA (plan K23, nivel 2)
 
@@ -10,12 +10,12 @@
 | Evaluación | Carpeta | Fecha | Estado |
 |---|---|---|---|
 | Primer parcial | — | 2026-07-06 | rendido · **aprobado con 9** |
-| Segundo parcial | `segundo-parcial/` | **2026-10-26** | **próximo** |
-| Entrega + exposición del TP integrador | — | 2026-11-02 | pendiente |
-| Recuperatorio del 2º parcial | `segundo-parcial/` | 2026-11-16 | pendiente (solo si hace falta) |
-| Complementos de ambos parciales | `segundo-parcial/` | 2026-11-16 | pendiente (según la página de fechas de la cátedra, 2026-10-20) |
-| 2º recuperatorio (de ambos parciales) | `segundo-parcial/` | 2026-11-30 (opción 2: febrero, _(a definir)_) — figura en el Excel del cronograma; no aparece en la página de fechas consultada el 2026-10-20 | pendiente (solo si hace falta) |
-| Final | `final/` | _(a definir)_ | pendiente |
+| Segundo parcial | `segundo-parcial/` | 2026-10-26 | rendido · aprobado |
+| Entrega + exposición del TP integrador | — | 2026-11-02 | rendido |
+| Recuperatorio del 2º parcial | `segundo-parcial/` | 2026-11-16 | no hizo falta |
+| Complementos de ambos parciales | `segundo-parcial/` | 2026-11-16 | no hizo falta |
+| 2º recuperatorio (de ambos parciales) | `segundo-parcial/` | 2026-11-30 (opción 2: febrero, _(a definir)_) — figura en el Excel del cronograma; no aparece en la página de fechas consultada el 2026-10-20 | no hizo falta |
+| Final | — | — | no hace falta (promocionada) |
 
 > Conviven varias materias `cursando` (SSL y Sistemas Operativos): las skills van a
 > preguntar cuál usar cuando no se dé la ruta explícita. El 1P ya está aprobado, por eso
