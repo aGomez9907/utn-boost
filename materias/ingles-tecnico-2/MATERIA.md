@@ -1,7 +1,7 @@
 # Inglés Técnico II (IT2)
 
 - **Slug:** `ingles-tecnico-2`
-- **Estado:** cursando
+- **Estado:** aprobada (promocionada, 2026-11-26)
 - **Año/cuatrimestre:** 2026 · 2do cuatrimestre · curso **Z3572**, jueves 19:00–22:15 (modelo híbrido: Zoom, presencial en Campus y clases asincrónicas). Profesora Elisa Güelpa.
 - **Carrera/facultad:** Ingeniería en Sistemas de Información · UTN.BA (plan K23, nivel 2)
 
@@ -9,11 +9,11 @@
 
 | Evaluación | Carpeta | Fecha | Estado |
 |---|---|---|---|
-| Primer parcial | — | 2026-09-24 | **no rendido** → se recupera el 2026-11-19 |
-| Segundo parcial | `segundo-parcial/` | **2026-11-12** (presencial) | **próximo** |
-| 1er recuperatorio / prueba complementaria (recupera el 1P) | `segundo-parcial/` | 2026-11-19 (presencial) | pendiente |
-| 2º recuperatorio | `segundo-parcial/` | 2026-11-26 (presencial) o a convenir | pendiente (solo si hace falta) |
-| Final | `final/` | _(a definir)_ | pendiente (solo si no promociona) |
+| Primer parcial | — | 2026-09-24 | no rendido → recuperado |
+| Segundo parcial | `segundo-parcial/` | 2026-11-12 (presencial) | rendido · aprobado |
+| 1er recuperatorio / prueba complementaria (recupera el 1P) | `segundo-parcial/` | 2026-11-19 (presencial) | rendido |
+| 2º recuperatorio | `segundo-parcial/` | 2026-11-26 (presencial) | rendido · **promocionada** |
+| Final | `final/` | — | no hace falta (promocionada) |
 
 > Los dos parciales y los recuperatorios tienen el mismo formato y temario, así que se
 > preparan todos en `segundo-parcial/`. Conviven varias materias `cursando` (SO, SSL, IT2):
