@@ -15,7 +15,7 @@
 | Recuperatorio 2do parcial | `segundo-parcial/` | 2026-07-17 | rendido |
 | Recuperatorio 2do parcial (2ª instancia) | `segundo-parcial/` | 2026-07-31 | rendido |
 | Final (1er intento) | `final/` | 2026-09-29 | **desaprobado** |
-| Final (2do intento) | `final/` | **mesa de diciembre 2026** (2026-12-01 → 2026-12-22, 3 llamados; llamado _(a definir)_) | **próximo** |
+| Final (2do intento) | `final/` | **2026-12-16** (mesa de diciembre; se descartó el llamado del 2026-12-09 por caer al volver de viaje, 4–8/12) | **próximo** |
 
 > Los recuperatorios se preparan en la **carpeta de su parcial** (mismo temario, mismos
 > apuntes y mismo dataset de exámenes). El próximo (2026-07-31) es **solo del segundo
