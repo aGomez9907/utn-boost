@@ -83,10 +83,12 @@ Invocación: `/carrera [subcomando] [texto libre]`
 
 5. **Ofrecer el tablero cuando toque.** Si el usuario quiere decidir/mover cosas
    ("¿y si rindo X en diciembre?", "quiero acomodar el plan"), en vez de
-   iterar JSONs a mano: mandale `carrera/exports/tablero.html` (SendUserFile,
-   display render) y explicá el circuito en una línea — arrastrar → Exportar →
-   guardar como `carrera/datos/plan-manual.json` → `/carrera`. El tablero ya
-   trae la sugerencia del motor puesta.
+   iterar JSONs a mano: pasale el link a `carrera/exports/tablero.html` y el
+   comando `open carrera/exports/tablero.html` (hay que abrirlo en el navegador:
+   la vista previa de la app no ejecuta el JS del tablero) y explicá el circuito
+   en una línea — arrastrar → Exportar → guardar como
+   `carrera/datos/plan-manual.json` → `/carrera`. El tablero abre con el plan
+   vigente: una columna por cuatrimestre, cursada arriba y mesas de final abajo.
 
 6. **Tender el puente con las materias.** Si un final planificado tiene `slug`
    (carpeta en `materias/`), recordar el circuito: `/estrategia` → `/plan` en esa
@@ -116,3 +118,12 @@ Invocación: `/carrera [subcomando] [texto libre]`
   tocó código en `tools/planificador/`.
 - La CLI acepta `--hoy AAAA-MM-DD` para simular desde otra fecha y `--datos
   <carpeta>` para probar con otros datos sin tocar los reales.
+- **Vista de finales:** con `vista.finales_de_materias_sin_cursar: false` en
+  `config.json`, `plan-carrera.md`, `plan-carrera.html` y el tablero muestran
+  solo los finales que el usuario adeuda (materias regularizadas o en curso).
+  Los de materias sin cursar siguen en el cálculo (y en `plan-carrera.json` y en
+  `cli proyeccion`, que siempre salen completos): al resumir, no los listes si
+  la vista los oculta, pero aclará que la fecha de graduación los cuenta.
+- `promocionable: true` en `estado.json` es solo el dato de que la cátedra
+  ofrece promoción. Para que el plan saque un final hace falta
+  `asumirPromocion` (o ✨ en el tablero), y eso lo decide el usuario.

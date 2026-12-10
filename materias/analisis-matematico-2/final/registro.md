@@ -15,6 +15,7 @@
 | #Stokes | (parte de las 5) | 🟡 | → |
 | #EDOSegundoOrden | 3× | 🟡 | → |
 | Teóricos T-A…T-D | 0× | — | — |
+| **Final real 2026-09-29** | 1× (rendido) | ❌ desaprobado | — |
 
 **Errores recurrentes detectados:** _(sin detalle: las sesiones del 20 al 22 se informaron sólo con cantidades)_
 
@@ -26,10 +27,11 @@
 
 ## 2026-09-29 — FINAL rendido: desaprobado (1er intento)
 
-- **Material:** mesa del 2026-09-29.
+- **Material:** el final real del 2026-09-29 (indexado el 2026-12-07 en `examenes/INDICE.md`). Lo que tomaron: **T1** definir derivada direccional + relación con el gradiente, y calcularla por definición en `x³/(x²+y²)`; **T2** dos V/F (plano tangente paralelo al `xy`; campo conservativo en `R² − {(0,0)}`); **P1** composición + plano tangente dado → dirección de derivada direccional máxima; **P2** masa entre paraboloide y cono (1er cuadrante en `x,y`); **P3** flujo por la semiesfera abierta `z = √(4 − x² − y²)` (Gauss con tapa); **P4** Green sobre una región cuyo borde es la solución de una EDO de 2º orden.
+- **Temas:** #DerivadaDireccional #Gradiente #PlanoTangente #Conservativo #ReglaCadena #MasaCuerpo #Flujo #Divergencia #Circulacion #Green #EDOSegundoOrden
 - **Resultado:** ❌ desaprobado. Intentos de final usados: **1 de 4** (cargado en `carrera/datos/estado.json`).
 - **Errores puntuales:** _(sin detalle todavía: anotar qué ítems se eligieron y qué falló, es el mejor insumo para el próximo plan)_.
-- **Nota:** próximo intento en la **mesa de diciembre 2026** (2026-12-01 → 2026-12-22). El plan de días se recalcula cuando se confirme el llamado.
+- **Nota:** próximo intento: **2026-12-16**.
 
 ## 2026-09-20 a 2026-09-22 — Circulación, un flujo más y EDO (informado el 2026-09-23)
 

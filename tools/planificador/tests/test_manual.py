@@ -11,7 +11,9 @@ from .. import correr
 from ..finales import planificar
 from ..modelo import PlanManual, parsear_materias, parsear_plan_manual
 from ..proyeccion import proyectar
+from ..salidas import a_json, a_markdown, finales_ocultos
 from ..tablero import a_tablero_html, construir_payload
+from ..visual import a_html
 from .base import FIXTURES, CasoConDatos
 
 
@@ -202,7 +204,7 @@ class TestTablero(CasoConDatos):
         cls.payload = construir_payload(cls.resultado)
 
     def test_payload_completo(self):
-        claves = {"meta", "config", "materias", "correlativas", "cuatrimestres", "mesas", "parciales", "sugerencia", "pins"}
+        claves = {"meta", "config", "materias", "correlativas", "cuatrimestres", "mesas", "parciales", "plan", "sugerencia", "pins"}
         self.assertTrue(claves.issubset(self.payload))
         self.assertEqual(len(self.payload["materias"]), 41)
 
@@ -229,6 +231,120 @@ class TestTablero(CasoConDatos):
     def test_payload_es_json_serializable(self):
         texto = json.dumps(self.payload, ensure_ascii=False)
         self.assertIn("sep-2026", texto)
+
+    def test_cada_mesa_cuelga_de_una_columna(self):
+        """El tablero dibuja una columna por cuatrimestre: cada mesa va en la del
+        último cuatrimestre que ya arrancó (feb/mar cuelga del 2C anterior)."""
+        columnas = {c["clave"] for c in self.payload["cuatrimestres"]}
+        por_clave = {m["clave"]: m for m in self.payload["mesas"]}
+        for mesa in por_clave.values():
+            self.assertIn(mesa["cuatrimestre"], columnas)
+        for clave in ("sep-2026", "oct-2026", "dic-2026", "feb-mar-2027"):
+            self.assertEqual(por_clave[clave]["cuatrimestre"], "2C-2026")
+        for clave in ("abril-2027", "mayo-2027", "jul-1-2027", "jul-2-2027"):
+            self.assertEqual(por_clave[clave]["cuatrimestre"], "1C-2027")
+        self.assertEqual(por_clave["sep-2027"]["cuatrimestre"], "2C-2027")
+
+    def test_la_columna_actual_es_la_primera(self):
+        primera, *resto = self.payload["cuatrimestres"]
+        self.assertEqual(primera["clave"], "2C-2026")
+        self.assertTrue(primera["actual"])
+        self.assertTrue(primera["enCurso"])
+        self.assertFalse(primera["cerrada"])
+        self.assertFalse(any(c["actual"] for c in resto))
+
+    def test_horizonte_un_anio_despues_de_la_graduacion(self):
+        """Antes ofrecía 4 años fijos: columnas y mesas vacías hasta 2030."""
+        graduacion = self.resultado.proyeccion.graduacion
+        self.assertIsNotNone(graduacion)
+        self.assertEqual(self.payload["cuatrimestres"][-1]["clave"], f"2C-{graduacion.year + 1}")
+        self.assertTrue(all(m["desde"][:4] <= str(graduacion.year + 1) for m in self.payload["mesas"]))
+
+    def test_abre_con_el_plan_oficial_no_con_la_sugerencia(self):
+        """Con pins, el tablero arranca con lo mismo que dice plan-carrera.md."""
+        datos = con_plan_manual(self.datos, finales={"SySL": "feb-mar-2027"}, cursadas={"Sim": "2C-2027"})
+        resultado = correr(datos)
+        payload = construir_payload(resultado)
+        self.assertEqual(payload["plan"]["finales"]["SySL"], "feb-mar-2027")
+        self.assertEqual(payload["plan"]["cursadas"]["Sim"], "2C-2027")
+        oficiales = {}
+        for final in resultado.proyeccion.finales:
+            oficiales.setdefault(final.codigo, final.fecha.isoformat())
+        self.assertEqual(payload["plan"]["fechas"], oficiales)
+        self.assertEqual(set(payload["sugerencia"]), {"cursadas", "finales", "fechas"})
+
+    def test_plantilla_en_columnas(self):
+        html = a_tablero_html(self.resultado)
+        self.assertIn('id="tablero"', html)
+        self.assertIn("m.cuatrimestre === q.clave", html)
+
+
+class TestVistaSoloFinalesAdeudados(CasoConDatos):
+    """vista.finales_de_materias_sin_cursar=false: las vistas dejan de dibujar los
+    finales de materias todavía sin cursar. Es presentación: el cálculo no cambia."""
+
+    @classmethod
+    def setUpClass(cls):
+        super().setUpClass()
+        cls.completo = correr(cls.datos)
+        config = cls.datos.config.con(vista={"finales_de_materias_sin_cursar": False})
+        cls.filtrado = correr(cls.datos.con_config(config))
+
+    def test_por_defecto_se_muestran_todos(self):
+        self.assertTrue(self.datos.config.mostrar_finales_sin_cursar)
+        self.assertEqual(finales_ocultos(self.datos, self.completo.proyeccion), 0)
+
+    def test_el_calculo_no_cambia(self):
+        self.assertEqual(self.filtrado.proyeccion.graduacion, self.completo.proyeccion.graduacion)
+        self.assertEqual(
+            json.dumps(self.filtrado.proyeccion.a_dict(), sort_keys=True),
+            json.dumps(self.completo.proyeccion.a_dict(), sort_keys=True),
+        )
+
+    def test_cuenta_los_ocultos(self):
+        """Se ocultan exactamente los finales de las materias `bloqueada` (sin cursar)."""
+        sin_cursar = {m.codigo for m in self.datos.materias if m.estado == "bloqueada"}
+        esperados = [f for f in self.completo.proyeccion.finales if f.codigo in sin_cursar]
+        self.assertGreater(len(esperados), 0)
+        self.assertEqual(finales_ocultos(self.filtrado.datos, self.filtrado.proyeccion), len(esperados))
+
+    def test_markdown_lista_solo_los_adeudados(self):
+        md = a_markdown(self.filtrado)
+        tabla = md.split("## Proyección de cursada")[1].split("### Escenarios")[0]
+        # CD todavía no se cursó: su final no se lista. AM2 (regularizada) y AN (cursando), sí.
+        self.assertNotRegex(tabla, r"CD \(\d{4}-")
+        self.assertRegex(tabla, r"AM2 \(\d{4}-")
+        self.assertRegex(tabla, r"AN \(\d{4}-")
+        self.assertIn("finales de materias todavía sin cursar", tabla)
+        self.assertIn("CD", tabla)  # la cursada de CD sigue en la tabla
+
+    def test_markdown_completo_no_lleva_la_nota(self):
+        md = a_markdown(self.completo)
+        self.assertRegex(md, r"CD \(\d{4}-")
+        self.assertNotIn("finales de materias todavía sin cursar", md)
+
+    def test_json_sigue_completo(self):
+        periodos = a_json(self.filtrado)["proyeccion"]["periodos"]
+        self.assertIn("CD", {f["codigo"] for p in periodos for f in p["finales"]})
+
+    def test_html_no_dibuja_los_de_materias_sin_cursar(self):
+        html = a_html(self.filtrado)
+        self.assertNotIn("🎓 <b>CD</b>", html)
+        self.assertIn("🎓 <b>AM2</b>", html)
+        self.assertIn("🎓 <b>CD</b>", a_html(self.completo))
+
+    def test_tablero_recibe_la_preferencia(self):
+        payload = construir_payload(self.filtrado)
+        self.assertFalse(payload["config"]["mostrarFinalesSinCursar"])
+        self.assertTrue(construir_payload(self.completo)["config"]["mostrarFinalesSinCursar"])
+        # El tablero conserva todos los finales en su estado: solo deja de dibujarlos.
+        self.assertIn("CD", payload["plan"]["finales"])
+
+    def test_plantilla_sabe_ocultar(self):
+        html = a_tablero_html(self.filtrado)
+        self.assertIn('id="chkFuturos"', html)
+        self.assertIn("function acomodarOcultos()", html)
+        self.assertIn('"mostrarFinalesSinCursar": false', html)
 
 
 class TestDeterminismoConPins(CasoConDatos):

@@ -78,18 +78,19 @@ materias/
 | `/apunte` | Video de YouTube → apunte md (+html/pdf). |
 | `/apuntes-batch` | Muchos videos → un apunte por video, un subagente por video. |
 | `/apunte-doc` | PDF / diapositivas / capítulo de libro / fotos → apunte md. |
+| `/guia` | Guía "desde cero" de un tema: explicación paso a paso + ítems reales de parcial, desde las fuentes que la materia declara en la tabla "Fuentes del aula por tema" de `MATERIA.md`. |
 | `/indexar-examenes` | Exámenes nuevos (PDF/foto) → entradas en `examenes/INDICE.md` con tags. |
 | `/estrategia` | Genera/actualiza `estrategia.md` (frecuencias, brechas, banco, checklist). |
 | `/que-saltear` | Genera/actualiza `que-saltear.md` (poda 🗑️/📖/✅ por apunte). |
 | `/plan` | Recalcula `plan.md` según días restantes, avance y registro de errores. |
 | `/simulacro` | Genera un examen simulado nuevo respetando estructura y frecuencias. |
 | `/flashcards` | Genera `repaso/flashcards.md` + `flashcards-anki.tsv` desde el checklist teórico. |
-| `/machete` | Genera/itera `repaso/machete.md` (hoja final de fórmulas); `--pdf` exporta la versión cerrada a `exports/`. |
+| `/machete` | Genera/itera `repaso/machete.md` (recetas por ejercicio, tablas modelo, frases a escribir) + `exports/machete.html`; `--pdf` solo a pedido. |
 | `/registrar` | Anota una sesión de práctica/errores en `registro.md` y actualiza su tablero. |
 | `/carrera` | Planificador de carrera: finales por mesa, prioridades, cursada futura, graduación, objetivos, promociones e intentos. Regenera `carrera/plan-carrera.md` + exports (incluido el tablero arrastrable). |
 
 **Flujo típico de una evaluación nueva:** `/apuntes-batch` (o `/apunte-doc`) →
-`/indexar-examenes` → `/estrategia` → `/que-saltear` → `/plan` → estudiar +
+`/indexar-examenes` → `/guia` por tema (si se estudia desde cero) → `/estrategia` → `/que-saltear` → `/plan` → estudiar +
 `/registrar` → `/flashcards` para la teoría → `/machete` + `/simulacro` en los últimos
 días → `/plan` de nuevo cuando cambia el panorama.
 
@@ -132,6 +133,10 @@ el usuario no la da:
 - **Renders:** los `.md` son la verdad canónica. Todo html/pdf de los documentos de la
   evaluación (machete, flashcards…) va a `<eval>/exports/` (regenerable, no editar a
   mano); los apuntes usan sus subcarpetas `apuntes/html/` y `apuntes/pdf/`.
+- **HTML por defecto, PDF solo a pedido:** todo documento de estudio se exporta a HTML
+  (`md_to_html.py` sin `--pdf`) en la misma corrida que lo genera o lo retoca, y al usuario se
+  le pasa el link al `.html` (su visor de `.md` no renderiza LaTeX). El PDF se genera
+  únicamente cuando lo pide. El HTML sale siempre en **tema claro**.
 - **Fechas:** siempre absolutas (AAAA-MM-DD). Los documentos generados llevan al pie
   la fecha de generación y sus fuentes.
 - **Prioridades:** la escala compartida es 🔴 dominar / 🟠 alta / 🟡 media / ⚪ baja-
@@ -144,6 +149,17 @@ el usuario no la da:
   `contents`). Correr con `venv/bin/python`.
 - `md_to_html.py <ruta.md>` — export a HTML con KaTeX; `--pdf` genera PDF con Chrome
   headless (para iPad los `<details>` salen expandidos). `--out-dir` para elegir carpeta.
+  `--solo-enunciados` quita todos los `<details>` y agrega el sufijo `-enunciados`
+  (simulacro para rendir sin las correcciones a la vista).
+  En el PDF (A4) las fórmulas, tablas y figuras que no entran en el ancho se achican solas
+  (zoom medido con las fuentes de KaTeX ya cargadas), así que nunca salen cortadas.
+- `transcribe_local.py <video.mp4>` — transcribe un video/audio LOCAL (SharePoint, Zoom, mp4 descargado) con Whisper en la Mac (`mlx-whisper`, large-v3-turbo; ~30× tiempo real) y emite el mismo JSON que `dump_transcript.py`, con marcadores `[mm:ss|Ns]` sin links. `--out <ruta.json> --title … --prompt "vocabulario de la materia"`. Los mp4 no se versionan (`.gitignore`).
+- `ajuste_mc.py <datos.csv>` — ajuste por mínimos cuadrados con desarrollo paso a paso
+  (cambio de variables, tabla de sumatorias, sistema de ecuaciones normales, solución,
+  función aproximante, residuos y error cuadrático) para recta, parábola, cúbica,
+  exponencial, potencial, logarítmico, recíproco, hiperbólico y saturación. `--modelos`,
+  `--x0` (valor a estimar), `--out-dir`. Genera `reporte.md` (LaTeX), `resultados.json` y
+  gráficos PNG (matplotlib). Pensado para el TP de Análisis Numérico.
 - `fetch_transcripts.py` — descarga masiva de transcripciones desde IP residencial
   cuando YouTube bloquea (editar su lista `REMAINING`).
 - `extract_notes.py` — LEGACY: el pipeline original con Gemini. Ya no se usa (Claude
@@ -154,8 +170,38 @@ el usuario no la da:
   html/ics). CLI: `venv/bin/python -m tools.planificador.cli`.
   Tests: `venv/bin/python -m unittest discover -s tools/planificador/tests -t .`
   (fixtures congeladas en `tests/fixtures/`, no dependen de `carrera/datos/`).
+- **Verificar un HTML:** la vista previa de archivos locales no ejecuta KaTeX, así que el
+  render se comprueba con Chrome headless (`"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+  --headless --dump-dom --virtual-time-budget=8000 file://…`) y contando en el DOM los
+  `katex-error` (tiene que dar 0) y los `$` sueltos fuera de las fórmulas.
 - **Rate-limit de YouTube:** bajar transcripciones de a una, con pausa. Si aparece
   `IpBlocked`/`RequestBlocked` en IP de nube, usar `fetch_transcripts.py` en la Mac.
+
+## Material del aula virtual (MCP `utn`)
+
+El aula de la facultad se lee con el MCP `utn`; no hace falta que el usuario baje nada a mano.
+
+1. **Ver qué hay:** `aula_list_courses` → `aula_open` del curso (secciones, PDFs, links a
+   grabaciones y a OneNote).
+2. **Curar antes de bajar:** cada materia es distinta y no todos los PDF sirven. Proponer por
+   tema qué se usa y qué se descarta, esperar el visto bueno del usuario y dejarlo escrito en
+   la tabla **"Fuentes del aula por tema"** de `MATERIA.md`. Las skills leen esa tabla, nunca
+   "todo el aula".
+3. **Bajar** a `materias/<slug>/fuentes/clases/<tema>/`:
+   - PDF del aula: `aula_download_file` (uno) o `aula_study_pack` (varios unidos; separar con
+     pymupdf). `aula_read_file` para leer sin guardar.
+   - Links públicos de Drive: `curl`.
+   - Lo que pide sesión institucional (grabaciones en SharePoint/Stream, OneNote, Drive
+     privado): desde el Chrome del usuario, con la cuenta del dominio de la facultad. Si la
+     descarga está bloqueada, anotarlo en la tabla y cubrir el tema con el resto.
+4. **Videos:** `tools/transcribe_local.py <video.mp4> --out <eval>/apuntes/transcripts/NN-….json`
+   (los mp4 no se versionan). Del video sale sobre todo lo que el profesor **dice** (qué toma,
+   cómo corrige, errores típicos); las cuentas salen de los PDF y OneNote.
+5. **Generar:** `/guia` por tema (explicación + ítems reales de parcial) o `/apunte-doc` para un
+   documento suelto.
+
+Las herramientas del MCP que **escriben** en el aula (entregar tareas, postear en foros, enviar
+mensajes) no se usan salvo pedido explícito del usuario.
 
 ## Reglas para Claude en este repo
 
@@ -166,4 +212,27 @@ el usuario no la da:
    mano salvo pedido puntual; regenerar con la skill correspondiente.
 4. Ante un examen nuevo que el usuario traiga: primero `/indexar-examenes`, después
    regenerar estrategia/plan si cambia el patrón.
-5. Commitear con mensajes en español describiendo el material agregado.
+5. Commitear con mensajes en español describiendo el material agregado (ver "Git").
+
+## Git: se trabaja directo sobre `main`
+
+Regla acordada con Lucho el 2026-11-10, después de perder de vista el 2P de AG por
+tenerlo en otra rama mientras se trabajaba en la de AN.
+
+- **Todo va a `main`.** No crear una rama por materia, evaluación o TP: cada materia
+  vive en su carpeta y no se pisan, así que las ramas solo agregan cambios de rama,
+  trabajo "invisible" y commits duplicados. Si al arrancar la sesión el repo está en
+  otra rama, avisar a Lucho antes de commitear ahí.
+- **Mensaje con prefijo de materia y evaluación:** `AG 2P: …`, `AN TP mínimos
+  cuadrados: …`, `AM2 final: …`, `Carrera: …`. Con eso el historial se filtra por
+  materia (`git log --oneline -- materias/<slug>`), sin ramas.
+- **Commitear solo los archivos de la tarea** (`git add materias/<slug>/…` o rutas
+  puntuales, nunca `git add -A`/`git commit -a` a ciegas): puede haber otra sesión de
+  Claude trabajando en otra materia sobre el mismo checkout, y sus cambios sin
+  commitear no son tuyos.
+- **Pushear al terminar** cada tarea (`git push origin main`): GitHub es el backup y
+  así el repo está al día en cualquier compu.
+- **Excepciones (rama + merge a `main` al terminar):** cambios en herramientas
+  compartidas que pueden romper los exports o el plan de todas las materias
+  (`tools/md_to_html.py`, `tools/planificador/`, `plantillas/`, skills de `.claude/`),
+  o algo experimental que capaz se tira. Al terminar: mergear, pushear y borrar la rama.
