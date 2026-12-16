@@ -11,7 +11,8 @@
 |---|---|---|---|
 | Primer parcial | `primer-parcial/` | 2026-10-03 | rendido · **aprobado con 7** |
 | Segundo parcial | `segundo-parcial/` | 2026-11-21 | **no rendido** |
-| 1er recuperatorio del 2º parcial | `segundo-parcial/` | **2026-12-15** (mar 18:30, según el calendario de la cátedra; confirmar en el curso) | **próximo** |
+| 1er recuperatorio del 2º parcial | `segundo-parcial/` | 2026-12-15 | **desaprobado** |
+| 2º recuperatorio del 2º parcial | `segundo-parcial/` | **febrero 2027** _(fecha a definir)_ | **próximo** |
 | Final | `final/` | _(a definir)_ | pendiente |
 
 > Conviven varias materias `cursando` (SO y Sintaxis y Semántica de los Lenguajes): las
