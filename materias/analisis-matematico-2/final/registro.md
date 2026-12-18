@@ -16,6 +16,7 @@
 | #EDOSegundoOrden | 3× | 🟡 | → |
 | Teóricos T-A…T-D | 0× | — | — |
 | **Final real 2026-09-29** | 1× (rendido) | ❌ desaprobado | — |
+| **Final real 2026-12-16** | 1× (rendido) | ✅ **aprobado** | ↑ |
 
 **Errores recurrentes detectados:** _(sin detalle: las sesiones del 20 al 22 se informaron sólo con cantidades)_
 
@@ -24,6 +25,11 @@
 ---
 
 ## Sesiones
+
+## 2026-12-16 — FINAL rendido: aprobado (2º intento)
+
+- **Resultado:** ✅ aprobado. Materia cerrada.
+- **Nota:** calificación y enunciado sin informar.
 
 ## 2026-09-29 — FINAL rendido: desaprobado (1er intento)
 

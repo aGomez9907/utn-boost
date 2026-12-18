@@ -1,5 +1,5 @@
 {
-  "today": "2026-12-12",
+  "today": "2026-12-18",
   "finalExamWindows": [
     {
       "id": "oct",
@@ -14,9 +14,7 @@
       "from": "2026-12-01",
       "to": "2026-12-22",
       "calls": 3,
-      "candidateSubjects": [
-        "AM2"
-      ]
+      "candidateSubjects": []
     },
     {
       "id": "feb",
@@ -31,13 +29,8 @@
   "midterms": [
     {
       "code": "SSOO",
-      "name": "Sistemas Operativos (1P aprobado con 7; 2P no rendido → 1er recuperatorio del 2P)",
-      "exams": [
-        {
-          "n": 2,
-          "date": "2026-12-15"
-        }
-      ]
+      "name": "Sistemas Operativos (1P aprobado con 7; 2P: 1er recuperatorio desaprobado → 2º recuperatorio en febrero 2027, fecha a definir)",
+      "exams": []
     }
   ]
 }

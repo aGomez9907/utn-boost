@@ -4,75 +4,67 @@ PRODID:-//utn-boost//planificador-carrera//ES
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Plan de carrera (utn-boost)
 BEGIN:VEVENT
-UID:utn-boost-am2-2026-12-22-final
-DTSTAMP:20261212T000000Z
+UID:utn-boost-sypn-2026-12-22-final
+DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-SUMMARY:🎓 Final AM2 — Análisis Matemático II
-DESCRIPTION:Ventana dic 2026. Score 82.3. 82.3/100 = urgencia 25 + impacto 28 + proximidad 24.3 + esfuerzo 5
+SUMMARY:🎓 Final SyPN — Sistemas y Procesos de Negocio
+DESCRIPTION:Ventana dic 2026. Score 69. 69/100 = urgencia 12.5 + impacto 28 + proximidad 24.7 + esfuerzo 3.8
 END:VEVENT
 BEGIN:VEVENT
-UID:utn-boost-am2-2026-12-22-prep
-DTSTAMP:20261212T000000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:📚 Arrancar AM2 (final el 2026-12-22)
-DESCRIPTION:40 h estimadas en ~24 días (default por nivel 2 (config.json)).
+UID:utn-boost-sypn-2026-12-22-prep
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:📚 Arrancar SyPN (final el 2026-12-22)
+DESCRIPTION:45 h estimadas en ~27 días (default por nivel 1 (config.json)).
 END:VEVENT
 BEGIN:VEVENT
 UID:utn-boost-f2-2027-02-10-final
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:🎓 Final F2 — Física II
-DESCRIPTION:Ventana feb 2027. Score 56.1. 56.1/100 = urgencia 25 + impacto 5.2 + proximidad 20.9 + esfuerzo 5
+DESCRIPTION:Ventana feb 2027. Score 56.5. 56.5/100 = urgencia 25 + impacto 5.2 + proximidad 21.3 + esfuerzo 5
 END:VEVENT
 BEGIN:VEVENT
 UID:utn-boost-f2-2027-02-10-prep
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:📚 Arrancar F2 (final el 2027-02-10)
 DESCRIPTION:40 h estimadas en ~24 días (default por nivel 2 (config.json)).
 END:VEVENT
 BEGIN:VEVENT
-UID:utn-boost-sypn-2027-02-22-final
-DTSTAMP:20261212T000000Z
+UID:utn-boost-pdp-2027-02-22-final
+DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270223
-SUMMARY:🎓 Final SyPN — Sistemas y Procesos de Negocio
-DESCRIPTION:Ventana feb 2027. Score 64.4. 64.4/100 = urgencia 12.5 + impacto 28 + proximidad 20.1 + esfuerzo 3.8
-END:VEVENT
-BEGIN:VEVENT
-UID:utn-boost-sypn-2027-02-22-prep
-DTSTAMP:20261212T000000Z
-DTSTART;VALUE=DATE:20270126
-DTEND;VALUE=DATE:20270127
-SUMMARY:📚 Arrancar SyPN (final el 2027-02-22)
-DESCRIPTION:45 h estimadas en ~27 días (default por nivel 1 (config.json)).
-END:VEVENT
-BEGIN:VEVENT
-UID:utn-boost-pdp-2027-03-06-final
-DTSTAMP:20261212T000000Z
-DTSTART;VALUE=DATE:20270306
-DTEND;VALUE=DATE:20270307
 SUMMARY:🎓 Final PdP — Paradigmas de Programación
-DESCRIPTION:Ventana feb 2027. Score 54.6. 54.6/100 = urgencia 4.2 + impacto 26.2 + proximidad 19.2 + esfuerzo 5
+DESCRIPTION:Ventana feb 2027. Score 55.9. 55.9/100 = urgencia 4.2 + impacto 26.2 + proximidad 20.5 + esfuerzo 5
 END:VEVENT
 BEGIN:VEVENT
-UID:utn-boost-pdp-2027-03-06-prep
-DTSTAMP:20261212T000000Z
-DTSTART;VALUE=DATE:20270210
-DTEND;VALUE=DATE:20270211
-SUMMARY:📚 Arrancar PdP (final el 2027-03-06)
+UID:utn-boost-pdp-2027-02-22-prep
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:📚 Arrancar PdP (final el 2027-02-22)
 DESCRIPTION:40 h estimadas en ~24 días (default por nivel 2 (config.json)).
 END:VEVENT
 BEGIN:VEVENT
-UID:utn-boost-ssoo-parcial2-2026-12-15
-DTSTAMP:20261212T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:📝 SSOO P2 — Sistemas Operativos (1P aprobado con 7\; 2P no rendido → 1er recuperatorio del 2P)
-DESCRIPTION:Parcial de cursada (calendario.json).
+UID:utn-boost-dds-2027-03-06-final
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:🎓 Final DdS — Desarrollo de Software
+DESCRIPTION:Ventana feb 2027. Score 46.9. 46.9/100 = urgencia 0 + impacto 21 + proximidad 19.7 + esfuerzo 6.2
+END:VEVENT
+BEGIN:VEVENT
+UID:utn-boost-dds-2027-03-06-prep
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:📚 Arrancar DdS (final el 2027-03-06)
+DESCRIPTION:35 h estimadas en ~21 días (default por nivel 3 (config.json)).
 END:VEVENT
 END:VCALENDAR
