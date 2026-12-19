@@ -149,4 +149,4 @@ Inscripción de grupos cerró 2026-09-05; cambios de grupo 2026-09-13 a 2026-10-
 | Check de control 4: storage, filesystem y persistencia | 2026-11-14 |
 | Entrega final 1 | 2026-11-28 |
 | Entrega final 2 | 2026-12-12 |
-| Entrega final 3 | 2026-12-19 |
+| Entrega final 3 | 2026-12-19 — ✅ TP aprobado; falta rendir el coloquio individual (fecha sin informar) |
